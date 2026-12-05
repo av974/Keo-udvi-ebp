@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+title: "KEO-UDVI-EBP — Système de prompts opérationnel pour assistants IA (édition Balise Psy)"
+message: "If you use this system, please cite it as below."
+type: software
+authors:
+  - name: "Virin Andy"
+    notes: "Auteur selon le README du dépôt (mise à disposition bénévole, adhérent de l'association Balise Psy) — [RAPPORTÉ — dépôt source]"
+version: "15.7.4-FINALE"
+date-released: "2026-11-13"
+license: "CC-BY-NC-SA-4.0"
+identifiers:
+  - type: url
+    value: "https://github.com/av974/Keo-udvi-ebp"
+    description: "Dépôt public du maître keo-udvi-ebp.md"
+  - type: url
+    value: "https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode"
+    description: "Texte intégral de la licence"
+keywords:
+  - system-prompt
+  - prompt-engineering
+  - mental-health
+  - social-work
+  - crisis-support
+  - ethics-ai
+  - safety-guardrails
+  - french
+language: fra
+abstract: "Cadre méthodologique et système de prompts KEO-UDVI-EBP V15.7.4-FINALE : noyau, statuts, modes, moteur par tour, postures et frameworks, bibliothèque PSY/MS, contrats de sortie, routage P001–P960, garde-fous et ressources territoriales. Outil d'information et d'orientation, non substitutif d'un professionnel."
+notes: "Empreinte SHA-256 normalisée déclarée : ced1b6571bd03ede5cd9c0f4211ff612b32db943e40bb12bbb334ee78e741650 (à recalculer avant diffusion). Usage à enjeu soumis aux cinq conditions §13.2 du maître."
