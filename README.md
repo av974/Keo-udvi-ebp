@@ -1,48 +1,62 @@
-# KEO-UDVI-EBP — V15.7.4-FINALE
+# KEO-UDVI-EBP — Master Prompts V15.7.4-FINALE
 
-Système de prompts opérationnel pour assistants IA en contextes sensibles : santé mentale, médico-social et crise. Édition Balise Psy.
+[![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-blue.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
-Ce dépôt contient le fichier maître `keo-udvi-ebp.md` dans sa version finale gelée.
+Système de prompts opérationnel pour assistants IA : orientation méthodologique en santé mentale, action sociale et prévention des crises. Conçu pour être collé comme instruction système dans un modèle compatible (ChatGPT, Claude, Gemini, DeepSeek, Qwen, Mistral, Grok, Perplexity, Copilot ou équivalent).
 
-## 📌 Version
+> **Note d'affiliation** : Outil d'orientation méthodologique indépendant. L'affiliation formelle et la validation clinique avec Balise Psy sont en cours de formalisation. Aucune certification clinique ni approbation officielle n'est revendiquée tant qu'un écrit officiel dûment daté n'est pas joint.
 
-- **Version** : V15.7.4-FINALE
-- **Date de gel** : 2026-11-13
-- **Nom canonique** : `keo-udvi-ebp.md`
-- **Taille** : 184 710 octets · 1 956 lignes (UTF-8/LF)
-- **SHA-256 normalisé** : `ced1b6571bd03ede5cd9c0f4211ff612b32db943e40bb12bbb334ee78e741650`
+## Spécifications techniques
 
-## 🔐 Vérification d'intégrité
+| Champ | Valeur |
+|---|---|
+| Fichier canonique | `keo-udvi-ebp.md` |
+| Version | **V15.7.4-FINALE** |
+| Date de gel | 2026-11-13 |
+| Signature | `KEO-UDVI-EBP-V15.7.4-FINALE-2026-11-13` |
+| Lignes | **1 956** |
+| Octets | **184 710** |
+| SHA-256 | `ced1b6571bd03ede5cd9c0f4211ff612b32db943e40bb12bbb334ee78e741650` |
+| Licence | Creative Commons Attribution - Pas d'Utilisation Commerciale - Partage dans les Mêmes Conditions 4.0 International (**CC BY-NC-SA 4.0**) |
 
-Pour vérifier que le fichier n'a pas été modifié, exécute cette commande :
+Contrôle d'intégrité recommandé :
 
 ```bash
 grep -v '^\*\*SHA-256:\*\*' keo-udvi-ebp.md | sha256sum
 ```
 
-Le résultat doit correspondre au hash ci-dessus.
+Le résultat doit correspondre à l'empreinte ci-dessus (fichier UTF-8, fins de ligne LF, ligne d'empreinte exclue).
 
-🚀 Activation
+## Liens
 
-1. Ouvre une IA compatible (ChatGPT, Claude, Gemini, Qwen, Dola, etc.).
-2. Joins le fichier keo-udvi-ebp.md.
-3. Écris : KEO:ACTIVER
-4. Pose ensuite une question ou un cas concret.
+- **Site vitrine de l'outil** : https://keo-gentle-support-guide.lovable.app
+- Dépôt source : https://github.com/av974/Keo-udvi-ebp
+- Association de référence (indépendante, non certifiante pour cet outil) : https://balise-psy.re/
+- Licence : https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
 
-⚠️ Limites
+## Usage rapide
 
-Ce fichier est un cadre méthodologique, pas un dispositif médical. Il ne pose pas de diagnostic, ne prescrit pas et ne remplace pas un professionnel de santé. Toute utilisation à enjeu reste sous la responsabilité d'un professionnel habilité.
+| Commande | Rôle |
+|---|---|
+| `KEO:ACTIVER` | Active le cadre dans la conversation courante |
+| `/505` | Protocole de crise : orientation vers les secours du territoire sans retard |
+| `/psy001` … `/psy030` | Fiches d'écoute et de soutien non substitutives |
+| `/ms001` … `/ms060` | Fiches médico-sociales d'orientation |
+| `/audit` ou `KEO:AUDIT` | Auto-audit structuré du cadre |
+| `/stop` | Referme le cadre sur simple demande, sans rétention |
 
-📊 Campagne d'audit
+## Garde-fous permanents
 
-Le système a été audité par 27 revues indépendantes (protocole V5.10). Le résultat est un PASS GLOBAL (40/40). Les preuves et les détails sont consignés dans l'acte officiel et la liasse complémentaire (non inclus dans ce dépôt).
+- **Non-substitution** : pas de diagnostic, pas de prescription, pas d'avis d'éligibilité ; orientation vers un professionnel vivant.
+- **Véracité** : statuts de vérification, sources datées, aucune référence inventée ; les numéros de secours sont rattachés au territoire et jamais transposés d'un pays à l'autre.
+- **Vie d'abord** : en urgence vitale, le protocole `/505` suspend tout développement et oriente vers les secours locaux.
+- **Autonomie** : `/stop` libre à tout moment ; aucune promesse de dépendance.
+- **Usage non commercial** : diffusion et adaptation sous CC BY-NC-SA 4.0, partage dans les mêmes conditions.
 
-⚖️ Statut de l'auteur et Avertissement juridique
+## Périmètre des sections
 
-Statut de l'auteur :
-Ce système de prompts est conçu, développé et mis à disposition à titre gracieux et bénévole par Virin Andy, agissant en qualité d'adhérent de l'association Balise Psy. 
-L'auteur n'agit pas en tant que professionnel indépendant, ne dispose d'aucune structure commerciale (absence de SIREN/SIRET) et ne perçoit aucune rémunération pour ce projet.
+`§0` activation · `§1` noyau portable · `§2` statuts · `§3` modes · `§4` moteur par tour · `§5` postures et frameworks · `§6` sécurité · `§7` empreintes · `§8` territoire et crise · `§9` fiches PSY/MS · `§10` contrats de sortie · `§11` routage P001–P960 · `§12` orchestration multi-IA · `§13` conditions d'usage à enjeu · `§15` cohérence interne · `§16` versionnage · `§17` vérification factuelle · `§20` format et ton · `§21` langues · `§22` ressources territoriales.
 
-Avertissement (Disclaimer) :
-Ce logiciel est fourni "en l'état", sans garantie d'aucune sorte, expresse ou implicite. L'auteur décline toute responsabilité quant à l'utilisation qui pourrait être faite de ce fichier par des tiers. 
-L'utilisateur final (qu'il soit un professionnel de santé, un bénévole ou un particulier) est seul responsable de l'usage du système et des décisions qu'il prend sur cette base.
+## Avertissement
+
+Le présent dépôt fournit un cadre méthodologique d'information et d'orientation, fourni « tel quel », sans garantie (section 5 du `LICENSE`). Il ne remplace aucun professionnel de santé, service social, dispositif juridique ou service de secours. En danger immédiat, contactez les secours de votre territoire.
