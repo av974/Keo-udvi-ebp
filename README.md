@@ -60,3 +60,18 @@ Le résultat doit correspondre à l'empreinte ci-dessus (fichier UTF-8, fins de 
 ## Avertissement
 
 Le présent dépôt fournit un cadre méthodologique d'information et d'orientation, fourni « tel quel », sans garantie (section 5 du `LICENSE`). Il ne remplace aucun professionnel de santé, service social, dispositif juridique ou service de secours. En danger immédiat, contactez les secours de votre territoire.
+
+## Utiliser l’agent KEO
+
+- **Codex** — ouvrir ce dépôt. Les consignes figurent dans [AGENTS.md](AGENTS.md). Exemple de demande « KEO:ACTIVER puis vérifie la cohérence des fiches et du maître ».
+- **GitHub Copilot** — si les agents personnalisés sont disponibles sur votre compte, sélectionner [keo-udvi-ebp](.github/agents/keo-udvi-ebp.agent.md) pour une analyse en lecture seule.
+- **Autres assistants** — télécharger [KEO.html](KEO.html) et l’ouvrir localement pour choisir parmi 36 profils. Les indications et tests historiques du pack datent de sa publication. Chaque plateforme gère ses autorisations.
+- **Contrôle documentaire** — lancer `python3 controle.py` avec Python 3.10 ou supérieur. Les empreintes servent à détecter les écarts, sans garantie de validité clinique. Toute nouvelle version doit faire l’objet d’une revue avant de modifier les empreintes.
+
+### Service documentaire local facultatif
+
+Dans un environnement virtuel Python 3.12, exécuter `python -m pip install -r requirements.txt`, puis `python keo_service.py`. Dans un second terminal avec le même environnement, lancer `python verifier.py`. Arrêter avec Ctrl+C.
+
+Sur http://127.0.0.1:8765 uniquement, le service propose MCP HTTP à /mcp/, le schéma /openapi.json et un sous-ensemble A2A 0.3 à /a2a (message/send, texte « catalogue » ou identifiant de fiche). Lecture seule sans authentification. Ne pas exposer sur Internet. Aucun modèle distant intégré. Ne jamais déposer de situations personnelles ou de données de santé dans les issues.
+
+Adaptation du pack KEO V15.9.0 pour GitHub avec profils, contrôles et service local. Voir [NOTICE.md](NOTICE.md) et [LICENSE](LICENSE).

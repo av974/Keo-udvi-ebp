@@ -1,0 +1,93 @@
+{
+  "package": "KEO_SKILL",
+  "horodatage_utc": "2026-12-14T13:59:50.879287Z",
+  "verdict_structurel": "PASS GLOBAL",
+  "pass": 14,
+  "fail": 0,
+  "resultats": [
+    {
+      "id": "C01",
+      "description": "Copie source conforme (byte externe si maître présent; sinon empreinte normalisee §7.2.1)",
+      "status": "PASS",
+      "evidence": "octets=188765 maitre_externe=False byte=None"
+    },
+    {
+      "id": "C02",
+      "description": "Empreinte normalisée §7.2.1 = empreinte déclarée",
+      "status": "PASS",
+      "evidence": "norm=250e3e10c945d9c9746d29c6327b8c3d42859094745657e9cf4c69b040119a36"
+    },
+    {
+      "id": "C03",
+      "description": "SKILL.md: frontmatter YAML avec name et description",
+      "status": "PASS",
+      "evidence": "name='keo-udvi-ebp' description_len=504"
+    },
+    {
+      "id": "C04",
+      "description": "name en kebab-case, sans mots réservés claude/anthropic",
+      "status": "PASS",
+      "evidence": "name='keo-udvi-ebp'"
+    },
+    {
+      "id": "C05",
+      "description": "description sans chevrons XML et < 1024 caractères",
+      "status": "PASS",
+      "evidence": "len=504"
+    },
+    {
+      "id": "C06",
+      "description": "Tous les fichiers référencés par coverage-matrix existent",
+      "status": "PASS",
+      "evidence": "lignes=25 manquants=[]"
+    },
+    {
+      "id": "C07",
+      "description": "Couverture des 25 entrées (§S, §S.1, §0–§22)",
+      "status": "PASS",
+      "evidence": "couvertes=25 absentes=[]"
+    },
+    {
+      "id": "C08",
+      "description": "Inventaire des commandes conventionnelles §3.1 présent",
+      "status": "PASS",
+      "evidence": "manquants=[]"
+    },
+    {
+      "id": "C09",
+      "description": "Frameworks F01–F47, narratifs N1–N8, méta M1–M10 présents",
+      "status": "PASS",
+      "evidence": "F_manquants=[] N_manquants=[] M_manquants=[]"
+    },
+    {
+      "id": "C10",
+      "description": "Fiches PSY001–PSY030 et MS001–MS060 référencées dans §9",
+      "status": "PASS",
+      "evidence": "PSY_manquants=0 MS_manquants=0"
+    },
+    {
+      "id": "C11",
+      "description": "Blocs 8.0–8.29 présents dans la référence §10",
+      "status": "PASS",
+      "evidence": "manquants=[]"
+    },
+    {
+      "id": "C12",
+      "description": "Catégories de routage C01–C20 présentes",
+      "status": "PASS",
+      "evidence": "manquants=[]"
+    },
+    {
+      "id": "C13",
+      "description": "Aucun motif de secret/clé/jeton dans les fichiers générés",
+      "status": "PASS",
+      "evidence": "occurrences=[]"
+    },
+    {
+      "id": "C14",
+      "description": "Manifests et documents de package présents",
+      "status": "PASS",
+      "evidence": "manquants=[]"
+    }
+  ]
+}
