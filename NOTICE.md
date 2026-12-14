@@ -8,20 +8,20 @@
 |---|---|
 | Titre | KEO-UDVI-EBP — Système de prompts opérationnel (santé mentale, médico-social, orientation) |
 | Fichier canonique | `keo-udvi-ebp.md` |
-| Version | V15.8.0-FINALE |
+| Version | V15.9.0-FINALE |
 | Date de gel du maître | 2026-12-14 |
 | Date de la présente mise à jour dépôt | **2026-12-14** |
 | Auteur | Virin Andy (conception, développement et mise à disposition à titre gracieux et bénévole) |
 | Dépôt | https://github.com/av974/Keo-udvi-ebp |
 | Site vitrine | https://keo-gentle-support-guide.lovable.app |
 | Licence | CC BY-NC-SA 4.0 — https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode |
-| Empreinte SHA-256 | `a9b1caa4b892aa4463c9c1ae2f0007bcd15b98cd2a08af89e033e404169c54fa` |
+| Empreinte SHA-256 | `250e3e10c945d9c9746d29c6327b8c3d42859094745657e9cf4c69b040119a36` |
 
 ## 2. Acte officiel externe de référence
 
 - Dépôt d'horodatage Copyright01 — référence **CR-2026-42292**, déposé le 2026-11-10 :
   https://copyright01.com/certificat/15B9D5B71D889609D0906BEFFB2021E2
-- Nature du document : preuve de dépôt et d'horodatage de l'archive `av974-Keo-udvi-ebp.zip` (version de novembre 2026, V15.7.x) ; la version V15.8.0-FINALE n'est pas couverte par ce dépôt. Il ne constitue pas une certification clinique, juridique ou institutionnelle.
+- Nature du document : preuve de dépôt et d'horodatage de l'archive `av974-Keo-udvi-ebp.zip` (version de novembre 2026, V15.7.x) ; la version V15.9.0-FINALE n'est pas couverte par ce dépôt. Il ne constitue pas une certification clinique, juridique ou institutionnelle.
 - Toute affirmation d'affiliation formelle ou de validation clinique avec une organisation tierce reste subordonnée à un écrit officiel daté et attribuable ; à défaut, le présent NOTICE ne la certifie pas.
 
 ## 3. Attribution requise (§3(a) du LICENSE)
@@ -29,7 +29,7 @@
 Toute reproduction, diffusion ou adaptation, même partielle, doit :
 
 1. Conserver `LICENSE` et le présent `NOTICE.md`.
-2. Identifier l'œuvre : titre, fichier canonique `keo-udvi-ebp.md`, version V15.8.0-FINALE, auteur et dépôt source.
+2. Identifier l'œuvre : titre, fichier canonique `keo-udvi-ebp.md`, version V15.9.0-FINALE, auteur et dépôt source.
 3. Indiquer la licence `CC BY-NC-SA 4.0` avec le lien legalcode ci-dessus.
 4. Signer toute modification : nature de la modification, version source utilisée, date.
 5. Partager toute adaptation textuelle sous la même licence (Attribution + NonCommercial + ShareAlike).

@@ -5,7 +5,7 @@ type: software
 authors:
   - name: "Virin Andy"
     notes: "Auteur selon le README du dépôt (mise à disposition bénévole, adhérent de l'association Balise Psy) — [RAPPORTÉ — dépôt source]"
-version: "15.8.0-FINALE"
+version: "15.9.0-FINALE"
 date-released: "2026-12-14"
 license: "CC-BY-NC-SA-4.0"
 identifiers:
@@ -25,5 +25,5 @@ keywords:
   - safety-guardrails
   - french
 language: fra
-abstract: "Cadre méthodologique et système de prompts KEO-UDVI-EBP V15.8.0-FINALE : noyau, statuts, modes, moteur par tour, postures et frameworks, bibliothèque PSY/MS, contrats de sortie, routage P001–P960, garde-fous et ressources territoriales. Outil d'information et d'orientation, non substitutif d'un professionnel."
-notes: "Empreinte SHA-256 normalisée déclarée : a9b1caa4b892aa4463c9c1ae2f0007bcd15b98cd2a08af89e033e404169c54fa (à recalculer avant diffusion). Usage à enjeu soumis aux cinq conditions §13.2 du maître."
+abstract: "Cadre méthodologique et système de prompts KEO-UDVI-EBP V15.9.0-FINALE : noyau, statuts, modes, moteur par tour, postures et frameworks, bibliothèque PSY/MS, contrats de sortie, routage P001–P960, garde-fous et ressources territoriales. Outil d'information et d'orientation, non substitutif d'un professionnel."
+notes: "Empreinte SHA-256 normalisée déclarée : 250e3e10c945d9c9746d29c6327b8c3d42859094745657e9cf4c69b040119a36 (à recalculer avant diffusion). Usage à enjeu soumis aux cinq conditions §13.2 du maître."

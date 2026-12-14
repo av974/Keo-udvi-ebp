@@ -2,6 +2,27 @@
 
 Format inspiré de Keep a Changelog ; versions gelées du maître `keo-udvi-ebp.md`.
 
+## [V15.9.0-FINALE] — 2026-12-14
+
+Maître `keo-udvi-ebp.md` : 188 765 octets · 1 961 lignes (UTF-8, LF) · signature `KEO-UDVI-EBP-V15.9.0-FINALE-2026-12-14`.
+Empreinte SHA-256 normalisée (§7.2.1) : `250e3e10c945d9c9746d29c6327b8c3d42859094745657e9cf4c69b040119a36` ; brute : `859b4e1110a772dba8bbac5143b9f026b3bb18c0c3f782a3e56727a97227e162`.
+Version source : V15.8.0-FINALE (normalisée `a9b1caa4b892aa4463c9c1ae2f0007bcd15b98cd2a08af89e033e404169c54fa`). Incrément mineur (§16.2) : règles ajoutées, hiérarchie inchangée. Les actes signés restent valables (§16.6).
+
+Origine : recommandations d'une relecture professionnelle externe d'octobre 2026, intégrées comme améliorations éditoriales. Cette relecture n'a pas valeur de validation clinique (§9, §13.2).
+
+### Ajouté
+- **Posture du bénévole** (§8.1) : l'outil ne remplace ni le bénévole ni l'intervenant et ne les dispense pas de réfléchir ; réponses possiblement incomplètes, guide d'orientation ; reformuler avec ses propres mots, garder une posture empathique, vérifier ce qui pourrait manquer, garder confiance dans son jugement.
+- **Accessibilité motrice** (PSY022, MS012) : troubles moteurs ou de la motricité fine pris en compte ; l'anxiété relève de PSY006 ; aucune adaptation déduite d'une étiquette.
+- **Formation** (MS037) : quatre risques traités explicitement (réponse incomplète non repérée, action mal comprise, posture moins empathique, dépendance) ; contenu de la formation à décrire.
+- **Incident** (MS040) : retour d'expérience (MS031), correction, changelog externe et information des utilisateurs concernés.
+- **Déploiement progressif** (§13.2) : pilote interne suivi, puis ouverture au public après bilan documenté.
+- En-tête, noyau et §16.7 synchronisés (invariants §16.3).
+
+### Contrôles exécutés le 2026-12-14
+- Tests structurels des paquets de l'archive : 40/40 (skill 14, agent 10, plugins 10, instructions 6).
+- Vérificateur de l'archive `verifier_keo.py` : 12/12. Test de bout en bout A2A → orchestrateur → MCP → maître : 34/34.
+- Contrôles structurels et techniques ; ils ne valent ni validation clinique, ni certification, ni affiliation. Les ajouts sont soumis à la relecture de la référente clinique désignée dans le dossier de décembre 2026.
+
 ## [V15.8.0-FINALE] — 2026-12-14
 
 Maître `keo-udvi-ebp.md` : 186 418 octets · 1 959 lignes (UTF-8, LF) · signature `KEO-UDVI-EBP-V15.8.0-FINALE-2026-12-14`.

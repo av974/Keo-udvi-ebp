@@ -1,4 +1,4 @@
-# KEO-UDVI-EBP — Master Prompts V15.8.0-FINALE
+# KEO-UDVI-EBP — Master Prompts V15.9.0-FINALE
 
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-blue.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
@@ -11,12 +11,12 @@ Système de prompts opérationnel pour assistants IA : orientation méthodologiq
 | Champ | Valeur |
 |---|---|
 | Fichier canonique | `keo-udvi-ebp.md` |
-| Version | **V15.8.0-FINALE** |
+| Version | **V15.9.0-FINALE** |
 | Date de gel | 2026-12-14 |
-| Signature | `KEO-UDVI-EBP-V15.8.0-FINALE-2026-12-14` |
-| Lignes | **1 959** |
-| Octets | **186 418** |
-| SHA-256 | `a9b1caa4b892aa4463c9c1ae2f0007bcd15b98cd2a08af89e033e404169c54fa` |
+| Signature | `KEO-UDVI-EBP-V15.9.0-FINALE-2026-12-14` |
+| Lignes | **1 961** |
+| Octets | **188 765** |
+| SHA-256 | `250e3e10c945d9c9746d29c6327b8c3d42859094745657e9cf4c69b040119a36` |
 | Licence | Creative Commons Attribution - Pas d'Utilisation Commerciale - Partage dans les Mêmes Conditions 4.0 International (**CC BY-NC-SA 4.0**) |
 
 Contrôle d'intégrité recommandé :
