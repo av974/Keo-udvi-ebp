@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://keo.local/schemas/tool-manifest.schema.json",
+  "title": "KEO Tool Manifest (enregistrement honnête d'un outil)",
+  "description": "Modèle d'enregistrement d'un outil exposé, conforme aux statuts §2.1 et au protocole §6.6. Aucun champ ne doit revendiquer une exécution non observée.",
+  "type": "object",
+  "required": ["name", "host", "status_technique", "tool_mode", "observed"],
+  "properties": {
+    "name": {"type": "string", "description": "Nom de l'outil tel qu'exposé par l'hôte."},
+    "host": {"type": "string", "description": "Hôte identifié sur lequel l'outil est exposé."},
+    "status_technique": {
+      "type": "string",
+      "enum": ["RÉEL NATIF", "ÉCHEC OBSERVÉ", "DISPONIBLE, NON UTILISÉ", "INDISPONIBLE ICI",
+               "INDISPONIBLE ICI — restriction", "BLOQUÉ", "INCERTAIN", "ÉMULÉ FONCTIONNEL",
+               "SIMULÉ RÉEL", "SIMULÉ / CONCEPTUEL", "NON TESTÉ",
+               "TEST RUNTIME EXÉCUTÉ — HÔTE IDENTIFIÉ", "RAPPORTÉ — NON REPRODUIT"],
+      "description": "Valeurs exactes du registre §2.1."
+    },
+    "tool_mode": {"type": "string", "enum": ["REAL", "SIMULATED_REAL", "UNCERTAIN"]},
+    "permission": {"type": "string", "enum": ["granted", "denied", "absent", "unknown"]},
+    "last_probe": {
+      "type": "object",
+      "properties": {
+        "input": {"type": "string"},
+        "raw_output": {"type": "string"},
+        "criterion": {"type": "string"},
+        "result": {"type": "string", "enum": ["pass", "fail", "not_run"]},
+        "timestamp_utc": {"type": "string", "format": "date-time"},
+        "attributed_host": {"type": "string"}
+      },
+      "required": ["result"]
+    },
+    "authentication": {"type": "string", "enum": ["none", "oauth2", "bearer", "api_key_env", "user_consent"]},
+    "external_action": {"type": "boolean", "description": "true si l'outil agit hors du contexte local (envoi, écriture tierce, paiement)."},
+    "human_confirmation_required": {"type": "boolean"},
+    "limits": {"type": "array", "items": {"type": "string"}}
+  },
+  "additionalProperties": false
+}

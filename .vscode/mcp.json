@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "keo": {
+      "type": "stdio",
+      "command": "python",
+      "args": ["${workspaceFolder}/keo_service.py", "--stdio"]
+    }
+  }
+}

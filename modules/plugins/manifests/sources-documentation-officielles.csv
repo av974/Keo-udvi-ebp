@@ -1,0 +1,18 @@
+id,plateforme,theme,url,date_consulation,statut,notes
+DOC-01,Dola Work,Format Skill (SKILL.md YAML; upload fichier/dossier; bêta),https://www.dola.com/work/docs/en/articles/473915011826-use-skills,2026-12-09,VÉRIFIÉ,"Fetch officiel; mise à jour 2026-11-23; bêta non ouverte à tous"
+DOC-02,Dola Work,Existence catégorie Connectors distincte des Skills,https://www.larksuite.com/hc/zh-CN/articles/902505116153,2026-12-09,VÉRIFIÉ_PARTIEL,"Aide officielle Lark/Dola Work; détail des transports non exhaustif"
+DOC-03,Claude,Création de Skill (dossier + SKILL.md + frontmatter),https://support.claude.com/en/articles/12512198-how-to-create-custom-skills,2026-12-09,VÉRIFIÉ,Article officiel
+DOC-04,Claude,Compétences dans Claude Code (slash; description de chargement),https://docs.anthropic.com/en/docs/claude-code/slash-commands,2026-12-09,VÉRIFIÉ,Documentation officielle
+DOC-05,Claude,Guide PDF nom 64 car. kebab-case; description 1024 car. conseils,https://resources.anthropic.com/hubfs/The-Complete-Guide-to-Building-Skill-for-Claude.pdf,2026-12-09,VÉRIFIÉ,Gap documentaire 200 vs 1024 car. signalé
+DOC-06,Claude,Connecteurs MCP distants (URL; OAuth; header; Owner),https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp,2026-12-09,VÉRIFIÉ,Article mis à jour 2026-12-03
+DOC-07,ChatGPT,Instructions personnalisées 1500 (Free/Go) / 5000 (payants),https://help.openai.com/fr-fr/articles/8096356-chatgpt-custom-instructions,2026-12-09,VÉRIFIÉ,Aide officielle FR
+DOC-08,ChatGPT/Custom GPTs,Champs; Knowledge ≤20 fichiers × 512 Mo; Actions; retraite 2026-12-11; migration plugins,https://help.openai.com/en/articles/8554397-creating-and-editing-gpts,2026-12-09,VÉRIFIÉ,Article officiel récemment mis à jour
+DOC-09,Gemini,Skills: invocation /nom; 100 actifs; fichiers ≤100 Mo; archives refusées; import SKILL.md,https://support.google.com/gemini/answer/18560919?hl=en,2026-12-09,VÉRIFIÉ,Limite caractères non publiée
+DOC-10,Mistral Vibe,Custom instructions Context>Instructions; priorité Skills; pas de secrets,https://docs.mistral.ai/vibe/work/custom-instructions,2026-12-09,VÉRIFIÉ,Longueur non publiée
+DOC-11,Qwen,API messages role system; Qwen Code --system-prompt,https://docs.qwencloud.com/api-reference/chat/openai-chat,2026-12-09,VÉRIFIÉ_API,"Champ UI consommateur: NON VÉRIFIÉ"
+DOC-12,DeepSeek,API system message; Responses instructions,https://api-docs.deepseek.com/zh-cn/api/create-response/,2026-12-09,VÉRIFIÉ_API,"Champ UI consommateur: NON VÉRIFIÉ"
+DOC-13,Grok xAI,Guide system prompt; outils déclarés seulement,https://docs.x.ai/developers/model-capabilities/audio/speech-to-speech/prompting-guide.md,2026-12-09,VÉRIFIÉ_API,"Agents UI: source tierce uniquement, NON VÉRIFIÉ"
+DOC-14,MCP,Spécification JSON-RPC; Resources/Prompts/Tools; Elicitation,https://modelcontextprotocol.org/specification/draft,2026-12-09,VÉRIFIÉ,Standard ouvert; serveur = implémentation réelle
+DOC-15,A2A,Agent Card; Task/Message/Artifact; complémente MCP,https://a2a-protocol.org/latest/specification/,2026-12-09,VÉRIFIÉ,Standard ouvert; exige un déploiement
+DOC-16,MCP,Architecture client-hôte-serveur; SDK et serveurs de référence séparés,https://modelcontextprotocol.io/docs/2026-07-28/learn/architecture.md,2026-12-09,VÉRIFIÉ,Architecture officielle
+DOC-17,OpenAI,Relèvement à 5000 caractères (15 juil. 2026),https://help.openai.com/en/articles/6825453-how-can-i-subscribe-to-chatgpt-plus,2026-12-09,VÉRIFIÉ,Release notes; confirmé par l'article FR DOC-07

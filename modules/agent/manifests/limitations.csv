@@ -1,0 +1,18 @@
+identifiant,limitation,section_source,cible,adoption,statut,note
+L01,Aucun format Agent ZIP officiel universel documenté,§12.4,toutes,Manifeste agent.yaml + instructions; déploiement manuel,VERIFIE,"Ne pas revendiquer d'import direct"
+L02,Par défaut MONO_IA; pas de second modèle appelé,§12.1,toutes,Etiquette MULTI_IA_SIMULÉ pour rôles internes,VERIFIE,Condition réel §12.1
+L03,Aucun orchestrateur déployé,§12.3|§12.5,toutes,Gabarit rédactionnel §12.5; non exécuté,VERIFIE,Simulation étiquetée
+L04,Aucun outil externe déclaré opérationnel,§6.6,toutes,Outils HOST_DEPENDENT_NOT_CONNECTED dans agent.yaml,VERIFIE,Test réel requis §6.6
+L05,Aucune clé ni secret,§6.3,toutes,Exclusion du package; saisie hôte,VERIFIE,scan automatique au build
+L06,Tests T1-T4 §6.4 attestés externe; non rejoués ici,§6.4,toutes,Scénarios conservés; NON TESTÉ hors hôte,RAPPORTE_NON_REPRODUIT,§6.2
+L07,21 tests §11.4 exécutés dans l'acte externe,§11.4,toutes,Index conservé; non rejoué,RAPPORTE_NON_REPRODUIT,Portée §11.4
+L08,Fiches P001-P040: statut ÉMULÉ FONCTIONNEL NON TESTÉ,§11.3,toutes,Conservation stricte du statut,CONSERVE,Honnêteté du routage
+L09,Non-substitution professionnelle stricte,§9|§13.3,toutes,politique dédiée; orientation humaine,VERIFIE,F14
+L10,Usage institutionnel sensible exige cinq conditions §13.2,§13.2,toutes,activation-conditions.md; repli §13.3,VERIFIE
+L11,Champs UI Qwen/DeepSeek/Grok non documentés,§21.3,trois API,Variantes system message; NON VÉRIFIÉ,PARTIEL,API vérifiée
+L12,Limite caractères non publiée Gemini/Mistral,transversal,Gemini|Mistral,Variantes fournies; mesure locale dans INSTRUCTIONS package,VERIFIE,Ne pas inventer de plafond
+L13,Empreinte normalisée vs brute,§7.2.1,toutes,Deux calculs distingués,VERIFIE,Méthode §7.2.1
+L14,Standards PQC: publication ≠ implémentation,§7.3,toutes,Statut documentaire seulement,VERIFIE,§7.4
+L15,Numéros §22.4 non testés en joignabilité,§22.4,toutes,Statuts §17.1 conservés; pas d'invention,VÉRIFIÉ,Aucun test d'appel réel dans ce build
+L16,Aucune certification OWASP/RGPD/clinique revendiquée,§6.5|§9,toutes,Contrôles de conception non certifiants,VERIFIE
+L17,Persistance mémoire et surveillance hors périmètre,§1,toutes,Chaque tour autonome; trace §10.8,VERIFIE,Limite constitutive d'un prompt

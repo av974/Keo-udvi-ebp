@@ -75,3 +75,19 @@ Dans un environnement virtuel Python 3.12, exécuter `python -m pip install -r r
 Sur http://127.0.0.1:8765 uniquement, le service propose MCP HTTP à /mcp/, le schéma /openapi.json et un sous-ensemble A2A 0.3 à /a2a (message/send, texte « catalogue » ou identifiant de fiche). Lecture seule sans authentification. Ne pas exposer sur Internet. Aucun modèle distant intégré. Ne jamais déposer de situations personnelles ou de données de santé dans les issues.
 
 Adaptation du pack KEO V15.9.0 pour GitHub avec profils, contrôles et service local. Voir [NOTICE.md](NOTICE.md) et [LICENSE](LICENSE).
+
+### Démarrage avec MCP sans serveur permanent
+
+Après installation des dépendances dans un environnement Python 3.12 activé, depuis la racine de ce projet :
+
+1. Vérifier les fichiers avec `python controle.py`, puis la connexion avec `python test_stdio.py`.
+2. Avec Codex CLI installé, exécuter `python codex_keo.py`. La commande `python codex_keo.py mcp list` affiche le serveur du projet. Cette configuration est limitée à la session lancée.
+3. Dans VS Code compatible MCP, ouvrir ce dossier avec le même environnement Python et autoriser le serveur local `keo` de [.vscode/mcp.json](.vscode/mcp.json) après vérification. Il expose `catalogue` et `lire` sans port réseau.
+
+Exemple de demande « KEO:ACTIVER. Utilise le catalogue MCP, lis la fiche commandes et présente ses usages avec leurs limites. »
+
+### Modules de la distribution
+
+[Agent et procédures](modules/agent/) · [Instructions pour les plateformes](modules/instructions/) · [Modèles de connecteurs](modules/plugins/) · [Connaissances](knowledge/). Les chemins historiques des modules désignent le pack initial. Le maître unique de ce dépôt est [keo-udvi-ebp.md](keo-udvi-ebp.md). Les modèles de connecteurs ne donnent aucun accès à des comptes tiers.
+
+[KEO maintenance](.github/workflows/keo.yml) contrôle les empreintes et teste MCP lors des envois sur main, des demandes de fusion et le lundi à 06 h 27 UTC. Les tests ne font appel à aucun modèle et ne valident pas les usages cliniques.

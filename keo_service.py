@@ -61,4 +61,10 @@ def send(body:dict):
 
 app.mount("/mcp", mcp.streamable_http_app())
 if __name__ == "__main__":
-    uvicorn.run(app,host="127.0.0.1",port=8765,access_log=False)
+    import argparse
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--stdio", action="store_true", help="Canal MCP local, sans port réseau")
+    if parser.parse_args().stdio:
+        mcp.run(transport="stdio")
+    else:
+        uvicorn.run(app,host="127.0.0.1",port=8765,access_log=False)

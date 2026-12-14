@@ -1,0 +1,43 @@
+# openapi/optional-web-verification.openapi.yaml
+# GABARIT NON DÉPLOYÉ — Aucun serveur n'écoute, aucun point n'est appelé (§12.4, §7.4).
+# Ce document décrit la forme d'une éventuelle intégration future de vérification de
+# source, à réaliser et tester hors de l'archive. Il ne constitue pas une API fonctionnelle.
+openapi: 3.1.0
+info:
+  title: KEO optional source-verification endpoint (template, NOT DEPLOYED)
+  version: 0.1.0-template
+  description: >
+    Modèle conceptuel pour un service de vérification documentaire conforme §6.7/§17.1.
+    Statut: TEMPLATE_ONLY. Aucune URL de serveur réelle n'est fournie.
+  x-kea-status: TEMPLATE_ONLY_NOT_RUNNING
+servers: []
+paths:
+  /verify/claim:
+    post:
+      summary: Reformuler une affirmation et produire une fiche de vérification (conceptuel)
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [claim, territory]
+              properties:
+                claim: {type: string}
+                territory: {type: string, description: "Juridiction §22; jamais de transposition automatique."}
+                language: {type: string}
+      responses:
+        "200":
+          description: Fiche de source (modèle conceptuel)
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  url: {type: string, format: uri}
+                  consulted_on: {type: string, format: date}
+                  status_17_1: {type: string}
+                  scope: {type: string}
+      security: []
+components:
+  securitySchemes: {}

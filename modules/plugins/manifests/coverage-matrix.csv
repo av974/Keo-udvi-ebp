@@ -1,0 +1,24 @@
+section,titre,couverture_par,type_couverture,note
+§0,Déclaration d'activation et portée,source/keo-udvi-ebp.md,COPIE_INTACTE,Texte normatif intégral présent dans la source du package
+§1,Noyau portable unique,source/keo-udvi-ebp.md,COPIE_INTACTE,"Renvoi pratique vers KEO_SKILL; aucune duplication normative"
+§2,Registre unique des statuts,source/keo-udvi-ebp.md + schemas/status-record.schema.json,COPIE_INTACTE + ADAPTATION_SCHEMA,"Schéma informatif des statuts §2.1/TRI-7"
+§3,Modes opératoires et commandes,source/keo-udvi-ebp.md,COPIE_INTACTE,Commandes rappelées dans KEO_AGENT/commands
+§4,Moteur unique par tour,source/keo-udvi-ebp.md,COPIE_INTACTE,Repris dans KEO_AGENT/workflows
+§5,Postures frameworks chaînes,source/keo-udvi-ebp.md,COPIE_INTACTE,Répertoire détaillé dans KEO_SKILL/references/04
+§6,Sécurité et vérification,security/security-controls.md + integrations/*,COPIE_INTACTE + ADAPTATION,"Contrôles §6.1–§6.8 adaptés en mode déploiement"
+§7,Cryptographie et empreintes,integrations/hash-verification/,COPIE_INTACTE + ADAPTATION,"Protocole §7.2.1 exécutable localement; standards PQC statut documentaire"
+§8,Balise Psy territoire et crise,source/keo-udvi-ebp.md,COPIE_INTACTE,Non-substitution conservée
+§9,Bibliothèque PSY/MS,source/keo-udvi-ebp.md,COPIE_INTACTE,Fiches complètes dans la source; détail dans KEO_SKILL/references/07
+§10,Contrat de sortie par régime,source/keo-udvi-ebp.md,COPIE_INTACTE,Repris dans KEO_AGENT/workflows/output-contract.md
+§11,Index routage P001-P960,source/keo-udvi-ebp.md + platform-adapters/,COPIE_INTACTE + RENVOI,Le routage reste du ressort de la Skill/Agent; pas d'outil routier externe inventé
+§12,Orchestration A2A MCP mono/multi, integrations/mcp/ + integrations/a2a/,ADAPTATION_GABARIT,"Gabarits seuls; aucune exécution §12.4"
+§13,Contrat d'activation à enjeu,security/security-controls.md,COPIE_INTACTE + ADAPTATION,"Conditions §13.2 requises pour usage institutionnel sensible"
+§14,Renvoi maintenance,source/keo-udvi-ebp.md,COPIE_INTACTE,Renvoi §16
+§15,Contrat de cohérence interne,source/keo-udvi-ebp.md,COPIE_INTACTE,Invariants respectés par les manifestes
+§16,Maintenance versionnage,CHANGELOG.md,MANIFESTE_EXTERNE,Journal de conversion conforme §16.4
+§17,Vérification factuelle et provenance,integrations/web-research/ + schemas/source-verification-record.schema.json,ADAPTATION,"Statuts §17.1 schématisés"
+§18,Renvoi au cadre international,source/keo-udvi-ebp.md,COPIE_INTACTE,Renvoi §22
+§19,Automatismes A1-A20,security/security-controls.md,ADAPTATION,Principes de garde-fous contextuels conservés
+§20,Moteur format et ton,source/keo-udvi-ebp.md,COPIE_INTACTE,Non modifié
+§21,Contrat linguistique et traduction,platform-adapters/*.md,ADAPTATION,"Sources en français; adaptateurs bilingues conservant §21"
+§22,Cadre international ressources juridictions,platform-adapters/*.md + source,COPIE_INTACTE + RENVOI,"Aucun numéro ajouté; territorialité §22.2 respectée"

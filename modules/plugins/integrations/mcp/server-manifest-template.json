@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "comment": "GABARIT NON DÉPLOYÉ — Model Context Protocol. Ne déclare aucun serveur actif (§12.4). À implémenter et tester hors de cette archive.",
+  "server": {
+    "name": "keo-auxiliary-mcp",
+    "version": "0.1.0-template",
+    "description": "Serveur auxiliaire candidat pour KEO : vérification de sources, lecture contrôlée de fichiers, empreinte locale. Aucune implémentation incluse.",
+    "status": "TEMPLATE_ONLY_NOT_RUNNING",
+    "transport": {
+      "type": "STDIO | HTTP_STREAMABLE (à choisir au déploiement)",
+      "endpoint": null,
+      "note": "Endpoint réel à renseigner après déploiement; jamais de valeur inventée."
+    },
+    "authentication": {
+      "mode": "none | oauth2 | bearer_header | api_key_env (à définir)",
+      "credentials_included": false,
+      "note": "Aucune clé en clair dans le package (§6.3, politique security/secrets-policy.md)."
+    },
+    "tools_candidates": [
+      {
+        "name": "verify_source",
+        "purpose": "Appliquer §6.7: reformuler, sourcer primaire, consulter, comparer, émettre un statut §17.1.",
+        "inputs": ["affirmation", "territoire", "langue"],
+        "outputs": ["url", "consultation_date", "statut", "portee"],
+        "requires_real_network_tool": true,
+        "current_status": "NOT_CONNECTED"
+      },
+      {
+        "name": "local_sha256",
+        "purpose": "Empreinte honnête §7.2.1 sur fichier local; hash seulement, aucun chiffrement.",
+        "inputs": ["file_path"],
+        "outputs": ["sha256_hex", "method_note"],
+        "requires_real_network_tool": false,
+        "current_status": "IMPLEMENTABLE_LOCALLY; see ../hash-verification/sha256_check.sh"
+      },
+      {
+        "name": "read_user_file",
+        "purpose": "Lecture limitée d'un fichier fourni par l'utilisateur (MS023, MS024).",
+        "inputs": ["file_ref", "requested_fields"],
+        "outputs": ["extraction", "missing_fields"],
+        "requires_host_file_tool": true,
+        "current_status": "NOT_CONNECTED"
+      }
+    ],
+    "security_controls": [
+      "Construire instructions de confiance et données externes (F11, §6.3)",
+      "Moindre privilège et séparation lecture/écriture (§6.3)",
+      "Confirmation humaine pour action sensible/irréversible/financière/publique/tierce (§1 GARDE-FOUS)",
+      "Statut §2.1 et tool_mode REAL | SIMULATED_REAL | UNCERTAIN (§2.4)",
+      "Aucune revendication OWASP, conformité RGPD ni certification sans preuve (§6.3, §6.5)"
+    ]
+  }
+}

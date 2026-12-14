@@ -1,0 +1,69 @@
+{
+  "package": "KEO_PLUGINS",
+  "horodatage_utc": "2026-12-14T13:59:50.999963+00:00",
+  "verdict_structurel": "PASS GLOBAL",
+  "pass": 10,
+  "fail": 0,
+  "resultats": [
+    {
+      "id": "P01",
+      "description": "Copie source conforme (byte externe si présent; sinon empreinte normalisée §7.2.1)",
+      "status": "PASS",
+      "evidence": "maitre_externe=False byte=None norm=250e3e10c945d9c9746d29c6327b8c3d42859094745657e9cf4c69b040119a36"
+    },
+    {
+      "id": "P02",
+      "description": "Tous les fichiers JSON (gabarits + schémas) sont syntaxiquement valides",
+      "status": "PASS",
+      "evidence": "defauts=[]"
+    },
+    {
+      "id": "P03",
+      "description": "Syntaxe du script sha256_check.sh valide (bash -n)",
+      "status": "PASS",
+      "evidence": "rc=0 stderr="
+    },
+    {
+      "id": "P04",
+      "description": "Exécution réelle: empreinte normalisée calculée et comparée sur la source",
+      "status": "PASS",
+      "evidence": "rc=0 sortie_presente=True"
+    },
+    {
+      "id": "P05",
+      "description": "Aucun secret/clé/jeton réel dans le package (politique §6.3; le fichier de politique cite les motifs interdits en explication)",
+      "status": "PASS",
+      "evidence": "occurrences=[] exclus=['secrets-policy.md']"
+    },
+    {
+      "id": "P06",
+      "description": "compatibility-matrix.csv: lignes et statuts non vides",
+      "status": "PASS",
+      "evidence": "lignes=20"
+    },
+    {
+      "id": "P07",
+      "description": "README présent pour chaque intégration",
+      "status": "PASS",
+      "evidence": "manquants=[]"
+    },
+    {
+      "id": "P08",
+      "description": "Stub OpenAPI explicitement marqué NOT DEPLOYED",
+      "status": "PASS",
+      "evidence": "marqueur x-kea-status présent"
+    },
+    {
+      "id": "P09",
+      "description": "Sources officielles: URL et date pour chaque affirmation documentaire",
+      "status": "PASS",
+      "evidence": "sources=17"
+    },
+    {
+      "id": "P10",
+      "description": "Sections critiques §6/§7/§12/§17/§22 prises en charge (source + adaptateurs)",
+      "status": "PASS",
+      "evidence": "ecarts=[]"
+    }
+  ]
+}

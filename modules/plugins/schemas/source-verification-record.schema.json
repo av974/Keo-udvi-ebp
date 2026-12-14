@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://keo.local/schemas/source-verification-record.schema.json",
+  "title": "KEO Source Verification Record (§17.1, §6.7)",
+  "description": "Enregistrement d'une vérification de source: URL exacte, date de consultation, portée, statut §17.1.",
+  "type": "object",
+  "required": ["url", "consulted_on", "status_17_1"],
+  "properties": {
+    "url": {"type": "string", "format": "uri"},
+    "consulted_on": {"type": "string", "format": "date"},
+    "title": {"type": "string"},
+    "publisher_type": {"type": "string", "enum": ["primaire_officielle", "secondaire_independante", "secondaire_recopiee", "inconnue"]},
+    "scope": {"type": "string", "description": "Portée exacte de la page consultée ( Extrait, non le site entier)."},
+    "status_17_1": {
+      "type": "string",
+      "enum": ["VÉRIFIÉ — SOURCE PRIMAIRE", "RECOUPÉ", "RAPPORTÉ — NON REPRODUIT",
+               "RAPPORTÉ — obsolète confirmé", "RAPPORTÉ — officiel connu, à revalider",
+               "À VÉRIFIER", "CONTESTÉ", "VÉRIFIÉ PAR WEB — date", "RENVOI — ACTE EXTERNE"]
+    },
+    "cross_check": {"type": "array", "items": {"type": "string"}, "description": "URLs secondaires comparées si §V2."},
+    "joinnability_tested": {"type": "boolean", "description": "false si seule la publication est constatée (§6.7 §5)."},
+    "territory": {"type": "string", "description": "Juridiction de la ressource (§22); jamais de transposition automatique."},
+    "notes": {"type": "string"}
+  },
+  "additionalProperties": false
+}

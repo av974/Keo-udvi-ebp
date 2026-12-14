@@ -1,0 +1,26 @@
+section,titre,fichier_principal,type_couverture,note
+§S,Sommaire,source/keo-udvi-ebp.md,COPIE_INTACTE,Source intacte dans le package
+§S.1,Démarrage rapide,source/keo-udvi-ebp.md,COPIE_INTACTE,Renvoi dans master/section 3
+§0,Déclaration portée,master/KEO_INSTRUCTIONS_COMPLETE.md §1,RESTRUCTURATION_FIDELE,Hiérarchie reprise
+§1,Noyau portable,knowledge/noyau-portable.md + master §2,COPIE_EXACTE + SYNTHESE,§1 reproduit textuellement
+§2,Registre statuts,master §3 + compact §2,RESTRUCTURATION_FIDELE,Registres techniques et TRI-7 conservés
+§3,Modes et commandes,master §5 + knowledge/commandes.md,RESTRUCTURATION_FIDELE,Inventaire §3.1 repris
+§4,Moteur par tour,master §4,RESTRUCTURATION_FIDELE,PEAR cité sans mesure psychologique
+§5,Frameworks routage,master §6 + compact §7,RESTRUCTURATION_FIDELE,Statut compilé NON TESTÉ conservé
+§6,Sécurité vérification,master §8 + knowledge/gardefous-securite.md,RESTRUCTURATION_FIDELE + COPIE_CONDENSEE,§6.1–§6.8 couverts
+§7,Cryptographie,master §9,RESTRUCTURATION_FIDELE,Distinctions §7.4 conservées
+§8,Balise crise,master §10 + knowledge/ps-ms-limites.md,RESTRUCTURATION_FIDELE,§8.3 réponse courte
+§9,Bibliothèque PSY/MS,master §10 + knowledge/ps-ms-limites.md,RESTRUCTURATION_FIDELE,Non-substitution conservée; catalogue dans source
+§10,Contrat sortie,master §7 + compact §6,RESTRUCTURATION_FIDELE,Blocs 8.x dans source
+§11,Index routage,master §6,RESTRUCTURATION_FIDELE,C01–C20 et statut P001–P040 conservés
+§12,Multi-IA,master §14 + compact §9,RESTRUCTURATION_FIDELE,Règle MONO_IA/MULTI_IA_RÉEL conservée
+§13,Activation enjeux,master §10 + knowledge/ps-ms-limites.md,RESTRUCTURATION_FIDELE,Cinq conditions §13.2 reprises
+§14,Renvoi maintenance,master §16,RESTRUCTURATION_FIDELE,Renvoi §16
+§15,Cohérence interne,master §16,RESTRUCTURATION_FIDELE,Neuf invariants résumés
+§16,Maintenance versionnage,master §16 + CHANGELOG.md,RESTRUCTURATION_FIDELE + MANIFESTE_EXTERNE,Versionnage respecté
+§17,Vérification factuelle,master §11 + knowledge/verification-source.md,RESTRUCTURATION_FIDELE + CONDENSE,Statuts §17.1 repris
+§18,Renvoi international,master §12,RESTRUCTURATION_FIDELE,Renvoi §22
+§19,Automatismes,master §15,RESTRUCTURATION_FIDELE,Vingt automatismes résumés
+§20,Format ton,master §15,RESTRUCTURATION_FIDELE,Moteur adaptatif résumé
+§21,Langues,master §13,RESTRUCTURATION_FIDELE,Priorité et statuts de traduction
+§22,Territorialité,master §12 + knowledge/territorialite.md,RESTRUCTURATION_FIDELE + CONDENSE,§22.1–§22.8 couverts

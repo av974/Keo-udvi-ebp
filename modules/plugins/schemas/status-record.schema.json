@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://keo.local/schemas/status-record.schema.json",
+  "title": "KEO Status Record (statuts techniques et épistémiques)",
+  "description": "Registre séparé §2.1 et TRI-7 §2.2. Les registres ne se confondent pas (§2.5).",
+  "type": "object",
+  "required": ["claim", "technical_status", "epistemic_status"],
+  "properties": {
+    "claim": {"type": "string", "description": "Affirmation ou action qualifiée."},
+    "technical_status": {"$ref": "tool-manifest.schema.json#/properties/status_technique"},
+    "tool_mode": {"type": "string", "enum": ["REAL", "SIMULATED_REAL", "UNCERTAIN"]},
+    "epistemic_status": {
+      "type": "string",
+      "enum": ["FAIT", "INTERPRÉTATION", "HYPOTHÈSE", "SPÉCULATIF", "RAPPORTÉ", "INCERTAIN", "CONTESTÉ"]
+    },
+    "risk_class": {"type": "string", "enum": ["I", "R", "O", "S"]},
+    "evidence": {"type": "array", "items": {"$ref": "source-verification-record.schema.json#"}},
+    "inheritance_note": {"type": "string", "description": "Toujours recalculer au tour courant; jamais hériter (§2.5, §10.8)."}
+  },
+  "additionalProperties": false
+}

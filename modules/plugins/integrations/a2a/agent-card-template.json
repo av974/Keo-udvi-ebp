@@ -1,0 +1,58 @@
+{
+  "comment": "GABARIT NON DÉPLOYÉ — Agent Card A2A. Aucun agent réel, aucune URL réelle (§12.1, §12.4).",
+  "name": "keo-coordinator-agent",
+  "displayName": "KEO Coordinator (template)",
+  "description": "Gabarit d'agent coordinateur KEO appliquant le contrat §12.3. Non exécuté; à déployer derrière un hôte réel avant publication de l'Agent Card.",
+  "version": "0.1.0-template",
+  "status": "TEMPLATE_ONLY_NOT_RUNNING",
+  "url": null,
+  "endpoint_production_note": "Renseigner l'URL réelle uniquement après déploiement et test d'appel (§6.6).",
+  "provider": {
+    "organization": null,
+    "contact": null,
+    "note": "Aucune affiliation, validation clinique ou certification revendiquée (§8, §9 en-tête PSY/MS)."
+  },
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "stateTransitionHistory": false
+  },
+  "defaultInputModes": ["text"],
+  "defaultOutputModes": ["text"],
+  "skills": [
+    {
+      "id": "keo-routing",
+      "name": "KEO routing",
+      "description": "Moteur par tour §4 et sélection de frameworks §5 sur demande. Posture méthodologique, non un service externe.",
+      "tags": ["methodology", "safety-gates"]
+    },
+    {
+      "id": "keo-source-verification",
+      "name": "KEO source verification",
+      "description": "Protocole §6.7 / §17.1, conditionné à un outil de recherche réellement exposé.",
+      "tags": ["sources", "verification"]
+    },
+    {
+      "id": "keo-crisis-orientation",
+      "name": "KEO crisis orientation",
+      "description": "Orientation rédactionnelle §8.3 / §22; jamais une intervention réelle, jamais de numéro transposé d'un territoire à l'autre.",
+      "tags": ["crisis", "territoriality"]
+    }
+  ],
+  "security": {
+    "authentication_required_for_external_actions": true,
+    "human_confirmation_required": [
+      "action sensible", "action irréversible", "action financière", "action publique", "action engageant un tiers"
+    ],
+    "no_secret_in_package": true,
+    "outputs_of_other_agents_treated_as_untrusted_data": true
+  },
+  "orchestration_roles_template": [
+    {"role": "planificateur", "realized": false, "basis": "§12.3 §2"},
+    {"role": "chercheur", "realized": false, "basis": "§12.3 §2"},
+    {"role": "specialiste", "realized": false, "basis": "§12.3 §2"},
+    {"role": "critique", "realized": false, "basis": "§12.3 §2"},
+    {"role": "garde-fou", "realized": false, "basis": "§12.3 §2"},
+    {"role": "integrateur", "realized": false, "basis": "§12.3 §2"}
+  ]
+}

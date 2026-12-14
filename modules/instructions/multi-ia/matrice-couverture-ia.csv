@@ -1,0 +1,37 @@
+n,ia,mecanique,fichier_conseille,statut
+1,MiniMax Code,Aucune source consultee ici,master-prompt-universel.md (repli),NON_VERIFIE
+2,Claude,Settings Your Claude Instructions ; API system,platforms/claude/instructions-for-claude.txt + system-prompt.txt,VERIFIE
+3,Kagi Assistant,Aucune source consultee ici,master-prompt-universel.md (repli),NON_VERIFIE
+4,Dola Work,Skill Upload beta ; zone instructions eventuelle,01-skill-keo-udvi-ebp/SKILL.md + platforms/dola/skill-readiness.md,VERIFIE_FORMAT_BETA
+5,Venice AI,Cite en campagne externe ; mecanique non documente ici,master-prompt-universel.md (repli),NON_VERIFIE
+6,Meta AI,Aucun champ persistant documente ici,master-prompt-universel.md (repli),NON_VERIFIE
+7,ChatGPT,Custom instructions Free/Go 1500 ; payants 5000 car.,platforms/chatgpt/instructions-free.txt + instructions-paid.txt,VERIFIE
+8,Perplexity,Aucun champ custom documente ici,master-prompt-universel.md (repli),NON_VERIFIE
+9,Manus,Brief projet ; persistance non documentee ici,master-prompt-universel.md + fichiers joints,NON_VERIFIE
+10,DeepSeek,API system verifiee ; UI partielle sources tierces,platforms/deepseek/system-message.md + personalization.txt,API_VERIFIEE_UI_NON_VERIFIEE
+11,Saanora,Aucune source consultee,master-prompt-universel.md (repli),NON_VERIFIE
+12,Grok,API system verifiee ; UI source tierce,platforms/grok/system-prompt.md + custom-instructions.txt,API_VERIFIEE_UI_NON_VERIFIEE
+13,Kimi,API system possible mais non documentee ici,master-prompt-universel.md (repli),NON_VERIFIE
+14,Gemini,Personal context Add + ; Skill,platforms/gemini/personal-context.txt + skill-instructions.md,VERIFIE
+15,Qwen,API system verifiee ; UI source tierce,platforms/qwen/system-message.md + custom-instruction.txt,API_VERIFIEE_UI_NON_VERIFIEE
+16,Lumo,Cite en campagne externe ; mecanique non documente ici,master-prompt-universel.md (repli),NON_VERIFIE
+17,Mistral Vibe,Context Instructions,platforms/mistral/instructions-courtes.md,VERIFIE
+18,Duck AI,Assistant recherche ; pas de champ documente,master-prompt-universel.md (repli),NON_VERIFIE
+19,Merlin,Extension navigateur ; persistance non documentee,master-prompt-universel.md (repli),NON_VERIFIE
+20,Teti,Aucune source consultee,master-prompt-universel.md (repli),NON_VERIFIE
+21,NotebookLM,Moteur de sources ; pas de prompt system persistant,Fichiers md joints comme sources,NON_APPLICABLE
+22,Agnès,Citee en campagne externe ; mecanique non documente ici,master-prompt-universel.md (repli),NON_VERIFIE
+23,Zapia,Aucune source consultee,master-prompt-universel.md (repli),NON_VERIFIE
+24,DeepAI,Aucune source consultee,master-prompt-universel.md (repli),NON_VERIFIE
+25,Luzia,Assistant vocal ; pas de champ texte persistant,minimal/KEO_INSTRUCTIONS_MINIMAL.md,NON_VERIFIE
+26,Monica,Extension ; persona non verifie ici,master-prompt-universel.md (repli),NON_VERIFIE
+27,Lovable,Brief projet ; revue externe seulement,master-prompt-universel.md + brief,NON_VERIFIE
+28,Canva,Assistant conception ; cadre non adapte,Aucun livrable KEO natif,NON_APPLICABLE
+29,Accio,Aucune source consultee,master-prompt-universel.md (repli),NON_VERIFIE
+30,Copilot,GPTs/instructions non verifies ici,master-prompt-universel.md (repli),NON_VERIFIE
+31,Skywork,Aucune source consultee,master-prompt-universel.md (repli),NON_VERIFIE
+32,Ask Me,Aucune source consultee,master-prompt-universel.md (repli),NON_VERIFIE
+33,Alice AI,Aucune source consultee,master-prompt-universel.md (repli),NON_VERIFIE
+34,Notion AI,Pas de prompt system persistant documente,Fichiers joints dans la page,NON_VERIFIE
+35,Clever AI,Aucune source consultee,master-prompt-universel.md (repli),NON_VERIFIE
+36,Poe,Systeme par bot possible mais non verifie ici,Master prompt dans le champ system du bot,NON_VERIFIE

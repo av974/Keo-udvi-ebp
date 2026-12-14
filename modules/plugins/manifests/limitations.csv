@@ -1,0 +1,19 @@
+identifiant,limitation,section_source,cible,adoption,statut,note
+L01,Aucun serveur MCP démarré dans l'archive,§12.4,toutes,Gabarit manifeste uniquement; déploiement hors package,VÉRIFIÉ,"Conforme §12.4: un prompt ne crée pas de serveur"
+L02,Aucun agent A2A déployé,§12.1|§12.4,toutes,Gabarit Agent Card; étiquette SIMULÉ si rôles internes,VÉRIFIÉ,Multi-IA réel = modèles distincts observables
+L03,Aucun outil de recherche exécuté,§6.7,toutes,Fiche procédure + schéma d'enregistrement; test à l'hôte,VÉRIFIÉ,"§6.2: résultat observé requis pour PASS"
+L04,Aucun fichier utilisateur traité,§6.6|MS023|MS024,toutes,Schémas et règles; aucun accès à des données réelles,VÉRIFIÉ,Minimisation et anonymisation conservées
+L05,Aucune clé ni secret fourni,§6.3,toutes,Politique de secrets; configuration par l'utilisateur,VÉRIFIÉ,Pattern de détection automatique au build
+L06,Aucun endpoint OpenAPI déployé,transversal,OpenAI,Gabarit conceptuel marqué NOT DEPLOYED,VÉRIFIÉ,À réaliser dans le builder Actions
+L07,Format Plugin ZIP universel non documenté,§1|§12.4,Dola|Gemini|toutes,Archive technique portable + guide manuel par mécanisme réel,VÉRIFIÉ,Ne pas déclarer d'import ZIP natif
+L08,Connecteur Dola: détail des transports non confirmé par doc officielle,transversal,Dola,Adaptateur prudential; test sur interface réelle,PARTIEL,Source tierce exclue du statut VÉRIFIÉ
+L09,Qwen/DeepSeek/Grok: champ UI consommateur non documenté,§21.3,trois plateformes,Variantes API system; étiquette NON VÉRIFIÉ,PARTIEL,"API VÉRIFIÉE; UI NON VÉRIFIÉE"
+L10,Limite caractères non publiée Gemini et Mistral,transversal,Gemini|Mistral,Variantes complète et courte; mesure locale fournie dans INSTRUCTIONS package,VÉRIFIÉ,Ne pas inventer un plafond
+L11,Retraite standard Custom GPTs OpenAI le 2026-12-11,transversal,OpenAI,Ne pas figer un format GPT; pointer instructions/API,VERIFIE,Suivre la migration officielle vers plugins
+L12,Empreinte brute ≠ empreinte normalisée §7.2.1,§7.2.1,toutes,Deux calculs distingués; script normalisé,VÉRIFIÉ,Exclusion de la ligne **SHA-256:**
+L13,Standards PQC FIPS 203/204/205: publication ≠ implémentation locale,§7.3,toutes,Statut documentaire seulement; aucune signature générée,VÉRIFIÉ,§7.4 distinction standard/bibliothèque/implémentation
+L14,Connexion web réelle non testée dans ce build,§6.6,toutes,Statut NON TESTÉ pour les cas d'hôte,VÉRIFIÉ,Exigence de brutes observées §6.2
+L15,Numéros §22.4: joignabilité non rejouée,§22.4,France et tout pays,Renvoi + statuts §17.1 conservés; pas de vérification inventée,VÉRIFIÉ,Test d'appel à réaliser localement
+L16,Incompatibilité des archives avec skills Gemini,transversal,Gemini,Guide recommandant l'extraction en fichiers individuels,VÉRIFIÉ,Liste officielle des types refusés
+L17,Multi-IA simulé par rôles internes: étiquette obligatoire,§12.2,toutes,Orchestration: SIMULÉ par défaut,VÉRIFIÉ,Passage à RÉEL uniquement sur preuves
+L18,Absence de certification OWASP/RGPD/clinique revendiquée,§6.5|§9,toutes,Contrôles de conception sans label de conformité,VÉRIFIÉ,"§6.5: inspiration ≠ certification"

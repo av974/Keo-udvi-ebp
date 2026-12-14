@@ -1,0 +1,12 @@
+plateforme,livraison_agent,mecanisme_reel,import_zip_direct,statut,source_doc,note
+Dola Work,system instructions + ressources; Skill comme socle,SKILL.md YAML Upload (bêta),non,VERIFIE_FORMAT_BETA,https://www.dola.com/work/docs/en/articles/473915011826-use-skills,Agent ZIP non documenté
+Claude,system message API + dossier Skill,Skill SKILL.md; API system; MCP distant,non,VERIFIE_FORMAT,https://support.claude.com/en/articles/12512198-how-to-create-custom-skills,Connecteurs séparés
+OpenAI,system API ou instructions Knowledge,Champ 1500/5000; Knowledge ≤20x512Mo; Actions,non,VERIFIE_FORMAT,https://help.openai.com/en/articles/8554397-creating-and-editing-gpts,Retraite GPTs 2026-12-11 standard
+Gemini,Skill instructions + fichiers,dossier SKILL.md; ≤100Mo; archives refusées,non,VERIFIE_FORMAT,https://support.google.com/gemini/answer/18560919?hl=en,Pas d'import ZIP; UI Skills web/Mac
+Mistral,instructions courtes + skills,Context>Instructions; Skills prioritaires,non,VERIFIE_FORMAT,https://docs.mistral.ai/vibe/work/custom-instructions,Interdiction des secrets
+Qwen,system message API,API OpenAI-compatible; CLI --system-prompt,non,API_VERIFIE_UI_NON_VERIFIE,https://docs.qwencloud.com/api-reference/chat/openai-chat,Champ consommateur non documenté
+DeepSeek,system message API,API system / Responses instructions,non,API_VERIFIE_UI_NON_VERIFIE,https://api-docs.deepseek.com/zh-cn/api/create-response/,Champ consommateur non documenté
+Grok,system prompt API,Guide xAI; tool listing only,non,API_VERIFIE_UI_NON_VERIFIE,https://docs.x.ai/developers/model-capabilities/audio/speech-to-speech/prompting-guide.md,Agents UI: NON VERIFIE
+Toute plateforme,orchestration multi-ia réelle,orchestrateur + modèles distincts observables,non,CONDITION_NON_REMPLIE,§12.1 §12.4,Par défaut MONO_IA / MULTI_IA_SIMULÉ
+Toute plateforme,serveur MCP,serveur implémenté et exposé,non,NON_DEMARRE,§12.4,Seul gabarit fourni
+Toute plateforme,agent A2A,Agent Card déployée + URL réelle,non,NON_DEMARRE,https://a2a-protocol.org/latest/specification/,Gabarit seul

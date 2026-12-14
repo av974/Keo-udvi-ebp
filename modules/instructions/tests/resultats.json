@@ -1,0 +1,124 @@
+{
+  "package": "KEO_CUSTOM_INSTRUCTIONS",
+  "horodatage_utc": "2026-12-14T13:18:56.201734+00:00",
+  "verdict_structurel": "PASS GLOBAL",
+  "pass": 6,
+  "fail": 0,
+  "mesures": [
+    {
+      "fichier": "platforms/chatgpt/instructions-free.txt",
+      "label": "ChatGPT Free/Go (VÉRIFIÉ)",
+      "caracteres": 1374,
+      "limite": 1500,
+      "fit": "OUI"
+    },
+    {
+      "fichier": "platforms/chatgpt/instructions-paid.txt",
+      "label": "ChatGPT payants (VÉRIFIÉ)",
+      "caracteres": 3267,
+      "limite": 5000,
+      "fit": "OUI"
+    },
+    {
+      "fichier": "platforms/mistral/instructions-courtes.md",
+      "label": "Mistral: pas de seuil publié; visée courte",
+      "caracteres": 1587,
+      "limite": "NON_PUBLIEE",
+      "fit": "N/A"
+    },
+    {
+      "fichier": "platforms/qwen/system-message.md",
+      "label": "Qwen API",
+      "caracteres": 2040,
+      "limite": "NON_PUBLIEE",
+      "fit": "N/A"
+    },
+    {
+      "fichier": "platforms/deepseek/system-message.md",
+      "label": "DeepSeek API",
+      "caracteres": 1891,
+      "limite": "NON_PUBLIEE",
+      "fit": "N/A"
+    },
+    {
+      "fichier": "platforms/grok/system-prompt.md",
+      "label": "Grok API",
+      "caracteres": 1960,
+      "limite": "NON_PUBLIEE",
+      "fit": "N/A"
+    },
+    {
+      "fichier": "platforms/claude/system-prompt.txt",
+      "label": "Claude API system",
+      "caracteres": 3213,
+      "limite": "NON_PUBLIEE",
+      "fit": "N/A"
+    },
+    {
+      "fichier": "platforms/gemini/skill-instructions.md",
+      "label": "Gemini skill",
+      "caracteres": 2343,
+      "limite": "NON_PUBLIEE",
+      "fit": "N/A"
+    },
+    {
+      "fichier": "master/KEO_INSTRUCTIONS_COMPLETE.md",
+      "label": "Variante complète (fichier joint)",
+      "caracteres": 8435,
+      "limite": "NON_PUBLIEE",
+      "fit": "N/A"
+    },
+    {
+      "fichier": "compact/KEO_INSTRUCTIONS_COMPACT.md",
+      "label": "Variante compacte",
+      "caracteres": 3478,
+      "limite": "NON_PUBLIEE",
+      "fit": "N/A"
+    },
+    {
+      "fichier": "minimal/KEO_INSTRUCTIONS_MINIMAL.md",
+      "label": "Variante minimale",
+      "caracteres": 2093,
+      "limite": "NON_PUBLIEE",
+      "fit": "N/A"
+    }
+  ],
+  "resultats": [
+    {
+      "id": "B01",
+      "description": "Source copie conforme (byte externe si présent; sinon empreinte normalisée §7.2.1)",
+      "status": "PASS",
+      "evidence": "maitre_externe=False byte=None norm=250e3e10c945d9c9…"
+    },
+    {
+      "id": "B02",
+      "description": "Longueurs mesurées et seuils officiels respectés (1500 / 5000)",
+      "status": "PASS",
+      "evidence": "depassements=[]"
+    },
+    {
+      "id": "B03",
+      "description": "Chaque fichier plateforme porte identité KEO, mode honnête et limite professionnelle",
+      "status": "PASS",
+      "evidence": "manques={}"
+    },
+    {
+      "id": "B04",
+      "description": "Aucun secret/clé détecté",
+      "status": "PASS",
+      "evidence": "[]"
+    },
+    {
+      "id": "B05",
+      "description": "coverage-matrix.csv couvre les 25 entrées (§S, §S.1, §0–§22)",
+      "status": "PASS",
+      "evidence": "lignes=25"
+    },
+    {
+      "id": "B06",
+      "description": "Fichiers de connaissance complémentaires présents",
+      "status": "PASS",
+      "evidence": "manquants=[]"
+    }
+  ]
+}

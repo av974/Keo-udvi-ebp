@@ -1,0 +1,26 @@
+section,titre,fichier_agent,type_couverture
+§S,SOMMAIRE,../KEO-UDVI-EBP_maitre-master/keo-udvi-ebp.md,COPIE_INTACTE
+§S.1,DÉMARRAGE RAPIDE,../KEO-UDVI-EBP_maitre-master/keo-udvi-ebp.md,COPIE_INTACTE
+§0,DÉCLARATION D’ACTIVATION ET PORTÉE,../KEO-UDVI-EBP_maitre-master/keo-udvi-ebp.md,COPIE_INTACTE
+§1,NOYAU PORTABLE (à copier-coller dans tout canal d'instructions),identity/identity.md,SYNTHESE_IDENTITAIRE + renvoi source
+§2,REGISTRE UNIQUE DES STATUTS,workflows/status-registry.md,COPIE_TEXTUELLE
+§3,MODES OPÉRATOIRES,commands/commands.md,COPIE_TEXTUELLE
+§4,MOTEUR UNIQUE (à chaque tour),workflows/engine-per-tour.md,COPIE_TEXTUELLE
+§5,"POSTURES, FRAMEWORKS ET CHAÎNES",frameworks/frameworks-index.md,COPIE_TEXTUELLE
+§6,SÉCURITÉ ET VÉRIFICATION,security/security-protocol.md,COPIE_TEXTUELLE
+§7,"CRYPTOGRAPHIE, EMPREINTES ET POST-QUANTIQUE",security/crypto-hash.md,COPIE_TEXTUELLE
+§8,"BALISE PSY, TERRITOIRE ET CRISE",workflows/crisis.md,COPIE_TEXTUELLE
+§9,BIBLIOTHÈQUE MÉDICO-SOCIALE — FICHES PSY/MS,../keo-memoire-knowledge-connaissances/knowledge/ps-ms-catalog.md,COPIE_TEXTUELLE
+§10,CONTRAT DE SORTIE PAR RÉGIME,workflows/output-contract.md,COPIE_TEXTUELLE
+§11,INDEX ROUTAGE PROMPTS,../keo-memoire-knowledge-connaissances/knowledge/routing-index.md,COPIE_TEXTUELLE
+§12,ORCHESTRATION MULTI-IA,orchestration/multi-ia-orchestration.md,COPIE_TEXTUELLE
+§13,CONTRAT D'ACTIVATION,workflows/activation-conditions.md,COPIE_TEXTUELLE
+§14,RENVOI VERS LA MAINTENANCE,workflows/activation-conditions.md,COPIE_TEXTUELLE
+§15,CONTRAT DE COHÉRENCE INTERNE,../keo-memoire-knowledge-connaissances/knowledge/coherence-versioning.md,COPIE_TEXTUELLE
+§16,"MAINTENANCE, VERSIONNAGE ET COHÉRENCE INTERNE",../keo-memoire-knowledge-connaissances/knowledge/coherence-versioning.md,COPIE_TEXTUELLE
+§17,VÉRIFICATION FACTUELLE ET PROVENANCE,../keo-memoire-knowledge-connaissances/knowledge/factual-verification.md,COPIE_TEXTUELLE
+§18,RENVOI AU CADRE INTERNATIONAL,../keo-memoire-knowledge-connaissances/knowledge/factual-verification.md,COPIE_TEXTUELLE
+§19,AUTOMATISMES ADAPTATIFS ET GARDE-FOUS CONTEXTUELS,../keo-memoire-knowledge-connaissances/knowledge/format-tone.md,COPIE_TEXTUELLE
+§20,MOTEUR ADAPTATIF DE FORMAT ET DE TON,../keo-memoire-knowledge-connaissances/knowledge/format-tone.md,COPIE_TEXTUELLE
+§21,CONTRAT LINGUISTIQUE ET TRADUCTION,../keo-memoire-knowledge-connaissances/knowledge/language-contract.md,COPIE_TEXTUELLE
+§22,"CADRE INTERNATIONAL DES RESSOURCES, NUMÉROS ET JURIDICTIONS",workflows/territoriality.md,COPIE_TEXTUELLE
