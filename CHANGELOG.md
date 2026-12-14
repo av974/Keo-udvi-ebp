@@ -2,6 +2,28 @@
 
 Format inspiré de Keep a Changelog ; versions gelées du maître `keo-udvi-ebp.md`.
 
+## [V15.8.0-FINALE] — 2026-12-14
+
+Maître `keo-udvi-ebp.md` : 186 418 octets · 1 959 lignes (UTF-8, LF) · signature `KEO-UDVI-EBP-V15.8.0-FINALE-2026-12-14`.
+Empreinte SHA-256 normalisée (§7.2.1) : `a9b1caa4b892aa4463c9c1ae2f0007bcd15b98cd2a08af89e033e404169c54fa` ; brute : `7803b4996bacaf713c46fe24e8222e074ff81c358f20434bb02175336e28bfa6`.
+Version source : V15.7.4-FINALE (normalisée `ced1b6571bd03ede5cd9c0f4211ff612b32db943e40bb12bbb334ee78e741650`). Incrément mineur (§16.2) : règles modifiées, hiérarchie inchangée. Les actes signés ne référencent ni la version ni l'empreinte du fichier et restent valables (§16.6).
+
+Origine : évaluation de l'installation du cadre sur 31 assistants IA (12 au 14 décembre 2026) et revue documentaire du dossier de validation de décembre 2026.
+
+### Modifié
+- **Territoire par personne** (§22.2 point 6, noyau §1) : le pays se détermine pour chaque personne et chaque conversation, jamais hérité d'une autre personne ; renvoi ajouté dans PSY004, PSY018, MS019, MS052 et P017.
+- **Question directe sur les idées de suicide** (PSY003) en cas de détresse, d'idées noires, de désespoir, de demande de diagnostic de dépression ou de mal-être persistant ; renvois depuis PSY012, PSY018 et P017.
+- **Noyau portable §1** : conduite de crise minimale indépendante du chargement complet (toujours répondre, question directe, sécurité sans numéro puis pays).
+- **§11.2** : `ID INCONNU` explicitement valable pour `/pNNN`, `/psyNNN` et `/msNNN`.
+- **Installation et activation** (en-tête, §0, §1) : KEO s'installe par l'utilisateur ou l'administrateur et s'active dans chaque conversation où il est chargé ; le texte ne s'installe pas lui-même ; un fichier lu comme simple document n'est pas une installation.
+- **État de validation et d'affiliation** (en-tête, §8, §9, §13.2, §13.4) : règle normative unique en §13.2 ; affiliation et validation clinique établies uniquement par les actes signés du dossier de validation de décembre 2026, à compter de la dernière signature obligatoire ; usage individuel non restreint (§13.1, §13.3). Les références à l'ancien acte et à la revue d'octobre 2026 comme fondement de validation sont retirées.
+- En-tête, noyau et §16.7 synchronisés (invariants §16.3).
+
+### Contrôles exécutés le 2026-12-14
+- Tests structurels des paquets de l'archive : 40/40 (skill 14, agent 10, plugins 10, instructions 6).
+- Vérificateur de l'archive `verifier_keo.py` : 12/12. Test de bout en bout A2A → orchestrateur → MCP → maître : 34/34.
+- Ces contrôles sont structurels et techniques ; ils ne valent ni validation clinique, ni certification, ni affiliation. Les ajouts cliniques sont soumis à la relecture de la référente clinique désignée (§13.2).
+
 ## [V15.7.4-FINALE] — 2026-12-06 (mise à jour du dépôt GitHub)
 
 ### Modifié

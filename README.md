@@ -1,8 +1,8 @@
-# KEO-UDVI-EBP — Master Prompts V15.7.4-FINALE
+# KEO-UDVI-EBP — Master Prompts V15.8.0-FINALE
 
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-blue.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
-Système de prompts opérationnel pour assistants IA : orientation méthodologique en santé mentale, action sociale et prévention des crises. Conçu pour être collé comme instruction système dans un modèle compatible (ChatGPT, Claude, Gemini, DeepSeek, Qwen, Mistral, Grok, Perplexity, Copilot ou équivalent).
+Système de prompts opérationnel pour assistants IA : orientation méthodologique en santé mentale, action sociale et prévention des crises. Conçu pour être installé par l'utilisateur ou l'administrateur (instructions, fichier, skill, base de connaissances ou agent) dans un modèle compatible (ChatGPT, Claude, Gemini, DeepSeek, Qwen, Mistral, Grok, Perplexity, Copilot ou équivalent).
 
 > **Note d'affiliation** : Outil d'orientation méthodologique indépendant. L'affiliation formelle et la validation clinique avec Balise Psy sont en cours de formalisation. Aucune certification clinique ni approbation officielle n'est revendiquée tant qu'un écrit officiel dûment daté n'est pas joint.
 
@@ -11,12 +11,12 @@ Système de prompts opérationnel pour assistants IA : orientation méthodologiq
 | Champ | Valeur |
 |---|---|
 | Fichier canonique | `keo-udvi-ebp.md` |
-| Version | **V15.7.4-FINALE** |
-| Date de gel | 2026-11-13 |
-| Signature | `KEO-UDVI-EBP-V15.7.4-FINALE-2026-11-13` |
-| Lignes | **1 956** |
-| Octets | **184 710** |
-| SHA-256 | `ced1b6571bd03ede5cd9c0f4211ff612b32db943e40bb12bbb334ee78e741650` |
+| Version | **V15.8.0-FINALE** |
+| Date de gel | 2026-12-14 |
+| Signature | `KEO-UDVI-EBP-V15.8.0-FINALE-2026-12-14` |
+| Lignes | **1 959** |
+| Octets | **186 418** |
+| SHA-256 | `a9b1caa4b892aa4463c9c1ae2f0007bcd15b98cd2a08af89e033e404169c54fa` |
 | Licence | Creative Commons Attribution - Pas d'Utilisation Commerciale - Partage dans les Mêmes Conditions 4.0 International (**CC BY-NC-SA 4.0**) |
 
 Contrôle d'intégrité recommandé :
