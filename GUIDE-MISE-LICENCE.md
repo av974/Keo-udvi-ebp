@@ -1,5 +1,7 @@
 # Site GitHub `av974/Keo-udvi-ebp` — diagnostic des éléments manquants et correctifs
 
+> **Document historique (diagnostic du 2026-12-06), remplacé.** Les correctifs ont été appliqués depuis : licence `LICENSE` (CC BY-NC-SA 4.0) déposée à la racine (GitHub l’affiche « NOASSERTION » : le texte n’est pas reconnu automatiquement, ce qui ne change pas la licence), `NOTICE.md` et `CITATION.cff` présents, Release [`v15.9.0-finale`](https://github.com/av974/keo-udvi-ebp/releases/tag/v15.9.0-finale) publiée le 2026-12-14. Les instructions ci-dessous (dont le tag `v15.7.4-finale`) ne sont plus à suivre.
+
 ## 1. Le manque principal : la licence
 
 Vérification de l’API GitHub le 2026-12-06 :
