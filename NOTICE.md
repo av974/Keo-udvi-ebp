@@ -17,11 +17,14 @@
 | Licence | CC BY-NC-SA 4.0 — https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode |
 | Empreinte SHA-256 | `250e3e10c945d9c9746d29c6327b8c3d42859094745657e9cf4c69b040119a36` |
 
-## 2. Acte officiel externe de référence
+## 2. Actes officiels externes de référence
 
-- Dépôt d'horodatage Copyright01 — référence **CR-2026-42292**, déposé le 2026-11-10 :
-  https://copyright01.com/certificat/15B9D5B71D889609D0906BEFFB2021E2
-- Nature du document : preuve de dépôt et d'horodatage de l'archive `av974-Keo-udvi-ebp.zip` (version de novembre 2026, V15.7.x) ; la version V15.9.0-FINALE n'est pas couverte par ce dépôt. Il ne constitue pas une certification clinique, juridique ou institutionnelle.
+- Dépôts d'antériorité Copyright01 (preuves de date ; ni validation ni affiliation) :
+  - **CR-2026-99437** — archive V15.9.0 : https://copyright01.com/certificat/904BF2834AFBDAE39F625832C2F64603
+  - **CR-2026-05908** — dépôt canonique : https://copyright01.com/certificat/B6AF5D00FBFFF273FA4017572E4A1A6E
+  - **CR-2026-49538** — site : https://copyright01.com/certificat/E38254BD5EF5FFD60D9A6E51C0B5D4C0
+  - **CR-2026-42292** (antériorité) — déposé le 2026-11-10 : https://copyright01.com/certificat/15B9D5B71D889609D0906BEFFB2021E2 — preuve de dépôt et d'horodatage de l'archive `av974-Keo-udvi-ebp.zip` (version de novembre 2026, V15.7.x).
+- Nature des documents : preuves de dépôt et d'horodatage. Ils ne constituent pas une certification clinique, juridique ou institutionnelle.
 - Toute affirmation d'affiliation formelle ou de validation clinique avec une organisation tierce reste subordonnée à un écrit officiel daté et attribuable ; à défaut, le présent NOTICE ne la certifie pas.
 
 ## 3. Attribution requise (§3(a) du LICENSE)
