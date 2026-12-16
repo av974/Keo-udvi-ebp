@@ -14,7 +14,7 @@
 | `manifests/correspondence-matrix.csv` | 3,588 | `ba8852906ab992ee7b8f2a2d46d90aebeaabdbc39e91dfbeca4bc73ac877159a` |
 | `manifests/coverage-matrix.csv` | 3,239 | `99349091f82a2b85e006675aebf2028d37882b8baf642b01a27b185d28eef587` |
 | `manifests/limitations.csv` | 4,685 | `34b784029b30c72f6aef99ecfa36accc9d12ed39c1220715312ee49acda17b80` |
-| `references/00-noyau-portable.md` | 12,297 | `e0b39e90f7f81205a5e9058d8f81fba997b6ba7a5f16a213ffdc233efd50972a` |
+| `references/00-noyau-portable.md` | 12,539 | `c0ba91c09706264a70eae7d79fb9f8dff58f7878375598c62f1b042abd781767` |
 | `references/01-registre-statuts.md` | 3,645 | `a8eddac0b18a8a1e601233379e5bb949fd50ea2cc7cff76ba8a32ca8716ee4bc` |
 | `references/02-modes-commandes.md` | 4,082 | `d41975e2efe55389a4fb03bfe0037c88d4545410fc4347a35e58f06be1bfd15c` |
 | `references/03-moteur-par-tour.md` | 2,252 | `3496abb1b0949c53c5d336776d2ac3b05e5cac49244b1bf2d39a7a9992de79fb` |
