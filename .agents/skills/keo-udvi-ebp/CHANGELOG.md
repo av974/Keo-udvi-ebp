@@ -1,5 +1,16 @@
 # CHANGELOG — KEO_SKILL
 
+## Patch métadonnées — 2026-12-16 (V15.9.0-FINALE inchangée)
+
+Correctif limité au paquet Skill, à la suite d'une revue de conformité externe ; le maître `keo-udvi-ebp.md` n'est pas modifié (signature et empreintes inchangées). Alignement de l'en-tête de `references/00-noyau-portable.md` sur le maître : réalisé dans la PR #18 (fusionnée).
+
+### Modifié
+- `SKILL.md` (§10, entrée 4) : précision que `source/keo-udvi-ebp.md` n'est pas distribué dans le paquet Skill et est conservé dans le paquet maître (renvoi vers `source/README.md`). Ferme le renvoi cosmétique relevé par la revue.
+- `documents.sha256` : empreinte de `SKILL.md` reconduite après le correctif (procédure du contrôle documentaire `controle.py`, exécuté localement avec succès).
+
+### Non modifié
+- Signature `KEO-UDVI-EBP-V15.9.0-FINALE-2026-12-14`, empreintes normalisée et brute, règles, routage, fiches et tests d'acceptation.
+
 ## V15.9.0-FINALE — 2026-12-14
 
 Source : `keo-udvi-ebp.md` V15.9.0-FINALE (2026-12-14), signature `KEO-UDVI-EBP-V15.9.0-FINALE-2026-12-14`, 188 765 octets, 1 961 lignes ; empreinte normalisée §7.2.1 `250e3e10c945d9c9746d29c6327b8c3d42859094745657e9cf4c69b040119a36` ; brute `859b4e1110a772dba8bbac5143b9f026b3bb18c0c3f782a3e56727a97227e162`.

@@ -1,6 +1,6 @@
 # Rapport des tests structurels — KEO_SKILL
 
-- Horodatage (UTC) : 2026-12-14T13:59:50.879287Z
+- Horodatage (UTC) : 2026-12-16T12:02:34.177565Z
 - Contrôles PASS : 14 · FAIL : 0 · Verdict structurel : **PASS GLOBAL**
 
 | ID | Controle | Statut | Preuve |
