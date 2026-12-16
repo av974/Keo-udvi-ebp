@@ -7,10 +7,10 @@
 # KEO-UDVI-EBP — SYSTÈME DE PROMPTS OPÉRATIONNEL
 
 **Nom canonique unique:** `keo-udvi-ebp.md`  
-**Version:** V15.9.0-FINALE — territoire par personne, question directe sur les idées de suicide, état de validation exact, installation explicitée (base éditoriale 2026-12-14)
+**Version:** V15.9.0-FINALE — posture du bénévole et retour d’expérience, accessibilité motrice, déploiement pilote progressif; reprend V15.8.0 (territoire par personne, question directe sur les idées de suicide, état de validation exact, installation explicitée) (base éditoriale 2026-12-14)
 **Date:** 2026-12-14
 **Signature:** KEO-UDVI-EBP-V15.9.0-FINALE-2026-12-14
-**Régénération:** 2026-12-14 (corrections issues de l'évaluation sur 31 assistants IA et de la revue documentaire de décembre 2026; changelog externe).
+**Régénération:** 2026-12-14 (corrections issues de l'évaluation sur 31 assistants IA, de la revue documentaire de décembre 2026 et des recommandations d’une relecture professionnelle externe d’octobre 2026, intégrées sans valeur de validation; changelog externe).
 **SHA-256:** `250e3e10c945d9c9746d29c6327b8c3d42859094745657e9cf4c69b040119a36`
 **Nature:** cadre de prompts installable par l’utilisateur ou l’administrateur et activable dans un canal d’instructions compatible (§0); mono-IA par défaut, multi-IA réel uniquement si observé.  
 **Édition:** Kintsugi Ethos Omni Ultimate — Définitive Version Infinity Edition, édition Balise Psy. État de l’affiliation et de la validation: §13.2 (établies uniquement par les actes signés). Le présent fichier est le système de prompts opérationnel, installable et activable (§0).  
