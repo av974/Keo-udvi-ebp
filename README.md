@@ -64,6 +64,31 @@ Le résultat doit correspondre à l'empreinte ci-dessus (fichier UTF-8, fins de 
 
 Le présent dépôt fournit un cadre méthodologique d'information et d'orientation, fourni « tel quel », sans garantie (section 5 du `LICENSE`). Il ne remplace aucun professionnel de santé, service social, dispositif juridique ou service de secours. En danger immédiat, contactez les secours de votre territoire.
 
+## Plugin KEO et serveur MCP public
+
+Le dépôt est aussi un plugin Claude Code : la compétence [keo-udvi-ebp](.agents/skills/keo-udvi-ebp/SKILL.md) et la connexion au serveur MCP public **KEO Knowledge Bridge**, `https://keo-knowledge-bridge.lovable.app/mcp`. Ce serveur fonctionne en lecture seule, sans authentification. Il expose huit outils : `keo_status`, `keo_list`, `keo_read`, `keo_search`, `keo_psy_fiche`, `keo_ms_fiche`, `keo_crisis_protocol` et `local_sha256`. Le maître n'est pas dupliqué : le plugin utilise le dossier de compétence existant ([plugin.json](.claude-plugin/plugin.json), [marketplace.json](.claude-plugin/marketplace.json)).
+
+**Claude Code** (2.1.275 ou ultérieur) :
+
+```text
+/plugin install keo-udvi-ebp --marketplace av974/keo-udvi-ebp
+```
+
+Ou en deux étapes : `/plugin marketplace add av974/Keo-udvi-ebp`, puis `/plugin install keo-udvi-ebp@keo-udvi-ebp`. Pour le serveur seul : `claude mcp add --transport http keo https://keo-knowledge-bridge.lovable.app/mcp`.
+
+**Autres clients MCP** (serveur seul, sans la compétence) :
+
+| Client | Configuration |
+|---|---|
+| VS Code (Copilot) | `.vscode/mcp.json` : `{"servers": {"keo": {"type": "http", "url": "https://keo-knowledge-bridge.lovable.app/mcp"}}}` |
+| Cursor | `.cursor/mcp.json` : `{"mcpServers": {"keo": {"url": "https://keo-knowledge-bridge.lovable.app/mcp"}}}` |
+| Gemini CLI | `settings.json` : `{"mcpServers": {"keo": {"httpUrl": "https://keo-knowledge-bridge.lovable.app/mcp"}}}` |
+| Claude (web, desktop), autres | Connecteur personnalisé : coller l'URL, authentification « Aucune » |
+
+État au 19/12/2026 : l'installation du plugin dans Claude Code et la connexion au serveur ont été testées (compétence chargée, serveur « Connected »). Les configurations VS Code, Cursor et Gemini CLI suivent le format documenté par chaque outil et n'ont pas été testées ici. Chaque plateforme demande sa propre autorisation et certaines n'acceptent pas les serveurs MCP distants.
+
+**Confidentialité.** Le serveur ne demande aucun compte ni aucune donnée personnelle. N'y envoyez jamais de situation personnelle ni de donnée de santé : les requêtes transitent par l'hébergeur du serveur (Lovable), dont la journalisation n'est pas maîtrisée par ce dépôt.
+
 ## Utiliser l’agent KEO
 
 - **Codex** — ouvrir ce dépôt. Les consignes figurent dans [AGENTS.md](AGENTS.md). Exemple de demande « KEO:ACTIVER puis vérifie la cohérence des fiches et du maître ».
