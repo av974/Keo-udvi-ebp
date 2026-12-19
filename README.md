@@ -66,15 +66,17 @@ Le présent dépôt fournit un cadre méthodologique d'information et d'orientat
 
 ## Plugin KEO et serveur MCP public
 
-Le dépôt est aussi un plugin Claude Code : la compétence [keo-udvi-ebp](.agents/skills/keo-udvi-ebp/SKILL.md) et la connexion au serveur MCP public **KEO Knowledge Bridge**, `https://keo-knowledge-bridge.lovable.app/mcp`. Ce serveur fonctionne en lecture seule, sans authentification. Il expose huit outils : `keo_status`, `keo_list`, `keo_read`, `keo_search`, `keo_psy_fiche`, `keo_ms_fiche`, `keo_crisis_protocol` et `local_sha256`. Le maître n'est pas dupliqué : le plugin utilise le dossier de compétence existant ([plugin.json](.claude-plugin/plugin.json), [marketplace.json](.claude-plugin/marketplace.json)).
+Le dépôt est aussi un plugin Claude Code : la compétence [keo-udvi-ebp](.agents/skills/keo-udvi-ebp/SKILL.md) et la connexion au serveur MCP public **KEO Knowledge Bridge**, `https://keo-knowledge-bridge.lovable.app/mcp`. Ce serveur fonctionne en lecture seule, sans authentification. Il expose huit outils : `keo_status`, `keo_list`, `keo_read`, `keo_search`, `keo_psy_fiche`, `keo_ms_fiche`, `keo_crisis_protocol` et `local_sha256`. Dans ce dépôt, le maître n'est pas dupliqué : le plugin utilise le dossier de compétence existant ([plugin.json](.claude-plugin/plugin.json), [marketplace.json](.claude-plugin/marketplace.json)).
 
-**Claude Code** (2.1.275 ou ultérieur) :
+**Claude Code** (testé avec la version 2.1.353) :
 
 ```text
-/plugin install keo-udvi-ebp --marketplace av974/keo-udvi-ebp
+/plugin marketplace add av974/Keo-udvi-ebp
+/plugin install keo-udvi-ebp@keo-udvi-ebp
 ```
 
-Ou en deux étapes : `/plugin marketplace add av974/Keo-udvi-ebp`, puis `/plugin install keo-udvi-ebp@keo-udvi-ebp`. Pour le serveur seul : `claude mcp add --transport http keo https://keo-knowledge-bridge.lovable.app/mcp`.
+Le ZIP autonome du dépôt `av974/KEO-UDVI-EBP-PACK` (dossier `plugin/`) contient, lui, une copie du maître dans `skills/keo-udvi-ebp/source/`, pour les plateformes qui n'ont pas accès au dépôt. 
+Pour le serveur seul : `claude mcp add --transport http keo-knowledge-bridge https://keo-knowledge-bridge.lovable.app/mcp`.
 
 **Autres clients MCP** (serveur seul, sans la compétence) :
 
@@ -85,7 +87,7 @@ Ou en deux étapes : `/plugin marketplace add av974/Keo-udvi-ebp`, puis `/plugin
 | Gemini CLI | `settings.json` : `{"mcpServers": {"keo": {"httpUrl": "https://keo-knowledge-bridge.lovable.app/mcp"}}}` |
 | Claude (web, desktop), autres | Connecteur personnalisé : coller l'URL, authentification « Aucune » |
 
-État au 19/12/2026 : l'installation du plugin dans Claude Code et la connexion au serveur ont été testées (compétence chargée, serveur « Connected »). Les configurations VS Code, Cursor et Gemini CLI suivent le format documenté par chaque outil et n'ont pas été testées ici. Chaque plateforme demande sa propre autorisation et certaines n'acceptent pas les serveurs MCP distants.
+État au 19/12/2026 : l'installation du plugin dans Claude Code et la connexion au serveur ont été testées (compétence chargée, serveur « Connected »). Les configurations VS Code, Cursor et Gemini CLI suivent le format habituel de chaque outil et n'ont pas été testées ici. Chaque plateforme demande sa propre autorisation et certaines n'acceptent pas les serveurs MCP distants.
 
 **Confidentialité.** Le serveur ne demande aucun compte ni aucune donnée personnelle. N'y envoyez jamais de situation personnelle ni de donnée de santé : les requêtes transitent par l'hébergeur du serveur (Lovable), dont la journalisation n'est pas maîtrisée par ce dépôt.
 
