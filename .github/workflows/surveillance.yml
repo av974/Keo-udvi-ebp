@@ -19,10 +19,6 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
-      - name: Tableau de bord
-        env:
-          MODE: ${{ github.event.schedule == '13,43 * * * *' && 'rapide' || 'complet' }}
-        run: python3 surveillance/bilan.py "$MODE"
       - name: Préparer une sauvegarde du code versionné
         if: success() && github.event_name != 'schedule'
         run: |
@@ -41,3 +37,8 @@ jobs:
             KEO-*.zip
             SHA256SUMS
           retention-days: 30
+      - name: Tableau de bord
+        if: ${{ !cancelled() }}
+        env:
+          MODE: ${{ github.event.schedule == '13,43 * * * *' && 'rapide' || 'complet' }}
+        run: python3 surveillance/bilan.py "$MODE"

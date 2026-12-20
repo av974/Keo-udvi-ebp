@@ -21,3 +21,5 @@ Le mode local convient à Codex et Claude Code. Les deux autres modes utilisent 
 Le bilan complet appelle les huit outils MCP. Les 90 fiches sont comparées dans le texte du maître. Quatre appels témoins vérifient en plus les fonctions de consultation individuelle. Le contrôle ne mesure pas la qualité de réponses générées par un modèle.
 
 Un accès Lovable refusé (403) rend le bilan incomplet et fait échouer le contrôle, sans conclure à une panne publique. Examiner le journal avant toute intervention. Les propositions de modification sont soumises aux contrôles locaux sans solliciter Lovable. Avant conservation d’un ZIP, la CI vérifie son empreinte et son intégrité, puis réexécute les contrôles locaux sur une extraction temporaire.
+
+Le ZIP est vérifié puis sauvegardé avant les contrôles réseau. Une indisponibilité externe ne bloque donc pas la conservation du code. Pour les sites, deux nouvelles tentatives au plus sont prévues après une erreur transitoire.
