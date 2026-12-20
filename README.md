@@ -1,5 +1,9 @@
 # KEO-UDVI-EBP — Master Prompts V15.9.0-FINALE
 
+**KEO MCP en lecture seule** — [Plugin Agent Plugins 1.0](https://github.com/av974/KEO-UDVI-EBP-PACK/raw/refs/heads/main/mcp/KEO-Plugin-MCP.zip) · [Kit multiplateforme](https://github.com/av974/KEO-UDVI-EBP-PACK/raw/refs/heads/main/mcp/KEO-Kit-MCP.zip) · [Extension locale MCPB](https://github.com/av974/KEO-UDVI-EBP-PACK/raw/refs/heads/main/mcp/KEO-Local.mcpb) · [Installation et empreintes](https://github.com/av974/KEO-UDVI-EBP-PACK#connexion-mcp-et-téléchargements).
+
+Serveur distant `https://keo-knowledge-bridge.lovable.app/mcp`. Choisir une seule variante par client et vérifier l’appel à `keo_status`. Ne transmettre aucune donnée personnelle ou de santé au serveur.
+
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-blue.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
 Système de prompts opérationnel pour assistants IA : orientation méthodologique en santé mentale, action sociale et prévention des crises. Conçu pour être installé par l'utilisateur ou l'administrateur (instructions, fichier, skill, base de connaissances ou agent) dans un modèle compatible (ChatGPT, Claude, Gemini, DeepSeek, Qwen, Mistral, Grok, Perplexity, Copilot ou équivalent).
