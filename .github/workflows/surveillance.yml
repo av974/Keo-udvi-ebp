@@ -1,0 +1,38 @@
+name: Surveillance KEO
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: '13,43 * * * *'
+    - cron: '24 2 * * *'
+permissions:
+  contents: read
+concurrency:
+  group: keo-watch-${{ github.event.schedule || github.ref }}
+  cancel-in-progress: false
+jobs:
+  surveillance:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Tableau de bord
+        env:
+          MODE: ${{ github.event.schedule == '13,43 * * * *' && 'rapide' || 'complet' }}
+        run: python3 surveillance/bilan.py "$MODE"
+      - name: Préparer une sauvegarde du code versionné
+        if: success() && github.event_name != 'schedule'
+        run: |
+          git archive --format=zip -o "KEO-$GITHUB_SHA.zip" HEAD
+          sha256sum "KEO-$GITHUB_SHA.zip" > SHA256SUMS
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: success() && github.event_name != 'schedule'
+        with:
+          name: KEO-source-${{ github.sha }}
+          path: |
+            KEO-*.zip
+            SHA256SUMS
+          retention-days: 30
