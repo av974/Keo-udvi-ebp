@@ -22,10 +22,15 @@ failed = False
 for title, *args in tasks:
     print('Contrôle :', title, flush=True)
     try:
-        ok = subprocess.run([sys.executable, *args], cwd=root, timeout=360 if '--full' in args else 110).returncode == 0
+        code = subprocess.run([sys.executable, *args], cwd=root, timeout=360 if '--full' in args else 110).returncode
     except subprocess.TimeoutExpired:
-        ok = False
+        code = 1
         print('Délai dépassé')
+    if code == 3 and title in ('Serveur MCP', 'Sites et dépôt historique'):
+        print('::warning::' + title + ' - accès Lovable refusé (HTTP 403), vérification externe nécessaire')
+        lines.append('| ' + title + ' | ⚠️ Lovable non vérifié (HTTP 403) |')
+        continue
+    ok = code == 0
     failed |= not ok
     lines.append('| ' + title + ' | ' + ('✅ Réussi' if ok else '❌ À vérifier dans le journal') + ' |')
 lines.extend(['', 'Contrôle technique uniquement. Aucun avis clinique.'])

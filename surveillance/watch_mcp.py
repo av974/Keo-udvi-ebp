@@ -1,5 +1,6 @@
 """KEO • Sonde MCP sans secret ni données utilisateur. Option --full : 90 fiches."""
 import argparse
+from pathlib import Path
 from urllib.error import HTTPError, URLError
 import itertools
 import json
@@ -20,7 +21,7 @@ def check(condition, label):
 
 def monitor(full=False):
     ids = itertools.count(1)
-    headers = {"Accept": "application/json, text/event-stream", "Content-Type": "application/json"}
+    headers = {"User-Agent": "KEO-Health/1.0 (+https://github.com/av974/Keo-udvi-ebp)", "Accept": "application/json, text/event-stream", "Content-Type": "application/json"}
 
     def rpc(method, params, notify=False):
         payload = {"method": method, "jsonrpc": "2.0", "params": params}
@@ -73,9 +74,17 @@ def monitor(full=False):
     check(names == EXPECTED, "Catalogue MCP différent des huit outils attendus")
     status = call("keo_status")
     check("Version : V15.9.0-FINALE" in status and "SHA-256 normalisé calculé : " + SHA in status, "Version ou empreinte")
+    if full:
+        source = "KEO-UDVI-EBP_maitre-master.zip/KEO-UDVI-EBP_maitre-master/keo-udvi-ebp.md"
+        master = (Path(__file__).resolve().parents[1] / "keo-udvi-ebp.md").read_text(encoding="utf-8")
+        for start in range(0, len(master), 60000):
+            part = call("keo_read", path=source, offset=start, limit=60000)
+            expected = master[start:start+60000]
+            check(part.partition("\n")[2].startswith(expected), f"Contenu distant à partir de {start}")
+        print("Maître distant comparé au fichier local, 90 fiches incluses.")
     total = 0
     for kind, limit in (("PSY", 30), ("MS", 60)):
-        for n in (range(1, limit + 1) if full else [1, limit]):
+        for n in [1, limit]:
             if full:
                 time.sleep(1)
             label = f"{kind}{n:03d}"
@@ -92,6 +101,9 @@ if __name__ == "__main__":
     args = parser.parse_args()
     try:
         monitor(args.full)
+    except HTTPError as exc:
+        print("MCP HTTP", exc.code)
+        sys.exit(3 if exc.code == 403 else 1)
     except Exception as exc:
         reason = str(exc) if type(exc) is ValueError else type(exc).__name__
         sys.exit("Échec MCP : " + reason)
