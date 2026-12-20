@@ -28,6 +28,11 @@ jobs:
         run: |
           git archive --format=zip -o "KEO-$GITHUB_SHA.zip" HEAD
           sha256sum "KEO-$GITHUB_SHA.zip" > SHA256SUMS
+          sha256sum -c SHA256SUMS
+          unzip -tq "KEO-$GITHUB_SHA.zip"
+          dest=$(mktemp -d)
+          unzip -q "KEO-$GITHUB_SHA.zip" -d "$dest"
+          (cd "$dest" && python3 surveillance/bilan.py local)
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: success() && github.event_name != 'schedule'
         with:

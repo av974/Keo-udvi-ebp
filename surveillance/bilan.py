@@ -27,7 +27,8 @@ for title, *args in tasks:
         code = 1
         print('Délai dépassé')
     if code == 3 and title in ('Serveur MCP', 'Sites et dépôt historique'):
-        print('::warning::' + title + ' - accès Lovable refusé (HTTP 403), vérification externe nécessaire')
+        failed = True
+        print('::error::' + title + ' - accès Lovable refusé (HTTP 403), vérification externe nécessaire')
         lines.append('| ' + title + ' | ⚠️ Lovable non vérifié (HTTP 403) |')
         continue
     ok = code == 0

@@ -16,7 +16,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
-      - run: python3 controle.py
+      - run: python3 surveillance/bilan.py local
       - run: python3 -m py_compile keo_service.py verifier.py
       - uses: actions/setup-python@v7
         with:

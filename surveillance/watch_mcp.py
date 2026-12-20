@@ -77,11 +77,16 @@ def monitor(full=False):
     if full:
         source = "KEO-UDVI-EBP_maitre-master.zip/KEO-UDVI-EBP_maitre-master/keo-udvi-ebp.md"
         master = (Path(__file__).resolve().parents[1] / "keo-udvi-ebp.md").read_text(encoding="utf-8")
+        check(source in call("keo_list", contains="/keo-udvi-ebp.md"), "Liste des sources")
+        check(SHA in call("local_sha256", path=source), "Empreinte de la source distante")
+        check(source in call("keo_search", query="MS024", max_results=1), "Recherche MS024")
+        check("### §8.3" in call("keo_crisis_protocol"), "Section de crise")
         for start in range(0, len(master), 60000):
             part = call("keo_read", path=source, offset=start, limit=60000)
             expected = master[start:start+60000]
-            check(part.partition("\n")[2].startswith(expected), f"Contenu distant à partir de {start}")
-        print("Maître distant comparé au fichier local, 90 fiches incluses.")
+            suffix = f"\n[suite : offset={start + len(expected)}]" if start + len(expected) < len(master) else ""
+            check(part.partition("\n")[2] == expected + suffix, f"Contenu distant à partir de {start}")
+        print("Source distante identique au maître local, 90 fiches incluses. Liste, recherche, SHA-256 et section de crise vérifiés.")
     total = 0
     for kind, limit in (("PSY", 30), ("MS", 60)):
         for n in [1, limit]:

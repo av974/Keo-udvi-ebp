@@ -18,4 +18,6 @@ python3 surveillance/bilan.py complet
 
 Le mode local convient à Codex et Claude Code. Les deux autres modes utilisent le réseau public. Le contrôle des fiches vérifie les identifiants et une longueur minimale. Il ne valide ni le sens des réponses ni leur sécurité clinique. Aucune situation personnelle ne doit être saisie. Aucune correction, mise en production, publication Zenodo ou demande d’archivage externe automatique. Toute évolution des références nécessite une revue humaine.
 
-Un refus HTTP 403 de Lovable apparaît comme avertissement dans le résumé. Un bilan vert avec cet avertissement ne garantit donc pas la disponibilité du service. Les autres erreurs et les divergences de contenu font échouer le bilan.
+Le bilan complet appelle les huit outils MCP. Les 90 fiches sont comparées dans le texte du maître. Quatre appels témoins vérifient en plus les fonctions de consultation individuelle. Le contrôle ne mesure pas la qualité de réponses générées par un modèle.
+
+Un accès Lovable refusé (403) rend le bilan incomplet et fait échouer le contrôle, sans conclure à une panne publique. Examiner le journal avant toute intervention. Les propositions de modification sont soumises aux contrôles locaux sans solliciter Lovable. Avant conservation d’un ZIP, la CI vérifie son empreinte et son intégrité, puis réexécute les contrôles locaux sur une extraction temporaire.
