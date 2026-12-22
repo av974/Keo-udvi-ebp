@@ -1,5 +1,15 @@
 # CHANGELOG — KEO_SKILL
 
+## V15.9.1-FINALE — 2026-12-22
+
+Source : `keo-udvi-ebp.md` V15.9.1-FINALE (2026-12-22), signature `KEO-UDVI-EBP-V15.9.1-FINALE-2026-12-22`, 189 793 octets, 1 961 lignes ; empreinte normalisée §7.2.1 `1d41a2ec61b8387e07d00392e8166fdfc80d077d2f02997796e84a85dcaaf98d` ; brute `6ba1368f089900a0b29c188a6ed81290a316c1a5baf641646c2c7215fd822f46`.
+
+Correctif de patch (§16.2) : aucune règle, fiche ni garde-fou modifié.
+
+- Noyau portable (`references/00`) réaligné sur l'en-tête du maître.
+- §22.4 et §16.7 réextraits (`references/16`, `references/12`).
+- Noms d'archives et chemins d'installation corrigés (reprise du pack du 2026-12-16).
+
 ## Patch métadonnées — 2026-12-16 (V15.9.0-FINALE inchangée)
 
 Correctif limité au paquet Skill, à la suite d'une revue de conformité externe ; le maître `keo-udvi-ebp.md` n'est pas modifié (signature et empreintes inchangées). Alignement de l'en-tête de `references/00-noyau-portable.md` sur le maître : réalisé dans la PR #18 (fusionnée).
@@ -40,7 +50,7 @@ Source : `keo-udvi-ebp.md` V15.7.4-FINALE (2026-11-13), signature `KEO-UDVI-EBP-
 
 ### Opérations réalisées
 
-1. Copie byte-identique de la source dans `source/keo-udvi-ebp.md` (empreinte vérifiée, voir `MANIFEST.md`).
+1. Références modulaires dérivées de la source ; le dossier `source/` contient un pointeur anti-doublon. Le maître complet est livré séparément dans `KEO-UDVI-EBP_maitre-master.zip`.
 2. Découpage textuel des sections §S, §S.1, §0–§22 en `references/` (16 fichiers) ; aucun contenu normatif modifié.
 3. Rédaction du `SKILL.md` : frontmatter YAML (`name`, `description`, `metadata`) + instructions opérationnelles par renvois (divulgation progressive).
 4. Rédaction de `README.md`, `INSTALL.md` (sources officielles datées et statuts), manifestes `coverage-matrix.csv`, `correspondence-matrix.csv`, `limitations.csv`.

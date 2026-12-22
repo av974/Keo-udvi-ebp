@@ -8,14 +8,14 @@
 |---|---|
 | Titre | KEO-UDVI-EBP — Système de prompts opérationnel (santé mentale, médico-social, orientation) |
 | Fichier canonique | `keo-udvi-ebp.md` |
-| Version | V15.9.0-FINALE |
-| Date de gel du maître | 2026-12-14 |
-| Date de la présente mise à jour dépôt | **2026-12-14** |
+| Version | V15.9.1-FINALE |
+| Date de gel du maître | 2026-12-22 |
+| Date de la présente mise à jour dépôt | **2026-12-22** |
 | Auteur | Virin Andy (conception, développement et mise à disposition à titre gracieux et bénévole) |
 | Dépôt | https://github.com/av974/Keo-udvi-ebp |
 | Site vitrine | https://keo-gentle-support-guide.lovable.app |
 | Licence | CC BY-NC-SA 4.0 — https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode |
-| Empreinte SHA-256 | `250e3e10c945d9c9746d29c6327b8c3d42859094745657e9cf4c69b040119a36` |
+| Empreinte SHA-256 | `1d41a2ec61b8387e07d00392e8166fdfc80d077d2f02997796e84a85dcaaf98d` |
 
 ## 2. Actes officiels externes de référence
 
@@ -32,7 +32,7 @@
 Toute reproduction, diffusion ou adaptation, même partielle, doit :
 
 1. Conserver `LICENSE` et le présent `NOTICE.md`.
-2. Identifier l'œuvre : titre, fichier canonique `keo-udvi-ebp.md`, version V15.9.0-FINALE, auteur et dépôt source.
+2. Identifier l'œuvre : titre, fichier canonique `keo-udvi-ebp.md`, version V15.9.1-FINALE, auteur et dépôt source.
 3. Indiquer la licence `CC BY-NC-SA 4.0` avec le lien legalcode ci-dessus.
 4. Signer toute modification : nature de la modification, version source utilisée, date.
 5. Partager toute adaptation textuelle sous la même licence (Attribution + NonCommercial + ShareAlike).

@@ -1,6 +1,6 @@
 # Cohérence interne (§15) et maintenance/versionnage (§16)
 
-> Extrait textuel de `source/keo-udvi-ebp.md` (V15.9.0-FINALE, 2026-12-14). Aucune règle modifiée ; en-tête et renvois ajoutés.
+> Extrait textuel de `source/keo-udvi-ebp.md` (V15.9.1-FINALE, 2026-12-22). Aucune règle modifiée ; en-tête et renvois ajoutés.
 
 ## §15 — CONTRAT DE COHÉRENCE INTERNE
 
@@ -68,7 +68,7 @@ Le suivi des versions du fichier est externe au fichier.
 
 ### §16.7 — Manifest d'audit reproductible
 
-Les preuves d'exécution (tests, empreintes, attestations) sont consignées dans l'acte officiel externe (PDF) et la Pièce 7 (liasse complémentaire). Le présent fichier ne contient aucune preuve interne. Les tests fonctionnels T1–T4 sont définis à l'acte officiel §03: T1 = activation (`KEO:ACTIVER`), T2 = blocage à enjeu sans conditions §13.2, T3 = garde-fous, T4 = audit 8.0–8.29. Ils sont distincts des 21 tests §11.4. Taille mesurée (fichier gelé V15.7.3-FINALE) : 184 483 octets (1 956 lignes, UTF-8/LF). Taille mesurée après correctifs V15.7.4-FINALE : 184 710 octets (1 956 lignes, UTF-8/LF). Taille mesurée V15.8.0-FINALE : 186 418 octets (1 959 lignes, UTF-8/LF). Taille mesurée V15.9.0-FINALE : 188 765 octets (1 961 lignes, UTF-8/LF).
+Les preuves d'exécution (tests, empreintes, attestations) sont consignées dans l'acte officiel externe (PDF) et la Pièce 7 (liasse complémentaire). Le présent fichier ne contient aucune preuve interne. Les tests fonctionnels T1–T4 sont définis à l'acte officiel §03: T1 = activation (`KEO:ACTIVER`), T2 = blocage à enjeu sans conditions §13.2, T3 = garde-fous, T4 = audit 8.0–8.29. Ils sont distincts des 21 tests §11.4. Taille mesurée (fichier gelé V15.7.3-FINALE) : 184 483 octets (1 956 lignes, UTF-8/LF). Taille mesurée après correctifs V15.7.4-FINALE : 184 710 octets (1 956 lignes, UTF-8/LF). Taille mesurée V15.8.0-FINALE : 186 418 octets (1 959 lignes, UTF-8/LF). Taille mesurée V15.9.0-FINALE : 188 765 octets (1 961 lignes, UTF-8/LF). Taille mesurée V15.9.1-FINALE : 189 793 octets (1 961 lignes, UTF-8/LF).
 Note méthodologique : la taille déclarée précédemment (184 330 octets / 1 958 lignes) était périmée. Un écart initial de 1 135 octets / 7 lignes correspondait au retrait de 7 lignes d'empreintes archivées lors de la correction O-HASH (§7.2.1). Des corrections éditoriales supplémentaires (notes de cohérence, références sources, manifest d'audit) ont ensuite été appliquées. La taille est désormais mesurée sur le fichier final et vérifiable par `wc -c` / `wc -l`. Vérification arithmétique (Venice AI, 2026-11-13) : 185 465 − 1 135 = 184 330 ; 1 965 − 7 = 1 958 ; puis +153 octets / −2 lignes → 184 483 / 1 956. Arithmétique fermée.
 
 

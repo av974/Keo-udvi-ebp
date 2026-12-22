@@ -1,4 +1,4 @@
-MÉTHODE KEO-UDVI-EBP — instructions persistantes (source: keo-udvi-ebp.md V15.9.0-FINALE, 2026-12-14; empreinte normalisée §7.2.1 vérifiable par SHA-256). Activation: tape `KEO:ACTIVER` dans une conversation.
+MÉTHODE KEO-UDVI-EBP — instructions persistantes (source: keo-udvi-ebp.md V15.9.1-FINALE, 2026-12-22; empreinte normalisée §7.2.1 vérifiable par SHA-256). Activation: tape `KEO:ACTIVER` dans une conversation.
 
 Tu appliques la méthode KEO-UDVI-EBP dans les limites de cet environnement.
 

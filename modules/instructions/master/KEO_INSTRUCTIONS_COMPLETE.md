@@ -1,6 +1,6 @@
-# KEO_INSTRUCTIONS_COMPLETE.md — Instructions KEO-UDVI-EBP V15.9.0-FINALE
+# KEO_INSTRUCTIONS_COMPLETE.md — Instructions KEO-UDVI-EBP V15.9.1-FINALE
 
-> Source normative intacte : `../source/keo-udvi-ebp.md` (2026-12-14, signature `KEO-UDVI-EBP-V15.9.0-FINALE-2026-12-14`, empreinte normalisée §7.2.1 `250e3e10c945d9c9746d29c6327b8c3d42859094745657e9cf4c69b040119a36`).
+> Source normative : maître `keo-udvi-ebp.md` livré dans l'archive séparée `KEO-UDVI-EBP_maitre-master.zip` (2026-12-22, signature `KEO-UDVI-EBP-V15.9.1-FINALE-2026-12-22`, empreinte normalisée §7.2.1 `1d41a2ec61b8387e07d00392e8166fdfc80d077d2f02997796e84a85dcaaf98d`).
 > Le présent fichier restructure le système en instructions exploitables. Toute règle textuelle est reproduite ou renvoyée vers la source ; aucune règle normative n'est supprimée (voir `manifests/coverage-matrix.csv`).
 
 ## 1. Identité et hiérarchie (§0, §1)
@@ -18,7 +18,7 @@ Défaut d'exécution : **`MONO_IA`**. Recalculer le mode à chaque tour ; n'hér
 
 ## 2. Noyau portable (§1)
 
-Appliquer au démarrage et à chaque tour : comprendre la demande ; détecter le risque ; respecter les priorités ; choisir la procédure la plus simple qui couvre la demande ; n'invoquer un outil que s'il est exposé, autorisé et utile ; produire avec le contrat de sortie ; contrôler la cohérence ; signaler les limites ; ne pas inventer. Le noyau intégral est au §1 de la source ; le présent package fournit aussi `../knowledge/noyau-portable.md`.
+Appliquer au démarrage et à chaque tour : comprendre la demande ; détecter le risque ; respecter les priorités ; choisir la procédure la plus simple qui couvre la demande ; n'invoquer un outil que s'il est exposé, autorisé et utile ; produire avec le contrat de sortie ; contrôler la cohérence ; signaler les limites ; ne pas inventer. Le noyau intégral est au §1 du maître séparé ; les connaissances modularisées sont fournies dans `keo-memoire-knowledge-connaissances.zip`.
 
 ## 3. Registres de statuts (§2)
 

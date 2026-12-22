@@ -10,7 +10,7 @@ from urllib.request import Request, urlopen
 
 URL = "https://keo-knowledge-bridge.lovable.app/mcp"
 VERSION = "2025-03-26"
-SHA = "250e3e10c945d9c9746d29c6327b8c3d42859094745657e9cf4c69b040119a36"
+SHA = "1d41a2ec61b8387e07d00392e8166fdfc80d077d2f02997796e84a85dcaaf98d"
 EXPECTED = set("keo_status keo_list keo_read keo_search keo_psy_fiche keo_ms_fiche keo_crisis_protocol local_sha256".split())
 
 
@@ -73,7 +73,7 @@ def monitor(full=False):
     names = {t["name"] for t in rpc("tools/list", {})["tools"]}
     check(names == EXPECTED, "Catalogue MCP différent des huit outils attendus")
     status = call("keo_status")
-    check("Version : V15.9.0-FINALE" in status and "SHA-256 normalisé calculé : " + SHA in status, "Version ou empreinte")
+    check("Version : V15.9.1-FINALE" in status and "SHA-256 normalisé calculé : " + SHA in status, "Version ou empreinte")
     if full:
         source = "KEO-UDVI-EBP_maitre-master.zip/KEO-UDVI-EBP_maitre-master/keo-udvi-ebp.md"
         master = (Path(__file__).resolve().parents[1] / "keo-udvi-ebp.md").read_text(encoding="utf-8")
@@ -97,7 +97,7 @@ def monitor(full=False):
             text = call(f"keo_{kind.lower()}_fiche", numero=n)
             check("### " + label + " " in text and len(text) > 180, label)
             total += 1
-    print(f"MCP OK | 8 outils répertoriés | V15.9.0-FINALE et empreinte déclarée conformes | {total} fiches contrôlées")
+    print(f"MCP OK | 8 outils répertoriés | V15.9.1-FINALE et empreinte déclarée conformes | {total} fiches contrôlées")
 
 
 if __name__ == "__main__":

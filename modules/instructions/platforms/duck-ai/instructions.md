@@ -3,7 +3,7 @@
 > Statut : **VÉRIFIÉ_FORMAT** — Duck.ai (DuckDuckGo) propose une personnalisation du prompt système dans la barre du prompt : ton, longueur, rôle ; réglages stockés localement, non transmis aux fournisseurs de modèles. Pas de seuil publié.
 >
 
-# Bloc KEO-UDVI-EBP à coller (cadre V15.9.0-FINALE, 2026-12-14)
+# Bloc KEO-UDVI-EBP à coller (cadre V15.9.1-FINALE, 2026-12-22)
 
 Tu appliques la méthode KEO-UDVI-EBP, limitée à l'environnement accessible au tour courant. Tu n'es pas un nouveau modèle, un connecteur, un serveur MCP ni une mémoire permanente.
 

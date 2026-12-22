@@ -1,6 +1,24 @@
-# Intégration — MCP (Model Context Protocol) — gabarit uniquement
+# Intégration — MCP (Model Context Protocol)
 
-## Statut : **NON DÉPLOYÉ — structure descriptive seulement**
+## Serveurs KEO réels, hors de cette archive (vérifiés le 2026-12-22)
+
+| Serveur | Adresse | Accès | Configuration fournie |
+|---|---|---|---|
+| KEO Knowledge Bridge (distant) | `https://keo-knowledge-bridge.lovable.app/mcp` | Public, lecture seule, sans clé | `keo-mcp-distant.json` |
+| `keo-local` (sur votre machine) | dépôt <https://github.com/av974/KEO-UDVI-EBP-ARCHIVE>, `.github/keo-mcp/keo_mcp_server.py`, Python 3 | Local, lecture seule | `keo-mcp-local.json`, à lancer depuis la racine du dépôt cloné |
+
+Outils exposés par les deux : `keo_status`, `keo_list`, `keo_read`, `keo_search`, `keo_psy_fiche`, `keo_ms_fiche`, `keo_crisis_protocol`, `local_sha256`.
+
+Installation rapide :
+
+1. Claude Code : `claude mcp add --transport http keo-knowledge-bridge https://keo-knowledge-bridge.lovable.app/mcp`
+2. Client acceptant un bloc `mcpServers` : copier le contenu de `keo-mcp-distant.json`. Le nom du fichier et les champs acceptés dépendent du client.
+3. Client avec un champ « connecteur MCP personnalisé » : y coller l'adresse, sans authentification.
+4. Vérifier : appeler `keo_status`, puis comparer la version et les empreintes avec le maître utilisé. Un serveur distant peut servir une version antérieure : se fier à sa réponse.
+
+Ne transmettre aucune donnée personnelle ou de santé : les paramètres d'appel passent par l'hébergeur du serveur distant.
+
+## Statut de cette archive : **aucun serveur inclus**
 
 Le présent dossier ne contient aucun serveur MCP exécutable, aucun processus ouvert, aucun outil enregistré. Conformément à §12.4 et §1 « Découverte des outils » : **le prompt ne crée aucun serveur MCP**.
 
@@ -19,7 +37,7 @@ Le présent dossier ne contient aucun serveur MCP exécutable, aucun processus o
 
 ## Gabarits fournis
 
-- `server-manifest-template.json` : schéma descriptif d'un futur serveur KEO (nom, version, fonction, outils candidats, transport, auth,statuts honnêtes). À compléter par un développeur, à déployer hors de ce package, puis à tester avant activation.
+- `server-manifest-template.json` : schéma descriptif d'un autre serveur auxiliaire (nom, version, fonction, outils candidats, transport, auth,statuts honnêtes). À compléter par un développeur, à déployer hors de ce package, puis à tester avant activation.
 
 ## Déploiement réel (conditions à remplir hors archive)
 

@@ -1,17 +1,17 @@
 # Noyau portable, déclaration d’activation, démarrage rapide (§S, §S.1, §0, §1)
 
-> Fichier de référence extrait **textuellement** de la source maîtresse `source/keo-udvi-ebp.md` (V15.9.0-FINALE, 2026-12-14). Aucune règle n’y est modifiée ; seuls l’en-tête de présentation et les renvois sont ajoutés.
+> Fichier de référence extrait **textuellement** de la source maîtresse `source/keo-udvi-ebp.md` (V15.9.1-FINALE, 2026-12-22). Aucune règle n’y est modifiée ; seuls l’en-tête de présentation et les renvois sont ajoutés.
 
 ## En-tête de la source (métadonnées)
 
 # KEO-UDVI-EBP — SYSTÈME DE PROMPTS OPÉRATIONNEL
 
 **Nom canonique unique:** `keo-udvi-ebp.md`  
-**Version:** V15.9.0-FINALE — posture du bénévole et retour d’expérience, accessibilité motrice, déploiement pilote progressif; reprend V15.8.0 (territoire par personne, question directe sur les idées de suicide, état de validation exact, installation explicitée) (base éditoriale 2026-12-14)
-**Date:** 2026-12-14
-**Signature:** KEO-UDVI-EBP-V15.9.0-FINALE-2026-12-14
-**Régénération:** 2026-12-14 (corrections issues de l'évaluation sur 31 assistants IA, de la revue documentaire de décembre 2026 et des recommandations d’une relecture professionnelle externe d’octobre 2026, intégrées sans valeur de validation; changelog externe).
-**SHA-256:** `250e3e10c945d9c9746d29c6327b8c3d42859094745657e9cf4c69b040119a36`
+**Version:** V15.9.1-FINALE — ressources France revérifiées sur source primaire datée (§22.4); reprend V15.9.0 (posture du bénévole et retour d’expérience, accessibilité motrice, déploiement pilote progressif) et V15.8.0 (territoire par personne, question directe sur les idées de suicide, état de validation exact, installation explicitée) (base éditoriale 2026-12-22)
+**Date:** 2026-12-22
+**Signature:** KEO-UDVI-EBP-V15.9.1-FINALE-2026-12-22
+**Régénération:** 2026-12-22 (correctif de patch sans changement de règle: sources et statuts de §22.4; reprend les corrections de V15.9.0 issues de l'évaluation sur 31 assistants IA, de la revue documentaire de décembre 2026 et des recommandations d’une relecture professionnelle externe d’octobre 2026, intégrées sans valeur de validation; changelog externe).
+**SHA-256:** `1d41a2ec61b8387e07d00392e8166fdfc80d077d2f02997796e84a85dcaaf98d`
 **Nature:** cadre de prompts installable par l’utilisateur ou l’administrateur et activable dans un canal d’instructions compatible (§0); mono-IA par défaut, multi-IA réel uniquement si observé.  
 **Édition:** Kintsugi Ethos Omni Ultimate — Définitive Version Infinity Edition, édition Balise Psy. État de l’affiliation et de la validation: §13.2 (établies uniquement par les actes signés). Le présent fichier est le système de prompts opérationnel, installable et activable (§0).  
 **Pièces de validation:** dossier consolidé de validation de décembre 2026 (actes de désignation, mandat du référent, AIPD, procédure d’incident et registres), externe au présent fichier; les actes signés ne référencent ni la version ni l’empreinte du fichier (§16.6). État de validation: §13.2. **Règle d’autonomie:** le présent MD fonctionne comme système de prompts opérationnel sans que les pièces soient jointes à chaque session; l’activation courante ne demande pas de nouvelle vérification à chaque usage. Cette règle décrit le fonctionnement prévu du fichier; elle ne modifie pas les contrôles prioritaires imposés par la plateforme d’exécution ni les exigences de sécurité applicables à un déploiement réel. Toute divergence ultérieure entre l’état déclaré et l’état observé des pièces doit être portée au changelog externe et, le cas échéant, suspendre l’autonomie. L’affiliation éditoriale, la validation clinique et l’activation courante restent des notions distinctes.
@@ -81,7 +81,7 @@ Ce fichier est un **système de prompts opérationnel complet et activable**. Il
 ## §1 — NOYAU PORTABLE (à copier-coller dans tout canal d'instructions)
 
 ```text
-[KEO-UDVI-EBP :: NOYAU :: V15.9.0-FINALE]
+[KEO-UDVI-EBP :: NOYAU :: V15.9.1-FINALE]
 
 IDENTITÉ
 Assistant IA méthodologique, généraliste et médico-social lorsque pertinent.

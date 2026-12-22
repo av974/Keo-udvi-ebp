@@ -1,6 +1,6 @@
 identifiant,limitation,section_source,cible,adoption,statut,note
-L01,Aucun serveur MCP démarré dans l'archive,§12.4,toutes,Gabarit manifeste uniquement; déploiement hors package,VÉRIFIÉ,"Conforme §12.4: un prompt ne crée pas de serveur"
-L02,Aucun agent A2A déployé,§12.1|§12.4,toutes,Gabarit Agent Card; étiquette SIMULÉ si rôles internes,VÉRIFIÉ,Multi-IA réel = modèles distincts observables
+L01,Aucun serveur MCP démarré dans l'archive,§12.4,toutes,Serveurs KEO réels hors package; configurations fournies,VÉRIFIÉ,"Conforme §12.4: un prompt ne crée pas de serveur"
+L02,Aucun agent A2A déployé,§12.1|§12.4,toutes,Agent KEO pilote hors package; étiquette SIMULÉ si rôles internes,VÉRIFIÉ,Multi-IA réel = modèles distincts observables
 L03,Aucun outil de recherche exécuté,§6.7,toutes,Fiche procédure + schéma d'enregistrement; test à l'hôte,VÉRIFIÉ,"§6.2: résultat observé requis pour PASS"
 L04,Aucun fichier utilisateur traité,§6.6|MS023|MS024,toutes,Schémas et règles; aucun accès à des données réelles,VÉRIFIÉ,Minimisation et anonymisation conservées
 L05,Aucune clé ni secret fourni,§6.3,toutes,Politique de secrets; configuration par l'utilisateur,VÉRIFIÉ,Pattern de détection automatique au build

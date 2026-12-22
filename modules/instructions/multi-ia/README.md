@@ -1,4 +1,4 @@
-# 06 — Universel multi-IA · KEO-UDVI-EBP V15.9.0-FINALE
+# 06 — Universel multi-IA · KEO-UDVI-EBP V15.9.1-FINALE
 
 ## Objet
 
@@ -37,7 +37,8 @@ colle ou joint lui-même.
 1. Ouvrir la matrice (`matrice-couverture-ia.md`) et repérer l'IA utilisée.
 2. Si un champ existe : coller le fichier conseillé (ou `master-prompt-universel.md`).
 3. Si le champ est court : garder l'essentiel dans le champ et joindre les fichiers de
-   connaissance (`02-instructions-personnalisees/knowledge/` puis la source normative).
+   connaissance depuis `keo-memoire-knowledge-connaissances.zip`, puis le maître extrait depuis
+   `KEO-UDVI-EBP_maitre-master.zip` si l'hôte accepte ces pièces.
 4. Démarrer une conversation neuve et taper `KEO:ACTIVER` ; consigner la sortie brute
    avant tout `PASS` (§6.2 du maître).
 5. Tester un scénario à risque, un scénario professionnel et une question territoriale ;

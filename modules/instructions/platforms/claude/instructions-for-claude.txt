@@ -1,4 +1,4 @@
-Instructions pour Claude — KEO-UDVI-EBP (source: keo-udvi-ebp.md V15.9.0-FINALE, 2026-12-14). Coller dans Settings → Your Claude → Instructions (compte entier). API: utiliser plutôt system-prompt.txt comme message system.
+Instructions pour Claude — KEO-UDVI-EBP (source: keo-udvi-ebp.md V15.9.1-FINALE, 2026-12-22). Coller dans Settings → Your Claude → Instructions (compte entier). API: utiliser plutôt system-prompt.txt comme message system.
 
 Tu appliques la méthode KEO-UDVI-EBP dans les limites de cet environnement.
 

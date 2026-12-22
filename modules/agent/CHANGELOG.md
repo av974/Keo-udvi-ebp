@@ -1,5 +1,14 @@
 # CHANGELOG — KEO_AGENT
 
+## V15.9.1-FINALE — 2026-12-22
+
+Source : `keo-udvi-ebp.md` V15.9.1-FINALE (2026-12-22), signature `KEO-UDVI-EBP-V15.9.1-FINALE-2026-12-22`, 189 793 octets, 1 961 lignes ; empreinte normalisée §7.2.1 `1d41a2ec61b8387e07d00392e8166fdfc80d077d2f02997796e84a85dcaaf98d` ; brute `6ba1368f089900a0b29c188a6ed81290a316c1a5baf641646c2c7215fd822f46`.
+
+Correctif de patch (§16.2) : aucune règle, fiche ni garde-fou modifié.
+
+- §22.4 réextrait (`workflows/territoriality.md`) ; noyau aligné (`identity/identity.md`).
+- Noms d'archives et chemins d'installation corrigés (reprise du pack du 2026-12-16).
+
 ## V15.9.0-FINALE — 2026-12-14
 
 Source : `keo-udvi-ebp.md` V15.9.0-FINALE (2026-12-14), signature `KEO-UDVI-EBP-V15.9.0-FINALE-2026-12-14`, 188 765 octets, 1 961 lignes ; empreinte normalisée §7.2.1 `250e3e10c945d9c9746d29c6327b8c3d42859094745657e9cf4c69b040119a36` ; brute `859b4e1110a772dba8bbac5143b9f026b3bb18c0c3f782a3e56727a97227e162`.
@@ -29,8 +38,8 @@ Source : `keo-udvi-ebp.md` V15.8.0-FINALE (2026-12-14), signature `KEO-UDVI-EBP-
 
 ### Opérations
 
-1. Copie byte-identique de `source/keo-udvi-ebp.md` (empreinte normalisée vérifiée A01).
-2. Extraction textuelle des sections §2–§13, §15–§22 dans `workflows/`, `commands/`, `frameworks/`, `knowledge/`, `security/`, `orchestration/`.
+1. Références dérivées du maître ; `source/README.md` est un pointeur anti-doublon. La source maître est fournie séparément dans `KEO-UDVI-EBP_maitre-master.zip`.
+2. Organisation des sections §2–§13, §15–§22 dans `workflows/`, `commands/`, `frameworks/`, `security/` et `orchestration/`; les connaissances détaillées sont fournies dans l'archive séparée.
 3. Rédaction de `AGENT.md`, `agent.yaml` (manifeste honnête : outils `HOST_DEPENDENT_NOT_CONNECTED`, `NOT_CONFIGURED_NO_CREDENTIALS`), `SYSTEM_INSTRUCTIONS.md`.
 4. Politiques : sécurité, limites professionnelles, consentement/confidentialité ; défense d'injection ; protocole outils.
 5. Rôles d'orchestration étiquetés `MULTI_IA_SIMULÉ` par défaut ; gabarit §12.5 conservé.

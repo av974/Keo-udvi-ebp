@@ -1,4 +1,4 @@
-# KEO-UDVI-EBP — Master Prompts V15.9.0-FINALE
+# KEO-UDVI-EBP — Master Prompts V15.9.1-FINALE
 
 **KEO MCP en lecture seule** — [Plugin Agent Plugins 1.0](https://github.com/av974/KEO-UDVI-EBP-PACK/raw/refs/heads/main/mcp/KEO-Plugin-MCP.zip) · [Kit multiplateforme](https://github.com/av974/KEO-UDVI-EBP-PACK/raw/refs/heads/main/mcp/KEO-Kit-MCP.zip) · [Extension locale MCPB](https://github.com/av974/KEO-UDVI-EBP-PACK/raw/refs/heads/main/mcp/KEO-Local.mcpb) · [Installation et empreintes](https://github.com/av974/KEO-UDVI-EBP-PACK#connexion-mcp-et-téléchargements).
 
@@ -15,12 +15,12 @@ Système de prompts opérationnel pour assistants IA : orientation méthodologiq
 | Champ | Valeur |
 |---|---|
 | Fichier canonique | `keo-udvi-ebp.md` |
-| Version | **V15.9.0-FINALE** |
-| Date de gel | 2026-12-14 |
-| Signature | `KEO-UDVI-EBP-V15.9.0-FINALE-2026-12-14` |
+| Version | **V15.9.1-FINALE** |
+| Date de gel | 2026-12-22 |
+| Signature | `KEO-UDVI-EBP-V15.9.1-FINALE-2026-12-22` |
 | Lignes | **1 961** |
-| Octets | **188 765** |
-| SHA-256 | `250e3e10c945d9c9746d29c6327b8c3d42859094745657e9cf4c69b040119a36` |
+| Octets | **189 793** |
+| SHA-256 | `1d41a2ec61b8387e07d00392e8166fdfc80d077d2f02997796e84a85dcaaf98d` |
 | Licence | Creative Commons Attribution - Pas d'Utilisation Commerciale - Partage dans les Mêmes Conditions 4.0 International (**CC BY-NC-SA 4.0**) |
 
 Contrôle d'intégrité recommandé :
@@ -108,7 +108,7 @@ Dans un environnement virtuel Python 3.12, exécuter `python -m pip install -r r
 
 Sur http://127.0.0.1:8765 uniquement, le service propose MCP HTTP à /mcp/, le schéma /openapi.json et un sous-ensemble A2A 0.3 à /a2a (message/send, texte « catalogue » ou identifiant de fiche). Lecture seule sans authentification. Ne pas exposer sur Internet. Aucun modèle distant intégré. Ne jamais déposer de situations personnelles ou de données de santé dans les issues.
 
-Adaptation du pack KEO V15.9.0 pour GitHub avec profils, contrôles et service local. Voir [NOTICE.md](NOTICE.md) et [LICENSE](LICENSE).
+Adaptation du pack KEO V15.9.1 pour GitHub avec profils, contrôles et service local. Voir [NOTICE.md](NOTICE.md) et [LICENSE](LICENSE).
 
 ### Démarrage avec MCP sans serveur permanent
 

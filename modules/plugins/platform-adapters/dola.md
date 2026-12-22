@@ -17,7 +17,7 @@ Consultation des sources officielles : **2026-12-09**.
 - `integrations/mcp/server-manifest-template.json` : gabarit de manifeste de serveur, **à déployer hors archive**.
 - `integrations/hash-verification/sha256_check.sh` : vérification locale d'empreinte (réelle sur hôte Linux).
 - `security/` : contrôles et politique de secrets à respecter lors du branchement.
-- Les Skills KEO sont livrées dans `KEO_SKILL.zip` (format `SKILL.md` YAML conforme à l'exigence officielle).
+- Les Skills KEO sont livrées dans `keo-skill-competence-skills.zip` (format `SKILL.md` YAML conforme à l'exigence officielle).
 
 ## Procédure manuelle honnête
 

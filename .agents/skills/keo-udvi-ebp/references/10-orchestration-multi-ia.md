@@ -1,6 +1,6 @@
 # Orchestration, A2A, MCP, mono/multi-IA (§12)
 
-> Fichier de référence extrait **textuellement** de la source maîtresse `source/keo-udvi-ebp.md` (V15.9.0-FINALE, 2026-12-14). Aucune règle n’y est modifiée ; seuls l’en-tête de présentation et les renvois sont ajoutés.
+> Fichier de référence extrait **textuellement** de la source maîtresse `source/keo-udvi-ebp.md` (V15.9.1-FINALE, 2026-12-22). Aucune règle n’y est modifiée ; seuls l’en-tête de présentation et les renvois sont ajoutés.
 
 ## §12 — ORCHESTRATION MULTI-IA
 

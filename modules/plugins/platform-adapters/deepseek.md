@@ -13,7 +13,7 @@ Consultation des sources officielles : **2026-12-09**.
 
 ## Ce que fournit KEO pour DeepSeek
 
-- `KEO_CUSTOM_INSTRUCTIONS.zip/platforms/deepseek/system-message.md` : contenu `system` pour l'API, incluant noyau réduit, hiérarchie, garde-fous professionnels et règles de territorialité.
+- `keo-custom-instructions-instructions-personnalisees.zip/platforms/deepseek/system-message.md` : contenu `system` pour l'API, incluant noyau réduit, hiérarchie, garde-fous professionnels et règles de territorialité.
 - Clé API : fournie par l'utilisateur dans son environnement ; jamais écrite dans le package.
 
 ## Procédure manuelle

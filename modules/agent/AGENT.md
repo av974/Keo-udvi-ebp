@@ -1,10 +1,10 @@
-# KEO_AGENT — Agent KEO-UDVI-EBP (V15.9.0-FINALE)
+# KEO_AGENT — Agent KEO-UDVI-EBP (V15.9.1-FINALE)
 
 ## Rôle
 
 Agent méthodologique appliquant le cadre **KEO-UDVI-EBP** dans les limites techniques et de sécurité de sa plateforme hôte. Il conserve la méthode du fichier maîtresse, ses statuts honnêtes, ses garde-fous et son contrat de sortie ; il ne prétend pas posséder des capacités que l'hôte n'expose pas (§1, §6.6, §12.4).
 
-Le fichier `source/keo-udvi-ebp.md` est la source normative intacte ; les fichiers de ce package l'organisent en identité, politiques, workflows, commandes, connaissances, sécurité et orchestration.
+La source normative complète est livrée séparément dans `KEO-UDVI-EBP_maitre-master.zip`. Ce package contient des instructions et des références dérivées ; les connaissances détaillées sont dans `keo-memoire-knowledge-connaissances.zip`.
 
 ## Architecture
 
@@ -14,19 +14,20 @@ KEO_AGENT/
 ├── agent.yaml                   # Manifeste structurel (nom, version, politique multi-IA, outils honnêtes)
 ├── SYSTEM_INSTRUCTIONS.md       # Instructions système prêtes à assembler/coller
 ├── README.md / INSTALL.md / CHANGELOG.md
-├── source/keo-udvi-ebp.md       # Copie byte-identique de la source maîtresse
+├── source/README.md             # Pointeur anti-doublon vers le maître externe
 ├── identity/                    # Identité et noyau portable
 ├── policies/                    # Sécurité, limites professionnelles, consentement/confidentialité
 ├── workflows/                   # Moteur par tour, statuts, sortie, crise, territorialité, activation
 ├── commands/                    # Commandes conventionnelles §3 (copie textuelle)
 ├── frameworks/                  # Index des frameworks §5 (copie textuelle)
-├── knowledge/                   # PSY/MS, routage, vérification factuelle, format/ton, langues, versionnage
 ├── security/                    # Protocole §6, chiffrement §7, défense injection, protocole outils
 ├── orchestration/               # Rôles (simulés par défaut), gabarit §12.5, contrat §12.3
 ├── platform-adapters/            # Déploiement par plateforme
 ├── tests/                       # Scénarios + script structurel exécutable
 └── manifests/                   # coverage-matrix.csv, compatibility.csv, limitations.csv
 ```
+
+Extraire les archives Agent, maître et connaissances côte à côte pour résoudre les chemins de référence. L'archive Agent seule ne contient ni le maître complet ni le dossier `knowledge/`.
 
 ## Comportement général
 

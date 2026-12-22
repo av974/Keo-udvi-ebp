@@ -1,48 +1,47 @@
 # MANIFEST — KEO_AGENT
 
-- Généré le : 2026-12-14T13:59:51.039631+00:00 (UTC)
-- Fichiers : 39 (dont ce manifeste) — Taille totale hors manifeste : 145,547 octets
-- Source maîtresse : `keo-udvi-ebp.md` V15.9.0-FINALE (paquet `KEO-UDVI-EBP_maitre-master`), brute `859b4e1110a772dba8bbac5143b9f026b3bb18c0c3f782a3e56727a97227e162`
-- Empreinte normalisée §7.2.1 (hors ligne `**SHA-256:**`) : `250e3e10c945d9c9746d29c6327b8c3d42859094745657e9cf4c69b040119a36`.
+- Généré le : 2026-12-22T02:21:54.815412+00:00 (UTC)
+- Fichiers : 39 (dont ce manifeste) — Taille totale hors manifeste : 149,116 844 octets
+- Source maîtresse : `keo-udvi-ebp.md` V15.9.1-FINALE (paquet `KEO-UDVI-EBP_maitre-master`), brute `6ba1368f089900a0b29c188a6ed81290a316c1a5baf641646c2c7215fd822f46`
+- Empreinte normalisée §7.2.1 (hors ligne `**SHA-256:**`) : `1d41a2ec61b8387e07d00392e8166fdfc80d077d2f02997796e84a85dcaaf98d`.
 
 | Fichier | Octets | SHA-256 (brut) |
 |---|---:|---|
-| `AGENT.md` | 3,434 | `ea4b730aedce574eaf52691c13b73b7fe576ccd6ab55b4b8a2229f70f97a2134` |
-| `CHANGELOG.md` | 3,237 | `8f578fa0e9e52b15e0229b64a3640d47ae9a70a800894d1ac509af712e1a3707` |
-| `INSTALL.md` | 2,165 | `b7931eb86415fa76cb4fd3f6e006893a6768982717887312569df6c1cc0963a8` |
-| `README.md` | 1,861 | `c4872741a1aa58ad9db118deb5cb354a9249edf5a25bfaa7c29170e692840cb6` |
-| `SYSTEM_INSTRUCTIONS.md` | 7,322 | `79223d3b9f7cec40ed7d72f6572995fa0f002df5d3f547c66631eaccb0eb4b36` |
-| `agent.yaml` | 4,398 | `db7f3734db206d7c8518ff7d197fcf19db1272074218e81e5d3459592058c2bc` |
-| `commands/commands.md` | 3,982 | `5b32378b24da0a637c90aaedea628d21913ce9e052a5f8599e1b2c8b876c70c2` |
-| `frameworks/frameworks-index.md` | 20,416 | `69f6b4b5cda47ec9c1acc86c0ad1dccd1270a24f38d1106d492da00daa1792ae` |
-| `identity/identity.md` | 6,546 | `c43345320397e12f815b526700f99e77f57a028fc5d3d559e22ff98748deb36a` |
+| `AGENT.md` | 3,562 | `a74216d12f37212a3ea0a20feb43dd66d15a0f2eee44aaf7af7ab4b2f28f82d2` |
+| `CHANGELOG.md` | 3,971 | `353ef60833d5a4d4a656d1937214e7206d7c5a174582f2076680085796fdc50e` |
+| `INSTALL.md` | 2,942 | `222efdb82d2bcdfebf077dc3219fb9587f8e5e800d6872fa0be1469500a6bb25` |
+| `README.md` | 2,202 | `3d04c1b48a88a58f731b0075f3a45a3baf453e8af11823d27c05fe01103e9870` |
+| `SYSTEM_INSTRUCTIONS.md` | 7,509 | `9ea8587b6e8116796ba6b1b3de728bdfd18ab51d4ee56160334ad2998a1be9a7` |
+| `agent.yaml` | 4,557 | `9b9028e43d14d7225fcfd9a9792c977cddb15c6dfe0bf4d76c2e2c2d9311da5d` |
+| `commands/commands.md` | 3,982 | `31d8c061483ffd79b4fee7c6908c4496dee372736fe80e480e0569dd4fb07777` |
+| `frameworks/frameworks-index.md` | 20,416 | `4676cc893827beebd1c5474cb68f207edc657d8bf3cbe410b636ecbed349df7e` |
+| `identity/identity.md` | 6,546 | `2a13027e841b0c5367b6dece50de9e3048027877b1316c23642d9503d5e85f70` |
 | `manifests/compatibility.csv` | 2,066 | `5af168e6b85a813a0a6debe0ab757e895357417a8c81205f5fbaf25ff1aad252` |
-| `manifests/coverage-matrix.csv` | 2,587 | `61f714dfacfb4263c6c2dcb314c727e4191186c45f3c94df305105a039afcfe0` |
+| `manifests/coverage-matrix.csv` | 2,561 | `750d26da36bf1356ef2de8919175a3185c363a1d1289e9f5a2069bd8e9e0be0d` |
 | `manifests/limitations.csv` | 2,355 | `6a8d7761d485d9ed17c6ffc098712d721cf1ea8eebb30fb19fa020f6714649a7` |
 | `orchestration/coordinator-template.md` | 4,147 | `6324ebbe0ed6b378f48ba9af5902b54671b0cb39c01e80d2057170d10d69b2d4` |
-| `orchestration/multi-ia-orchestration.md` | 4,138 | `0e599922857e730e942ac20fdb95bca9efd898fefbd70bdf53083f423aec6076` |
+| `orchestration/multi-ia-orchestration.md` | 4,138 | `1548c39adce629e8271283f9fc92f2a18f1d0c915d5e302f9c377a2cef2d4cbe` |
 | `orchestration/roles.md` | 2,120 | `387f6abc5e98aa34ba399f052c7b917153d032ea89be62cc8caa3cc2281a1f99` |
 | `platform-adapters/agent-api.md` | 1,159 | `ecbaec4ab84c05d2adb18e74264967527b366975112b84e98ed1a5fe5b373fab` |
-| `platform-adapters/agent-claude.md` | 929 | `92bb5999227fd71f663505dc5623262a9a43cdadfc0ff4eb01a8462592701015` |
-| `platform-adapters/agent-dola.md` | 1,155 | `20aef20a187cfbeccf06dbed9337b4ac6bdc170b42a142dd00a2cb4ca5b9e075` |
-| `platform-adapters/agent-openai.md` | 1,172 | `d12f0165db1f141bf1c88b954fae5d62e3bc7ae17ce37dc55ff0daa2351d9b5c` |
+| `platform-adapters/agent-claude.md` | 1,061 | `34f650059bbfc0fb870a2f134f99d5886f57ee546276d9a32e7cab7e3dedc0e8` |
+| `platform-adapters/agent-dola.md` | 1,272 | `7e75de12b43b00ad4b2fcfc86269f2a058cd127bcb057f1166f33cfb8854db1f` |
+| `platform-adapters/agent-openai.md` | 1,261 | `cdcc30f87773622466cec9dab9bdf30e525a3fce9dbe0a64d56c43c7fc29f887` |
 | `policies/consent-confidentiality.md` | 1,704 | `d6502938b64b3200f01e39832b90ac1baa9a1bc6a3ab830dcbb7bfd1f45ff4fd` |
-| `policies/professional-limits.md` | 1,929 | `0c67fa14ce878363ff661e6952fec0ca9fac3f77cdbb60118242cd9b1d72527e` |
+| `policies/professional-limits.md` | 2,014 | `b2e1715e5ff152950674abc79633812ed46479ace54d4a1c83c841405a7b62ec` |
 | `policies/safety-policy.md` | 1,699 | `672ceee924d6e03be3767422912fd487ce65b37176b32ee9025c85711f3a0de1` |
-| `security/crypto-hash.md` | 5,680 | `4a17b2852ac7aea8a043d0a65c46e84a02aa30a51e55ab2ede81ec48f9973b7f` |
+| `security/crypto-hash.md` | 5,680 | `9f073cf549a0bc4d7b9055bdbb3a73723a44f696439b46d11e28e890d2e1c7e9` |
 | `security/injection-defense.md` | 1,727 | `025849f2cb0a8ea2681a9be2bf3760d3cb98416540394b0237334d1343f14b34` |
-| `security/security-protocol.md` | 9,832 | `5ee171831f0eb2a9a9fb384d28f6e3f996beb52e48d4925c62d52cc8660387ec` |
+| `security/security-protocol.md` | 9,832 | `a5225b0bfd056fc77fb6a47fdfb5cf448daaf8d46e42e0d84d94e819bce02f86` |
 | `security/tool-protocol.md` | 1,949 | `2bbc2d235e893203717d86fbd3284ab5da5461be016de63a5031780134db5838` |
 | `source/README.md` | 380 | `7eb32c7c3af06b8af3e52d0edb2c0890fe9305ebb71dc5c0f278cf76d338b349` |
-| `tests/rapport-tests.md` | 1,370 | `9fc1cc4c52adc58c1ee3ae2b56f2720db3b448d72f36b2c956c590e51047a609` |
-| `tests/resultats.json` | 2,001 | `0dcd588054b90ae422759f735bcf4d6ca54fe2bf57b78099aa7db2547a9b90ca` |
-| `tests/run-structure-tests.py` | 7,727 | `811d7356f1984c6149aea0b26f171910381bea0cd6bcd4c7dddbab296729a0e4` |
+| `tests/rapport-tests.md` | 1,370 | `2d23d10dabc4c496f71e95dab068185d1775d4e61c43d7621f5f1ff2bc443bb5` |
+| `tests/resultats.json` | 2,001 | `be86dc817c8a465a9a0c20b116559a50fd9072f5040d382bb0d3cf9d37114cb7` |
+| `tests/run-structure-tests.py` | 7,727 | `8759bff202eb9e5ec6849117c5b2b7612ec95151d5591cfde8a8df5dd740d8e6` |
 | `tests/scenarios.md` | 2,533 | `e5973df09211048918d787ceffea21c07724073d0adabb59f5313d1c2bf8530b` |
-| `workflows/activation-conditions.md` | 3,843 | `9f3803d197969c3f01401da7edb37f474665d5661e55d3de127cae5291f901a2` |
-| `workflows/crisis.md` | 3,541 | `bbf9ad1249dffd5f4d51ebed270b3e7aa7534390ce58663563dbd5b7536acf35` |
-| `workflows/engine-per-tour.md` | 2,152 | `6ee1be6acdc9dec55c6786234b7e681dd3ad39359a76020746f7727d024bc7c9` |
-| `workflows/output-contract.md` | 8,534 | `9126fa00fe061b515541dbb3583b2b5eb58e06631d5109579353192c3dfab211` |
-| `workflows/routing.md` | 1,808 | `8b2f23c1b122a0cef3d7b3c1a9c9c13598c9bc5a767a927e019e79173c4c24fd` |
-| `workflows/status-registry.md` | 3,545 | `eefebc4c35d1c3addb1c7f39895fb811bd6686adce8d32e3c1692a3226464f09` |
-| `workflows/territoriality.md` | 8,404 | `2d0f95d32cc61d6d9fa31bebb920c63490c7fd6ea410a6435f15e9aa8957c7dd` |
-| `MANIFEST.md` | n/a | `AUTO-RÉFÉRENCE` |
+| `workflows/activation-conditions.md` | 3,843 | `da1357beb578e0532fd0966b8dbf738596976b5c64c545828c0b0c9955275b2c` |
+| `workflows/crisis.md` | 3,541 | `0778c46b263d74f28d1b4d8164d6bfecf1c55583ee291879b801c7e363545f88` |
+| `workflows/engine-per-tour.md` | 2,152 | `46fd2263efa6d9d9bb92f6c54b5cc4079aa74a61b01b9afef5e65c7127f2f953` |
+| `workflows/output-contract.md` | 8,534 | `95c5e655c91a2e3054e4ec2825dfddf567499072d78e0263003dd5398d133238` |
+| `workflows/routing.md` | 1,880 | `1bd494e706aa778aacab0c72519796f273134cbe37bad93b6ab8a89c4cc0ce43` |
+| `workflows/status-registry.md` | 3,545 | `71126879ceb38321e66842d231e504b78055b7d830b15a6959e8997c8d736116` |
+| `workflows/territoriality.md` | 9,178 | `b101800e55a274b6a4260c6b09cd74b1c9d7506dcd319074d6ae1ebbabe790a7` |

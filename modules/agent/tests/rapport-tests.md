@@ -1,11 +1,11 @@
 # Rapport des tests structurels — KEO_AGENT
 
-- Horodatage (UTC) : 2026-12-14T13:59:50.940337+00:00
+- Horodatage (UTC) : 2026-12-22T02:21:54.716510+00:00
 - PASS : 10 · FAIL : 0 · Verdict : **PASS GLOBAL**
 
 | ID | Contrôle | Statut | Preuve |
 |---|---|---|---|
-| A01 | Copie source conforme (byte externe si présent; sinon empreinte normalisée §7.2.1) | PASS | maitre_externe=False byte=None norm=250e3e10c945d9c9… |
+| A01 | Copie source conforme (byte externe si présent; sinon empreinte normalisée §7.2.1) | PASS | maitre_externe=False byte=None norm=1d41a2ec61b8387e… |
 | A02 | agent.yaml: YAML valide et champs requis présents | PASS | manquants=[] default_mode=MONO_IA |
 | A03 | SYSTEM_INSTRUCTIONS: couverture des dix sections de gouvernance | PASS | absents=[] |
 | A04 | Inventaire des commandes §3.1 présent dans commands/ | PASS | manquants=[] |

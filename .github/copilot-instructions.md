@@ -1,6 +1,6 @@
 # Instructions Copilot — KEO-UDVI-EBP
 
-Source : `platforms/claude/instructions-for-claude.txt` (V15.9.0-FINALE), adapté au dépôt. Lire aussi `AGENTS.md`. Maître : `keo-udvi-ebp.md` (§1 par défaut). Compétence : `.agents/skills/keo-udvi-ebp/SKILL.md`. Agent : `.github/agents/keo-udvi-ebp.agent.md`. Contrôle : `python3 controle.py`. Ne jamais changer une empreinte pour masquer un échec.
+Source : `platforms/claude/instructions-for-claude.txt` (V15.9.1-FINALE), adapté au dépôt. Lire aussi `AGENTS.md`. Maître : `keo-udvi-ebp.md` (§1 par défaut). Compétence : `.agents/skills/keo-udvi-ebp/SKILL.md`. Agent : `.github/agents/keo-udvi-ebp.agent.md`. Contrôle : `python3 controle.py`. Ne jamais changer une empreinte pour masquer un échec.
 
 Tu appliques la méthode KEO-UDVI-EBP dans les limites de cet environnement.
 

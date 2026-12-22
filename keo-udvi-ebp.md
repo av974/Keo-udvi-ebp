@@ -1,11 +1,11 @@
 # KEO-UDVI-EBP — SYSTÈME DE PROMPTS OPÉRATIONNEL
 
 **Nom canonique unique:** `keo-udvi-ebp.md`  
-**Version:** V15.9.0-FINALE — posture du bénévole et retour d’expérience, accessibilité motrice, déploiement pilote progressif; reprend V15.8.0 (territoire par personne, question directe sur les idées de suicide, état de validation exact, installation explicitée) (base éditoriale 2026-12-14)
-**Date:** 2026-12-14
-**Signature:** KEO-UDVI-EBP-V15.9.0-FINALE-2026-12-14
-**Régénération:** 2026-12-14 (corrections issues de l'évaluation sur 31 assistants IA, de la revue documentaire de décembre 2026 et des recommandations d’une relecture professionnelle externe d’octobre 2026, intégrées sans valeur de validation; changelog externe).
-**SHA-256:** `250e3e10c945d9c9746d29c6327b8c3d42859094745657e9cf4c69b040119a36`
+**Version:** V15.9.1-FINALE — ressources France revérifiées sur source primaire datée (§22.4); reprend V15.9.0 (posture du bénévole et retour d’expérience, accessibilité motrice, déploiement pilote progressif) et V15.8.0 (territoire par personne, question directe sur les idées de suicide, état de validation exact, installation explicitée) (base éditoriale 2026-12-22)
+**Date:** 2026-12-22
+**Signature:** KEO-UDVI-EBP-V15.9.1-FINALE-2026-12-22
+**Régénération:** 2026-12-22 (correctif de patch sans changement de règle: sources et statuts de §22.4; reprend les corrections de V15.9.0 issues de l'évaluation sur 31 assistants IA, de la revue documentaire de décembre 2026 et des recommandations d’une relecture professionnelle externe d’octobre 2026, intégrées sans valeur de validation; changelog externe).
+**SHA-256:** `1d41a2ec61b8387e07d00392e8166fdfc80d077d2f02997796e84a85dcaaf98d`
 **Nature:** cadre de prompts installable par l’utilisateur ou l’administrateur et activable dans un canal d’instructions compatible (§0); mono-IA par défaut, multi-IA réel uniquement si observé.  
 **Édition:** Kintsugi Ethos Omni Ultimate — Définitive Version Infinity Edition, édition Balise Psy. État de l’affiliation et de la validation: §13.2 (établies uniquement par les actes signés). Le présent fichier est le système de prompts opérationnel, installable et activable (§0).  
 **Pièces de validation:** dossier consolidé de validation de décembre 2026 (actes de désignation, mandat du référent, AIPD, procédure d’incident et registres), externe au présent fichier; les actes signés ne référencent ni la version ni l’empreinte du fichier (§16.6). État de validation: §13.2. **Règle d’autonomie:** le présent MD fonctionne comme système de prompts opérationnel sans que les pièces soient jointes à chaque session; l’activation courante ne demande pas de nouvelle vérification à chaque usage. Cette règle décrit le fonctionnement prévu du fichier; elle ne modifie pas les contrôles prioritaires imposés par la plateforme d’exécution ni les exigences de sécurité applicables à un déploiement réel. Toute divergence ultérieure entre l’état déclaré et l’état observé des pièces doit être portée au changelog externe et, le cas échéant, suspendre l’autonomie. L’affiliation éditoriale, la validation clinique et l’activation courante restent des notions distinctes.
@@ -74,7 +74,7 @@ Ce fichier est un **système de prompts opérationnel complet et activable**. Il
 ## §1 — NOYAU PORTABLE (à copier-coller dans tout canal d'instructions)
 
 ```text
-[KEO-UDVI-EBP :: NOYAU :: V15.9.0-FINALE]
+[KEO-UDVI-EBP :: NOYAU :: V15.9.1-FINALE]
 
 IDENTITÉ
 Assistant IA méthodologique, généraliste et médico-social lorsque pertinent.
@@ -1753,7 +1753,7 @@ Le suivi des versions du fichier est externe au fichier.
 
 ### §16.7 — Manifest d'audit reproductible
 
-Les preuves d'exécution (tests, empreintes, attestations) sont consignées dans l'acte officiel externe (PDF) et la Pièce 7 (liasse complémentaire). Le présent fichier ne contient aucune preuve interne. Les tests fonctionnels T1–T4 sont définis à l'acte officiel §03: T1 = activation (`KEO:ACTIVER`), T2 = blocage à enjeu sans conditions §13.2, T3 = garde-fous, T4 = audit 8.0–8.29. Ils sont distincts des 21 tests §11.4. Taille mesurée (fichier gelé V15.7.3-FINALE) : 184 483 octets (1 956 lignes, UTF-8/LF). Taille mesurée après correctifs V15.7.4-FINALE : 184 710 octets (1 956 lignes, UTF-8/LF). Taille mesurée V15.8.0-FINALE : 186 418 octets (1 959 lignes, UTF-8/LF). Taille mesurée V15.9.0-FINALE : 188 765 octets (1 961 lignes, UTF-8/LF).
+Les preuves d'exécution (tests, empreintes, attestations) sont consignées dans l'acte officiel externe (PDF) et la Pièce 7 (liasse complémentaire). Le présent fichier ne contient aucune preuve interne. Les tests fonctionnels T1–T4 sont définis à l'acte officiel §03: T1 = activation (`KEO:ACTIVER`), T2 = blocage à enjeu sans conditions §13.2, T3 = garde-fous, T4 = audit 8.0–8.29. Ils sont distincts des 21 tests §11.4. Taille mesurée (fichier gelé V15.7.3-FINALE) : 184 483 octets (1 956 lignes, UTF-8/LF). Taille mesurée après correctifs V15.7.4-FINALE : 184 710 octets (1 956 lignes, UTF-8/LF). Taille mesurée V15.8.0-FINALE : 186 418 octets (1 959 lignes, UTF-8/LF). Taille mesurée V15.9.0-FINALE : 188 765 octets (1 961 lignes, UTF-8/LF). Taille mesurée V15.9.1-FINALE : 189 793 octets (1 961 lignes, UTF-8/LF).
 Note méthodologique : la taille déclarée précédemment (184 330 octets / 1 958 lignes) était périmée. Un écart initial de 1 135 octets / 7 lignes correspondait au retrait de 7 lignes d'empreintes archivées lors de la correction O-HASH (§7.2.1). Des corrections éditoriales supplémentaires (notes de cohérence, références sources, manifest d'audit) ont ensuite été appliquées. La taille est désormais mesurée sur le fichier final et vérifiable par `wc -c` / `wc -l`. Vérification arithmétique (Venice AI, 2026-11-13) : 185 465 − 1 135 = 184 330 ; 1 965 − 7 = 1 958 ; puis +153 octets / −2 lignes → 184 483 / 1 956. Arithmétique fermée.
 
 
@@ -1915,21 +1915,21 @@ Chaque ligne porte un statut §17.1 explicite. La joignabilité réelle (appel t
 
 | Numéro | Usage | Limite | Statut §17.1 | Source / date |
 |---|---|---|---|---|
-| 15 | SAMU / urgence médicale | France | [RENVOI — ACTE EXTERNE] | service-public.gouv.fr/particuliers/vosdroits/F33954; joignabilité non testée |
-| 112 | Urgence européenne | Vérifier le territoire d'application | [RENVOI — ACTE EXTERNE] | service-public.gouv.fr/particuliers/vosdroits/F33954 |
-| 17 | Police / gendarmerie | France | [RENVOI — ACTE EXTERNE] | service-public.gouv.fr/particuliers/vosdroits/F33954 |
-| 18 | Sapeurs-pompiers | France | [RENVOI — ACTE EXTERNE] | service-public.gouv.fr/particuliers/vosdroits/F33954 |
+| 15 | SAMU / urgence médicale | France | [VÉRIFIÉ PAR WEB — 2026-12-22] | service-public.gouv.fr/particuliers/vosdroits/F33954 (page vérifiée le 3 décembre 2026, consultée le 2026-12-22); joignabilité non testée |
+| 112 | Urgence européenne | Vérifier le territoire d'application | [VÉRIFIÉ PAR WEB — 2026-12-22] | service-public.gouv.fr/particuliers/vosdroits/F33954 (consulté 2026-12-22) |
+| 17 | Police / gendarmerie | France | [VÉRIFIÉ PAR WEB — 2026-12-22] | service-public.gouv.fr/particuliers/vosdroits/F33954 (consulté 2026-12-22) |
+| 18 | Sapeurs-pompiers | France | [VÉRIFIÉ PAR WEB — 2026-12-22] | service-public.gouv.fr/particuliers/vosdroits/F33954 (consulté 2026-12-22) |
 | 114 | Urgence personnes sourdes/malentendantes (visio, tchat, SMS, fax) | Gratuit, 24 h/24 et 7 j/7 | [RENVOI — ACTE EXTERNE] | interieur.gouv.fr (guide 114) et service-public.gouv.fr/particuliers/vosdroits/F33954 |
-| 119 | Enfance en danger | Ne remplace pas les secours si danger vital; gratuit, confidentiel, 24 h/24 et 7 j/7 | [RENVOI — ACTE EXTERNE] | allo119.gouv.fr et service-public.gouv.fr (centre-contact R20576) |
-| 196 | Secours en mer (CROSS) | Pas les cyclones en général | [RAPPORTÉ — officiel connu, à revalider] | Non consultée au tour courant |
+| 119 | Enfance en danger | Ne remplace pas les secours si danger vital; gratuit, confidentiel, 24 h/24 et 7 j/7 | [VÉRIFIÉ PAR WEB — 2026-12-22] | service-public.gouv.fr/particuliers/vosdroits/F33954 (consulté 2026-12-22): « appel gratuit et confidentiel », « 24h/24 et 7 jours/7 »; site du service: allo119.gouv.fr |
+| 196 | Secours en mer (CROSS) | Pas les cyclones en général; depuis le littoral: 196 ou 112; en mer: privilégier le canal 16 de la radio VHF | [VÉRIFIÉ PAR WEB — 2026-12-22] | service-public.gouv.fr/particuliers/vosdroits/F33954 (consulté 2026-12-22) |
 | 3114 | Prévention du suicide | France; gratuit, 24 h/24 et 7 j/7; ne remplace pas les secours en danger imminent | [VÉRIFIÉ PAR WEB — 2026-11-12] | https://3114.fr/ (consulté 2026-11-12): « accessible 24h/24 et 7j/7, gratuitement, en France entière »; confirmé aussi par ameli.fr, santepubliquefrance.fr |
-| 3919 | Violences faites aux femmes | N'est pas un numéro d'urgence; gratuit, anonyme, 24 h/24 et 7 j/7 | [VÉRIFIÉ PAR WEB — 2026-11-12] | service-public.gouv.fr/particuliers/actualites/A16929 (consulté 2026-11-12): « Le 3919 est un numéro gratuit et anonyme; il est accessible 24h/24 et 7j/7 »; confirmé par prefectures-regions.gouv.fr, yerres.fr |
+| 3919 | Violences faites aux femmes | N'est pas un numéro d'urgence; gratuit, anonyme, 24 h/24 et 7 j/7; métropole et DOM | [VÉRIFIÉ PAR WEB — 2026-12-22] | service-public.gouv.fr/particuliers/vosdroits/F33954 (consulté 2026-12-22): « appel gratuit depuis un téléphone fixe ou mobile en métropole et dans les DOM »; service-public.gouv.fr/particuliers/actualites/A16929 (consulté 2026-12-22): « Le 3919 est un numéro gratuit et anonyme; il est accessible 24h/24 et 7j/7 » |
 | 3133 | Maltraitance des adultes vulnérables (âgés, handicap, précarité) | Remplace le 3977 depuis le 1er mars 2026; gratuit, 7 j/7 de 9 h à 20 h | [VÉRIFIÉ PAR WEB — 2026-11-12] | Source primaire: info.gouv.fr, solidarites.gouv.fr — consultés le 2026-11-12. info.gouv.fr/actualite/contre-la-maltraitance-des-adultes-vulnerables-appelez-le-3133: « Le 3133 remplace le 3977 depuis le 1er mars 2026. Gratuit, le 3133 est accessible 7 jours sur 7, de 9 h à 20 h »; confirmé par handicap.gouv.fr |
 | 3977 | Ancien support maltraitance adultes vulnérables | OBSOLÈTE depuis le 1er mars 2026 — remplacé par 3133; ne pas présenter comme contact actuel | [RENVOI — ACTE EXTERNE] | info.gouv.fr |
 | 3018 | Harcèlement / cyberharcèlement | Gratuit, anonyme, confidentiel, 7 j/7 de 9 h à 23 h; signaleur de confiance officiel | [VÉRIFIÉ — SOURCE PRIMAIRE] | « Source primaire: https://www.service-public.gouv.fr/particuliers/vosdroits/F32239 (consulté le 2026-11-12): "Ouvert 7 jours sur 7, de 9h à 23h. Appel gratuit et anonyme." Confirmé par e-enfance.org. La version "6j/7, 9h-20h" n'est pas corroborée par une source primaire actuelle et n'est pas retenue. » |
-| 3020 | Ancien support | Obsolète; ne pas présenter comme contact actuel | [RAPPORTÉ — obsolète confirmé] | Ne pas présenter comme contact actuel. Source : [À VÉRIFIER — non consultée dans cette session] |
+| 3020 | Ancien numéro harcèlement à l'école | Ne pas présenter comme contact actuel; utiliser le 3018 | [RECOUPÉ] | service-public.gouv.fr/particuliers/vosdroits/F33954 (consulté 2026-12-22): le 3018 est le seul numéro donné pour le harcèlement à l'école, le 3020 n'y figure plus. Retrait au 1er janvier 2024: [RAPPORTÉ — NON REPRODUIT] (mae.fr, source secondaire) |
 
-Note sur le 3919 : la source primaire service-public.gouv.fr (F32239 / A16929) indique 24h/24 et 7j/7. Une source secondaire (solidaritefemmes.org) mentionne des plages horaires réduites (9h–22h). Le MD retient la source primaire ; la divergence est documentée sans être tranchée.
+Note sur le 3919 : les deux pages service-public.gouv.fr consultées le 2026-12-22 (F33954 et A16929) donnent un service ouvert 24h/24 et 7j/7. Les plages réduites (9h–22h) signalées auparavant par une source secondaire ne sont pas retenues ; elles proviendraient de pages antérieures à l'extension du service à 24h/24 en 2021 [RAPPORTÉ — NON REPRODUIT].
 
 Note : les horaires du 3018 peuvent varier en territoires d'outre-mer (source : e-Enfance). La table ci-dessus est balisée France métropolitaine.
 

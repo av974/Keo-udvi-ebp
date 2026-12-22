@@ -6,9 +6,9 @@
 
 Cause la plus fréquente : l'archive `.zip` a été téléversée directement ; le bouton **Upload Skill** attend un **dossier décompressé** (ou le fichier `SKILL.md`). Procédure :
 
-1. Décompresser `KEO_SKILL.zip`, ou utiliser le dossier prêt `keo-udvi-ebp/` fourni à côté des archives.
-2. Vérifier qu'à la racine du dossier se trouve `SKILL.md`, puis les dossiers `references/`, `source/`, `tests/`, `manifests/`.
-3. **Skills · Connectors → + Add → Upload Skill** : sélectionner **le dossier** `keo-udvi-ebp`, et non le fichier `.zip`.
+1. Décompresser `keo-skill-competence-skills.zip` depuis le pack complet.
+2. Ouvrir le dossier `keo-skill-competence-skills/` extrait et vérifier qu'il contient `SKILL.md`, `references/`, `source/`, `tests/` et `manifests/`.
+3. **Skills · Connectors → + Add → Upload Skill** : sélectionner **le dossier** `keo-skill-competence-skills`, et non le fichier `.zip`.
 4. Si l'interface n'accepte qu'un fichier, choisir `SKILL.md` et joindre les documents de référence disponibles.
 5. Le frontmatter YAML est validé (`name: keo-udvi-ebp`, `description` citée entre guillemets) ; en cas de doute, demander à Dola Work de vérifier/compléter le format (proposition de la doc officielle).
 
@@ -25,16 +25,16 @@ Source officielle : « Click Upload Skill to upload an existing skill file or fo
 
 **Procédure :**
 
-1. Décompresser `KEO_SKILL.zip`.
+1. Décompresser `keo-skill-competence-skills.zip`.
 2. Dans Dola Work : **Skills · Connectors** (barre latérale) → **+ Add** → **Upload Skill**.
-3. Sélectionner le dossier `KEO_SKILL/` (ou le fichier `SKILL.md` si seul le fichier est accepté ; joindre alors le dossier `references/` selon les possibilités de l'interface).
+3. Sélectionner le dossier `keo-skill-competence-skills/` (ou le fichier `SKILL.md` si seul le fichier est accepté ; joindre alors le dossier `references/` selon les possibilités de l'interface).
 4. Vérifier que Dola reconnaît le `SKILL.md` ; en cas de format incertain, demander à Dola Work de vérifier/compléter le format (la doc officielle le propose explicitement).
 5. Tester avec `KEO:ACTIVER` puis `/audit` dans une conversation.
 
 **Limites et avertissements (VÉRIFIÉ) :**
 
 - La fonctionnalité Skills est **en bêta** et « pas encore disponible pour tous les utilisateurs ; la candidature à la bêta n'est pas ouverte actuellement » (texte officiel, même URL).
-- Les **Connectors** sont une catégorie distincte des Skills sur Dola ; l'enregistrement d'un connecteur (éventuellement MCP) ne résulte pas du seul dépôt d'une Skill. Voir `KEO_PLUGINS.zip`.
+- Les **Connectors** sont une catégorie distincte des Skills sur Dola ; l'enregistrement d'un connecteur (éventuellement MCP) ne résulte pas du seul dépôt d'une Skill. Voir `keo-plugins-briques-plugins.zip`.
 - Aucun format officiel de « Plugin ZIP » universel n'est documenté pour Dola ; ce package ne prétend pas être un connecteur.
 
 ## 2. Claude (Anthropic)
@@ -47,9 +47,9 @@ Source officielle : « Click Upload Skill to upload an existing skill file or fo
 
 **Procédure :**
 
-1. Copier le dossier `KEO_SKILL/` dans l'emplacement des skills de l'environnement (ex. `~/.claude/skills/keo-udvi-ebp/` pour Claude Code ; interface Cowork : Customize → Skills selon les commandes de l'application).
+1. Copier le dossier `keo-skill-competence-skills/` dans l'emplacement des skills de l'environnement (ex. `~/.claude/skills/keo-udvi-ebp/` pour Claude Code ; interface Cowork : Customize → Skills selon les commandes de l'application).
 2. Vérifier le frontmatter : `name: keo-udvi-ebp` (kebab-case, 13 caractères) ; `description` non vide, sans chevrons XML.
-3. Les fichiers `references/` et `source/` sont chargés à la demande (divulgation progressive).
+3. Les fichiers `references/` sont chargés à la demande (divulgation progressive). `source/` ne contient qu'un pointeur ; le maître complet est livré séparément dans `KEO-UDVI-EBP_maitre-master.zip`.
 
 **Limites :**
 
@@ -67,13 +67,13 @@ Source officielle : « Click Upload Skill to upload an existing skill file or fo
 1. Dans Gemini : **Customize → Skills → Create → Create manually**.
 2. Reporter le nom (`keo-udvi-ebp`), la description et les instructions (corps de `SKILL.md`, sections 1 à 11).
 3. Pour joindre les références : préparer un dossier nommé `keo-udvi-ebp` contenant le `SKILL.md` et les fichiers texte/PDF/Images supportés ; **ne pas téléverser le ZIP** (archives non supportées) ; utiliser « Replace skill » puis upload du dossier.
-4. La source maîtresse `keo-udvi-ebp.md` peut être jointe comme fichier de connaissance si la limite de 100 Mo le permet (le fichier fait ~185 Ko, sans problème de taille).
+4. Extraire `KEO-UDVI-EBP_maitre-master.zip` et joindre son fichier `keo-udvi-ebp.md` comme connaissance si l'on souhaite que Gemini puisse consulter la source normative complète. La Skill modulaire reste composée de `SKILL.md` et de ses références ; le chargement effectif dépend de l'hôte.
 
 **Limites :** aucune limite de caractères des instructions n'est publiée par Google dans la page consultée (`LIMITE NON PUBLIÉE`). Les skills ne fonctionnent pas avec Canvas, Deep Research, création vidéo/musique ni apprentissage guidé (liste officielle, même URL).
 
 ## 4. Autres plateformes (Qwen, DeepSeek, Grok, Mistral, OpenAI ChatGPT)
 
-Aucune de ces plateformes ne documente à ce jour un format d'import de dossier `SKILL.md` équivalent. Utiliser le package dédié `KEO_CUSTOM_INSTRUCTIONS.zip` (champs d'instructions / message `system` d'API) ou `KEO_AGENT.zip` (instructions système complètes). Voir les `platform-adapters/` du package Plugins pour la matrice de compatibilité.
+Aucune de ces plateformes ne documente à ce jour un format d'import de dossier `SKILL.md` équivalent. Utiliser le package dédié `keo-custom-instructions-instructions-personnalisees.zip` (champs d'instructions / message `system` d'API) ou `keo-agent-orchestration-workflows-agents.zip` (instructions système complètes). Voir les `platform-adapters/` du package Plugins pour la matrice de compatibilité.
 
 ## 5. Vérification post-installation
 

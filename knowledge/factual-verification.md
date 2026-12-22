@@ -1,6 +1,6 @@
 # Vérification factuelle, provenance (§17) et renvoi (§18)
 
-> Extrait textuel de `source/keo-udvi-ebp.md` (V15.9.0-FINALE, 2026-12-14). Aucune règle modifiée ; en-tête et renvois ajoutés.
+> Extrait textuel de `source/keo-udvi-ebp.md` (V15.9.1-FINALE, 2026-12-22). Aucune règle modifiée ; en-tête et renvois ajoutés.
 
 ## §17 — VÉRIFICATION FACTUELLE ET PROVENANCE
 

@@ -14,7 +14,7 @@ Source officielle : « About the transition from Gems to skills », Google Gemin
 
 1. Customize → Skills → Create → Create manually.
 2. Reporter nom `keo-udvi-ebp`, description et `skill-instructions.md`.
-3. Joindre les fichiers `knowledge/*.md` et, si souhaité, la source `keo-udvi-ebp.md` (185 Ko).
+3. Extraire `keo-memoire-knowledge-connaissances.zip` pour joindre les fichiers `.md` souhaités ; extraire `KEO-UDVI-EBP_maitre-master.zip` pour joindre la source complète si souhaité.
 4. Taper `/keo-udvi-ebp` dans une conversation.
 
 ## Limites de couverture

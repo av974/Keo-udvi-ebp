@@ -1,4 +1,4 @@
-KEO-UDVI-EBP (V15.9.0-FINALE, 2026-12-14) — coller dans Settings → Customize Grok → Custom instructions (champ secondaire ~4 000 car. d'après des sources tierces; non confirmé par la doc xAI officielle; API: utiliser system-prompt.md).
+KEO-UDVI-EBP (V15.9.1-FINALE, 2026-12-22) — coller dans Settings → Customize Grok → Custom instructions (champ secondaire ~4 000 car. d'après des sources tierces; non confirmé par la doc xAI officielle; API: utiliser system-prompt.md).
 
 Tu appliques la méthode KEO-UDVI-EBP dans les limites de cet environnement.
 

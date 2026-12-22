@@ -13,14 +13,14 @@ Consultation des sources officielles : **2026-12-09**.
 
 ## Ce que fournit KEO_PLUGINS pour Claude
 
-- Gabarit `integrations/mcp/server-manifest-template.json` à faire héberger par un vrai serveur MCP, puis à ajouter comme connecteur distant.
-- `integrations/a2a/agent-card-template.json` si un déploiement multi-agents est un jour réalisé hors de l'archive.
-- Le package Skill (`KEO_SKILL.zip`) respecte le format `SKILL.md` ; le nom `keo-udvi-ebp` est kebab-case et dépourvu de mots réservés.
+- L'adresse du serveur MCP KEO en service, `https://keo-knowledge-bridge.lovable.app/mcp`, à ajouter comme connecteur distant (`integrations/mcp/README.md`).
+- Les adresses de l'agent A2A KEO pilote et un gabarit d'Agent Card (`integrations/a2a/`).
+- Le package Skill (`keo-skill-competence-skills.zip`) respecte le format `SKILL.md` ; le nom `keo-udvi-ebp` est kebab-case et dépourvu de mots réservés.
 
 ## Procédure manuelle
 
 1. Copier le dossier de Skill dans l'emplacement Skills de l'environnement (Claude Code : `~/.claude/skills/keo-udvi-ebp/`).
-2. Pour un connecteur : héberger un serveur MCP réel (SDK officiel), copier l'URL, l'ajouter dans Connectors avec l'authentification appropriée.
+2. Pour un connecteur : ajouter dans Connectors l'URL du serveur MCP KEO ci-dessus (sans authentification), ou celle de votre propre serveur avec l'authentification appropriée.
 3. Tester chaque outil selon §6.6 ; consigner la sortie brute.
 
 ## Limites

@@ -1,6 +1,6 @@
 {
   "package": "KEO_PLUGINS",
-  "horodatage_utc": "2026-12-14T13:59:50.999963+00:00",
+  "horodatage_utc": "2026-12-22T02:21:54.772542+00:00",
   "verdict_structurel": "PASS GLOBAL",
   "pass": 10,
   "fail": 0,
@@ -9,7 +9,7 @@
       "id": "P01",
       "description": "Copie source conforme (byte externe si présent; sinon empreinte normalisée §7.2.1)",
       "status": "PASS",
-      "evidence": "maitre_externe=False byte=None norm=250e3e10c945d9c9746d29c6327b8c3d42859094745657e9cf4c69b040119a36"
+      "evidence": "maitre_externe=False byte=None norm=1d41a2ec61b8387e07d00392e8166fdfc80d077d2f02997796e84a85dcaaf98d"
     },
     {
       "id": "P02",
@@ -39,7 +39,7 @@
       "id": "P06",
       "description": "compatibility-matrix.csv: lignes et statuts non vides",
       "status": "PASS",
-      "evidence": "lignes=20"
+      "evidence": "lignes=23"
     },
     {
       "id": "P07",

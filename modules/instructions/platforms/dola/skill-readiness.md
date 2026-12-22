@@ -4,11 +4,11 @@ Source officielle : « Use skills », Dola Work Help Center, <https://www.dola.c
 
 ## Mécanisme recommandé
 
-Le format natif de Dola Work est la **Skill** : fichier/dossier contenant au minimum un `SKILL.md` avec nom et description en YAML au début. Le livrable `KEO_SKILL.zip` est construit pour ce mécanisme (Upload Skill). Les instructions personnalisées complètent la Skill ; elles ne la remplacent pas.
+Le format natif de Dola Work est la **Skill** : fichier/dossier contenant au minimum un `SKILL.md` avec nom et description en YAML au début. Le livrable `keo-skill-competence-skills.zip` est construit pour ce mécanisme (Upload Skill). Les instructions personnalisées complètent la Skill ; elles ne la remplacent pas.
 
 ## Si une zone de saisie système est disponible
 
-Reporter le contenu de `../../compact/KEO_INSTRUCTIONS_COMPACT.md` ; joindre les fichiers `../../knowledge/*.md` et la source si l'interface l'accepte.
+Reporter le contenu de `../../compact/KEO_INSTRUCTIONS_COMPACT.md` ; extraire l'archive `keo-memoire-knowledge-connaissances.zip` pour joindre ses fichiers `.md`, et extraire l'archive maître séparée si l'interface accepte la source complète.
 
 ## Avertissements honnêtes
 

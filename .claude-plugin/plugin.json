@@ -1,7 +1,7 @@
 {
   "name": "keo-udvi-ebp",
-  "version": "15.9.0",
-  "description": "Cadre méthodologique KEO-UDVI-EBP V15.9.0-FINALE : compétence KEO (noyau portable, statuts honnêtes, garde-fous, fiches PSY/MS non substitutives, territorialité) et connexion au serveur MCP public KEO Knowledge Bridge, en lecture seule. Aucune validation clinique.",
+  "version": "15.9.1",
+  "description": "Cadre méthodologique KEO-UDVI-EBP V15.9.1-FINALE : compétence KEO (noyau portable, statuts honnêtes, garde-fous, fiches PSY/MS non substitutives, territorialité) et connexion au serveur MCP public KEO Knowledge Bridge, en lecture seule. Aucune validation clinique.",
   "author": { "name": "av974" },
   "homepage": "https://github.com/av974/Keo-udvi-ebp",
   "repository": "https://github.com/av974/Keo-udvi-ebp",

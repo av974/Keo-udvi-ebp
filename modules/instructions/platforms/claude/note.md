@@ -12,8 +12,8 @@ Consultations officielles : 2026-12-09 (D03–D06 du `KEO_PLUGINS/manifests/sour
 
 ## Recommandation
 
-1. **Priorité à la Skill** (`KEO_SKILL.zip`) : format natif `SKILL.md` respecté par les Skills Claude.
-2. **API** : transmettre `system-prompt.txt` comme message `system` ; joindre les connaissances (`knowledge/`) si l'appel le permet.
+1. **Priorité à la Skill** (`keo-skill-competence-skills.zip`) : format natif `SKILL.md` respecté par les Skills Claude.
+2. **API** : transmettre `system-prompt.txt` comme message `system` ; joindre les connaissances extraites de `keo-memoire-knowledge-connaissances.zip` si l'appel le permet.
 3. **Connecteurs** : seul un serveur réellement hébergé peut être ajouté ; le package Plugins fournit des gabarits, aucune connexion active.
 
 ## Limites

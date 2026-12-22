@@ -1,6 +1,6 @@
 {
   "package": "KEO_AGENT",
-  "horodatage_utc": "2026-12-14T13:59:50.940337+00:00",
+  "horodatage_utc": "2026-12-22T02:21:54.716510+00:00",
   "verdict_structurel": "PASS GLOBAL",
   "pass": 10,
   "fail": 0,
@@ -9,7 +9,7 @@
       "id": "A01",
       "description": "Copie source conforme (byte externe si présent; sinon empreinte normalisée §7.2.1)",
       "status": "PASS",
-      "evidence": "maitre_externe=False byte=None norm=250e3e10c945d9c9…"
+      "evidence": "maitre_externe=False byte=None norm=1d41a2ec61b8387e…"
     },
     {
       "id": "A02",
