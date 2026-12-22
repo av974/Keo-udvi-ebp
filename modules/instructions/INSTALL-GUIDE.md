@@ -27,15 +27,15 @@ Principe : un champ d'instructions accepte du **texte**, pas un ZIP. Choisir le 
 ## Repli quand le champ est trop court
 
 1. Garder dans le champ : identité KEO, hiérarchie des priorités, statuts honnêtes, garde-fous de sécurité, limite professionnelle, territoire.
-2. Joindre comme fichiers de connaissance : `knowledge/noyau-portable.md`, `knowledge/gardefous-securite.md`, `knowledge/commandes.md`, `knowledge/ps-ms-limites.md`, `knowledge/territorialite.md`, `knowledge/verification-source.md`, puis `source/keo-udvi-ebp.md` quand l'hôte accepte des fichiers.
-3. Indiquer dans le champ : « Règles détaillées dans les fichiers joints ; en cas de conflit, la source `keo-udvi-ebp.md` fait foi. »
+2. Extraire `keo-memoire-knowledge-connaissances.zip` et joindre les fichiers requis depuis son dossier `keo-memoire-knowledge-connaissances/knowledge/`. Extraire `KEO-UDVI-EBP_maitre-master.zip` séparément pour joindre la source normative `keo-udvi-ebp.md`, si l'hôte accepte les fichiers.
+3. Indiquer dans le champ : « Règles détaillées dans les fichiers joints ; en cas de conflit, la source maître V15.9.1-FINALE fait foi. »
 
 ## API (cas développeur)
 
-Pour Qwen, DeepSeek, Grok, Claude : placer le fichier `system-message` / `system-prompt` en tête du tableau `messages` (rôle `system`). La clé d'API se configure dans l'environnement d'exécution, **jamais** dans le package. Aucun secret n'est présent dans les archives.
+Pour les API qui acceptent un rôle `system` dans le tableau `messages`, placer les instructions système en tête de ce tableau. Pour l'API Messages Anthropic, fournir les instructions dans le paramètre de premier niveau `system`, et non comme message `system` dans `messages`. Suivre le schéma officiel de l'API réellement utilisée. La clé d'API se configure dans l'environnement d'exécution, **jamais** dans le package. Aucun secret n'est présent dans les archives.
 
 ## Limites honnêtes
 
 - Un ZIP ne se colle pas dans un champ ; seul le texte ou les fichiers joints y parviennent.
 - Les seuils marqués NON OFFICIEL (Grok UI, Qwen UI, rôle DeepSeek) viennent de sources tierces : vérifier le libellé et la limite réels dans l'application avant de publier une règle longue.
-- Custom GPTs : retraite standard annoncée au 2026-12-11 ; les Custom Instructions leur survivent comme réglage de compte.
+- Custom GPTs : annonce de calendrier de retraite standard datée du 2026-12-11 ; statut après cette date et disponibilité des fonctionnalités non revalidés ici. Vérifier la documentation officielle actuelle. Les Custom Instructions sont un mécanisme distinct.

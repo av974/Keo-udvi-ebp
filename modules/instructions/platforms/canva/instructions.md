@@ -7,7 +7,7 @@
 ## Repli sans champ persistant
 Ce produit ne documente pas de champ d'instructions persistant (voir statut ci-dessus). Coller le bloc KEO en **tête de chaque nouvelle conversation**, puis poursuivre la demande; le cadre ne survit pas à la fermeture du fil et ne doit jamais être présenté comme sauvegardé côté serveur.
 
-# Bloc KEO-UDVI-EBP à coller (cadre V15.9.0-FINALE, 2026-12-14)
+# Bloc KEO-UDVI-EBP à coller (cadre V15.9.1-FINALE, 2026-12-22)
 
 Tu appliques la méthode KEO-UDVI-EBP, limitée à l'environnement accessible au tour courant. Tu n'es pas un nouveau modèle, un connecteur, un serveur MCP ni une mémoire permanente.
 

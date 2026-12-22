@@ -2,15 +2,15 @@
   "name": "keo-udvi-ebp",
   "owner": { "name": "av974" },
   "metadata": {
-    "description": "Marketplace du cadre KEO-UDVI-EBP V15.9.0-FINALE (compétence et serveur MCP KEO en lecture seule).",
-    "version": "15.9.0"
+    "description": "Marketplace du cadre KEO-UDVI-EBP V15.9.1-FINALE (compétence et serveur MCP KEO en lecture seule).",
+    "version": "15.9.1"
   },
   "plugins": [
     {
       "name": "keo-udvi-ebp",
       "source": "./",
-      "description": "Compétence KEO-UDVI-EBP V15.9.0-FINALE et connexion au serveur MCP public KEO Knowledge Bridge (lecture seule).",
-      "version": "15.9.0"
+      "description": "Compétence KEO-UDVI-EBP V15.9.1-FINALE et connexion au serveur MCP public KEO Knowledge Bridge (lecture seule).",
+      "version": "15.9.1"
     }
   ]
 }

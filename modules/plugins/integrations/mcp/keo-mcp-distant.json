@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "keo-knowledge-bridge": {
+      "type": "http",
+      "url": "https://keo-knowledge-bridge.lovable.app/mcp"
+    }
+  }
+}

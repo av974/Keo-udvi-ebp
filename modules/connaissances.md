@@ -1,4 +1,4 @@
-# keo-memoire/knowledge — KEO V15.9.0-FINALE
+# keo-memoire/knowledge — KEO V15.9.1-FINALE
 
 12 fichiers de connaissance unifiés (extraits du maître `KEO-UDVI-EBP/keo-udvi-ebp.md`).
 En cas de divergence, le maître intact fait foi (§21.3). Dossier portable, aucune persistance serveur.

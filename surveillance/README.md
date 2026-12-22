@@ -1,11 +1,11 @@
-# Surveillance de KEO V15.9.0-FINALE
+# Surveillance de KEO V15.9.1-FINALE
 
 [Tableau de bord des exécutions](https://github.com/av974/Keo-udvi-ebp/actions/workflows/surveillance.yml)
 
 Ouvrir une exécution pour consulter son résumé. Une croix rouge demande une vérification des journaux. Dans GitHub, les notifications de vos exécutions Actions se règlent dans Settings > Notifications > Actions.
 
 - À la minute 13 et 43, contrôle des documents, du maître, des configurations, de la version et de l’empreinte déclarées par le serveur, du catalogue MCP et de quatre fiches témoins.
-- Chaque jour à 02 h 24 UTC (06 h 24 à La Réunion), sur envoi dans main ou sur lancement manuel, comparaison du texte du maître distant en quatre lectures, y compris les 90 fiches, des 12 distributions PACK, de leurs copies du maître et des quatre pages publiques de référence. Les pages sont contrôlées par HTTP et présence de KEO, sans validation du JavaScript. L’archive historique conserve ses propres versions.
+- Chaque jour à 02 h 24 UTC (06 h 24 à La Réunion), sur envoi dans main ou sur lancement manuel, comparaison du texte du maître distant en quatre lectures, y compris les 90 fiches, des 13 distributions PACK (dont deux historiques en V15.9.0), de leurs copies du maître et des quatre pages publiques de référence. Les pages sont contrôlées par HTTP et présence de KEO, sans validation du JavaScript. L’archive historique conserve ses propres versions.
 - Sur envoi ou lancement manuel réussi, conservation du ZIP Git et du manifeste SHA256SUMS dans les artefacts pendant 30 jours. Ne pas confondre avec la publication Zenodo. Pour restaurer, vérifier le manifeste, extraire dans un dossier séparé et comparer avant toute modification.
 - Le workflow keo.yml assure les tests locaux MCP sur les propositions de modification. Dependabot suit pip et les actions GitHub. Les horaires GitHub sont indicatifs et peuvent subir des délais. GitHub peut suspendre les tâches planifiées après 60 jours sans activité sur un dépôt public.
 

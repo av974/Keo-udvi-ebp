@@ -1,6 +1,6 @@
 {
   "package": "KEO_CUSTOM_INSTRUCTIONS",
-  "horodatage_utc": "2026-12-14T13:18:56.201734+00:00",
+  "horodatage_utc": "2026-12-22T02:21:54.810524+00:00",
   "verdict_structurel": "PASS GLOBAL",
   "pass": 6,
   "fail": 0,
@@ -64,21 +64,21 @@
     {
       "fichier": "master/KEO_INSTRUCTIONS_COMPLETE.md",
       "label": "Variante complète (fichier joint)",
-      "caracteres": 8435,
+      "caracteres": 8516,
       "limite": "NON_PUBLIEE",
       "fit": "N/A"
     },
     {
       "fichier": "compact/KEO_INSTRUCTIONS_COMPACT.md",
       "label": "Variante compacte",
-      "caracteres": 3478,
+      "caracteres": 3502,
       "limite": "NON_PUBLIEE",
       "fit": "N/A"
     },
     {
       "fichier": "minimal/KEO_INSTRUCTIONS_MINIMAL.md",
       "label": "Variante minimale",
-      "caracteres": 2093,
+      "caracteres": 2164,
       "limite": "NON_PUBLIEE",
       "fit": "N/A"
     }
@@ -88,7 +88,7 @@
       "id": "B01",
       "description": "Source copie conforme (byte externe si présent; sinon empreinte normalisée §7.2.1)",
       "status": "PASS",
-      "evidence": "maitre_externe=False byte=None norm=250e3e10c945d9c9…"
+      "evidence": "maitre_externe=False byte=None norm=1d41a2ec61b8387e…"
     },
     {
       "id": "B02",

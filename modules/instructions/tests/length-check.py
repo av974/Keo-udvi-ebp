@@ -26,7 +26,7 @@ def _source_identity(copy_path, expected_norm):
     eq = (b == open(MASTER, "rb").read()) if ext else None
     return eq, norm, ext
 
-EXPECTED_NORM = "250e3e10c945d9c9746d29c6327b8c3d42859094745657e9cf4c69b040119a36"
+EXPECTED_NORM = "1d41a2ec61b8387e07d00392e8166fdfc80d077d2f02997796e84a85dcaaf98d"
 results = []
 def rec(cid, desc, status, evidence):
     results.append({"id": cid, "description": desc, "status": status, "evidence": str(evidence)[:600]})

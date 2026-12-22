@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "keo-local": {
+      "command": "python3",
+      "args": [
+        ".github/keo-mcp/keo_mcp_server.py"
+      ]
+    }
+  }
+}

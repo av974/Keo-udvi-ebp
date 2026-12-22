@@ -14,7 +14,7 @@ Consultation des sources officielles : **2026-12-09**.
 
 ## Ce que fournit KEO pour Grok
 
-- `KEO_CUSTOM_INSTRUCTIONS.zip/platforms/grok/system-prompt.md` : message système structuré selon le guide xAI (rôle, objectif, garde-fous, style), avec les règles KEO essentielles et la liste honnête des outils (aucun outil inventé).
+- `keo-custom-instructions-instructions-personnalisees.zip/platforms/grok/system-prompt.md` : message système structuré selon le guide xAI (rôle, objectif, garde-fous, style), avec les règles KEO essentielles et la liste honnête des outils (aucun outil inventé).
 
 ## Procédure manuelle
 

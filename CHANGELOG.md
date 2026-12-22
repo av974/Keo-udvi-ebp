@@ -2,6 +2,21 @@
 
 Format inspiré de Keep a Changelog ; versions gelées du maître `keo-udvi-ebp.md`.
 
+## [V15.9.1-FINALE] — 2026-12-22
+
+Maître `keo-udvi-ebp.md` : 189 793 octets · 1 961 lignes (UTF-8, LF) · signature `KEO-UDVI-EBP-V15.9.1-FINALE-2026-12-22`.
+Empreinte SHA-256 normalisée (§7.2.1) : `1d41a2ec61b8387e07d00392e8166fdfc80d077d2f02997796e84a85dcaaf98d` ; brute : `6ba1368f089900a0b29c188a6ed81290a316c1a5baf641646c2c7215fd822f46`.
+Correctif de patch (§16.2) : aucune règle, fiche ni garde-fou modifié. Les actes signés ne sont pas concernés (§16.6).
+
+### Corrigé
+- **§22.4** : 15, 17, 18, 112, 119, 196 et 3919 vérifiés le 2026-12-22 sur https://www.service-public.gouv.fr/particuliers/vosdroits/F33954 et https://www.service-public.gouv.fr/particuliers/actualites/A16929. 3919 : 24 h/24 et 7 j/7. 3020 : absent de la page officielle, renvoi vers le 3018 ; date de retrait `[RAPPORTÉ — NON REPRODUIT]`.
+- **Modules** : versions, noms d'archives et chemins alignés sur l'archive V15.9.1 ; date fausse corrigée dans les instructions ChatGPT et dans `KEO.html`.
+- **Plugins** : accès aux serveurs MCP réels et à l'agent A2A pilote, avec deux configurations MCP.
+
+### Limites
+- Joignabilité des numéros et comportement dans chaque IA : `[NON TESTÉ]`. Aucune validation clinique.
+- Les dépôts d'antériorité Copyright01 portent sur les versions antérieures, pas sur V15.9.1.
+
 ## [V15.9.0-FINALE] — 2026-12-14
 
 Maître `keo-udvi-ebp.md` : 188 765 octets · 1 961 lignes (UTF-8, LF) · signature `KEO-UDVI-EBP-V15.9.0-FINALE-2026-12-14`.

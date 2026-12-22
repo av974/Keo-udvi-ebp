@@ -7,6 +7,6 @@ platforms/deepseek/system-message.md,DeepSeek API,1891,NON_PUBLIEE,N/A
 platforms/grok/system-prompt.md,Grok API,1960,NON_PUBLIEE,N/A
 platforms/claude/system-prompt.txt,Claude API system,3213,NON_PUBLIEE,N/A
 platforms/gemini/skill-instructions.md,Gemini skill,2343,NON_PUBLIEE,N/A
-master/KEO_INSTRUCTIONS_COMPLETE.md,Variante complète (fichier joint),8435,NON_PUBLIEE,N/A
-compact/KEO_INSTRUCTIONS_COMPACT.md,Variante compacte,3478,NON_PUBLIEE,N/A
-minimal/KEO_INSTRUCTIONS_MINIMAL.md,Variante minimale,2093,NON_PUBLIEE,N/A
+master/KEO_INSTRUCTIONS_COMPLETE.md,Variante complète (fichier joint),8516,NON_PUBLIEE,N/A
+compact/KEO_INSTRUCTIONS_COMPACT.md,Variante compacte,3502,NON_PUBLIEE,N/A
+minimal/KEO_INSTRUCTIONS_MINIMAL.md,Variante minimale,2164,NON_PUBLIEE,N/A

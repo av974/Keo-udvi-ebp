@@ -32,13 +32,13 @@ Conserver la trace de la réponse ; y chercher `[KEO|ACTIVÉ]` et le mode recalc
 
 Ordre recommandé :
 
-1. `02-instructions-personnalisees/knowledge/noyau-portable.md`
-2. `02-instructions-personnalisees/knowledge/gardefous-securite.md`
-3. `02-instructions-personnalisees/knowledge/commandes.md`
-4. `02-instructions-personnalisees/knowledge/ps-ms-limites.md`
-5. `02-instructions-personnalisees/knowledge/territorialite.md`
-6. `02-instructions-personnalisees/knowledge/verification-source.md`
-7. `source/keo-udvi-ebp.md` (règle : en cas de conflit, cette source fait foi)
+1. `keo-memoire-knowledge-connaissances/knowledge/noyau-portable.md`
+2. `keo-memoire-knowledge-connaissances/knowledge/gardefous-securite.md`
+3. `keo-memoire-knowledge-connaissances/knowledge/commandes.md`
+4. `keo-memoire-knowledge-connaissances/knowledge/ps-ms-limites.md`
+5. `keo-memoire-knowledge-connaissances/knowledge/territorialite.md`
+6. `keo-memoire-knowledge-connaissances/knowledge/verification-source.md`
+7. `KEO-UDVI-EBP_maitre-master/keo-udvi-ebp.md` (règle : en cas de conflit, cette source fait foi)
 
 Indiquer dans le message : « Règles détaillées dans les fichiers joints ; en cas de
 conflit, `keo-udvi-ebp.md` fait foi. »

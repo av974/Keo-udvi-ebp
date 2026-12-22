@@ -20,7 +20,7 @@ Consultation des sources officielles : **2026-12-09**.
 
 1. Construire la requête avec `messages: [{"role":"system","content": <fichier>}, {"role":"user", …}]`.
 2. Pour CLI : `qwen -p "<demande>" --system-prompt "$(cat system-message.md)"`.
-3. Tester les scénarios T1/T3 décrits dans `KEO_SKILL/tests` ; consigner la sortie brute.
+3. Tester les scénarios T1/T3 décrits dans `keo-skill-competence-skills/tests` ; consigner la sortie brute.
 
 ## Limites
 

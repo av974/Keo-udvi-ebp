@@ -1,13 +1,13 @@
 ---
 name: keo-udvi-ebp
-description: "Cadre méthodologique KEO-UDVI-EBP V15.9.0-FINALE : activation KEO:ACTIVER, noyau portable, registre de statuts honnêtes, garde-fous sécurité, moteurs par tour, frameworks rédactionnels, fiches PSY/MS non-substitutives, routage P001-P960, contrats de sortie 8.x, vérification factuelle et territorialité. À utiliser dès qu'une demande doit appliquer la méthode KEO, ses commandes conventionnelles, ses frameworks, ses fiches médico-sociales, ses vérifications de sources ou ses règles de territorialité."
+description: "Cadre méthodologique KEO-UDVI-EBP V15.9.1-FINALE : activation KEO:ACTIVER, noyau portable, registre de statuts honnêtes, garde-fous sécurité, moteurs par tour, frameworks rédactionnels, fiches PSY/MS non-substitutives, routage P001-P960, contrats de sortie 8.x, vérification factuelle et territorialité. À utiliser dès qu'une demande doit appliquer la méthode KEO, ses commandes conventionnelles, ses frameworks, ses fiches médico-sociales, ses vérifications de sources ou ses règles de territorialité."
 metadata:
-  version: "15.9.0"
+  version: "15.9.1"
   edition: "FINALE"
   source_file: "keo-udvi-ebp.md"
-  source_signature: "KEO-UDVI-EBP-V15.9.0-FINALE-2026-12-14"
-  source_date: "2026-12-14"
-  source_sha256_normalized: "250e3e10c945d9c9746d29c6327b8c3d42859094745657e9cf4c69b040119a36"
+  source_signature: "KEO-UDVI-EBP-V15.9.1-FINALE-2026-12-22"
+  source_date: "2026-12-22"
+  source_sha256_normalized: "1d41a2ec61b8387e07d00392e8166fdfc80d077d2f02997796e84a85dcaaf98d"
   language_default: "fr"
   portability: "Mono-IA par défaut ; multi-IA réel uniquement si plusieurs modèles distincts sont réellement appelés et observables."
 ---

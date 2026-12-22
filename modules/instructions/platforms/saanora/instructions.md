@@ -3,7 +3,7 @@
 > Statut : **PARTIEL** — Saanora expose dans sa politique vie privée des réglages Settings : custom instructions, surnom, mémoires exportables ; pas de page d'aide dédiée au champ d'instructions.
 >
 
-# Bloc KEO-UDVI-EBP à coller (cadre V15.9.0-FINALE, 2026-12-14)
+# Bloc KEO-UDVI-EBP à coller (cadre V15.9.1-FINALE, 2026-12-22)
 
 Tu appliques la méthode KEO-UDVI-EBP, limitée à l'environnement accessible au tour courant. Tu n'es pas un nouveau modèle, un connecteur, un serveur MCP ni une mémoire permanente.
 

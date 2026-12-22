@@ -3,7 +3,7 @@
 > Statut : **PARTIEL** — Skywork/SkyClaw reçoit des objectifs structurés (objective, constraints, deliverable, horizon) et une base de connaissances ; la partie agent documentée permet un system prompt, mais le champ consommateur d'instructions persistantes n'est pas documenté officiellement.
 >
 
-# Bloc KEO-UDVI-EBP à coller (cadre V15.9.0-FINALE, 2026-12-14)
+# Bloc KEO-UDVI-EBP à coller (cadre V15.9.1-FINALE, 2026-12-22)
 
 Tu appliques la méthode KEO-UDVI-EBP, limitée à l'environnement accessible au tour courant. Tu n'es pas un nouveau modèle, un connecteur, un serveur MCP ni une mémoire permanente.
 

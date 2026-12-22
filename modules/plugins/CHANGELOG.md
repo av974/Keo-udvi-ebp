@@ -1,5 +1,14 @@
 # CHANGELOG — KEO_PLUGINS
 
+## V15.9.1-FINALE — 2026-12-22
+
+Source : `keo-udvi-ebp.md` V15.9.1-FINALE (2026-12-22), signature `KEO-UDVI-EBP-V15.9.1-FINALE-2026-12-22`, 189 793 octets, 1 961 lignes ; empreinte normalisée §7.2.1 `1d41a2ec61b8387e07d00392e8166fdfc80d077d2f02997796e84a85dcaaf98d` ; brute `6ba1368f089900a0b29c188a6ed81290a316c1a5baf641646c2c7215fd822f46`.
+
+Correctif de patch (§16.2) : aucune règle, fiche ni garde-fou modifié.
+
+- Accès aux serveurs MCP KEO réels et à l'agent A2A pilote ; deux configurations MCP ajoutées ; matrice et statuts mis à jour.
+- Noms d'archives et chemins d'installation corrigés (reprise du pack du 2026-12-16).
+
 ## V15.9.0-FINALE — 2026-12-14
 
 Source : `keo-udvi-ebp.md` V15.9.0-FINALE (2026-12-14), signature `KEO-UDVI-EBP-V15.9.0-FINALE-2026-12-14`, 188 765 octets, 1 961 lignes ; empreinte normalisée §7.2.1 `250e3e10c945d9c9746d29c6327b8c3d42859094745657e9cf4c69b040119a36` ; brute `859b4e1110a772dba8bbac5143b9f026b3bb18c0c3f782a3e56727a97227e162`.

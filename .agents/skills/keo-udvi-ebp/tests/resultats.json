@@ -1,6 +1,6 @@
 {
   "package": "KEO_SKILL",
-  "horodatage_utc": "2026-12-16T12:02:34.177565Z",
+  "horodatage_utc": "2026-12-22T02:21:54.656631Z",
   "verdict_structurel": "PASS GLOBAL",
   "pass": 14,
   "fail": 0,
@@ -9,13 +9,13 @@
       "id": "C01",
       "description": "Copie source conforme (byte externe si maître présent; sinon empreinte normalisee §7.2.1)",
       "status": "PASS",
-      "evidence": "octets=188765 maitre_externe=False byte=None"
+      "evidence": "octets=189793 maitre_externe=False byte=None"
     },
     {
       "id": "C02",
       "description": "Empreinte normalisée §7.2.1 = empreinte déclarée",
       "status": "PASS",
-      "evidence": "norm=250e3e10c945d9c9746d29c6327b8c3d42859094745657e9cf4c69b040119a36"
+      "evidence": "norm=1d41a2ec61b8387e07d00392e8166fdfc80d077d2f02997796e84a85dcaaf98d"
     },
     {
       "id": "C03",

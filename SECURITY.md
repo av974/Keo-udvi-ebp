@@ -2,7 +2,7 @@
 
 ## Signaler une faille
 
-Ne publiez pas de faille dans une issue publique. Utilisez le signalement privé de GitHub : onglet **Security**, puis **Report a vulnerability**. Indiquez la version concernée (V15.9.0-FINALE ou autre), les étapes pour reproduire et l'effet observé.
+Ne publiez pas de faille dans une issue publique. Utilisez le signalement privé de GitHub : onglet **Security**, puis **Report a vulnerability**. Indiquez la version concernée (V15.9.1-FINALE ou autre), les étapes pour reproduire et l'effet observé.
 
 Ne joignez aucune donnée personnelle ni aucun échange réel avec une personne en détresse.
 

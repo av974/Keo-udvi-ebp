@@ -13,7 +13,7 @@
 
 - Commandes et niveaux : `commands/commands.md` (§3).
 - Frameworks : `frameworks/frameworks-index.md` (§5).
-- Index de routage : `knowledge/routing-index.md` (§11).
+- Index de routage détaillé : `keo-memoire-knowledge-connaissances/knowledge/routing-index.md` dans l'archive séparée (§11).
 - Contrat de sortie : `workflows/output-contract.md` (§10).
 - Moteur : `workflows/engine-per-tour.md` (§4).
 

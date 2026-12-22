@@ -15,8 +15,8 @@ Consultation des sources officielles : **2026-12-09**.
 ## Ce que fournit KEO_PLUGINS pour Gemini
 
 - Aucun connecteur externe réel (le package décrit uniquement des gabarits).
-- Recommandation de déploiement : utiliser `KEO_SKILL.zip` comme **source de dossier** : extraire le contenu, conserver `SKILL.md` et les références en fichiers individuels (`.md`, PDF acceptés), sans archiver en `.zip` pour l'upload Gemini.
-- `KEO_CUSTOM_INSTRUCTIONS.zip/platforms/gemini/` : instructions prêtes à reporter dans le champ de la compétence.
+- Recommandation de déploiement : utiliser `keo-skill-competence-skills.zip` comme **source de dossier** : extraire le contenu, conserver `SKILL.md` et les références en fichiers individuels (`.md`, PDF acceptés), sans archiver en `.zip` pour l'upload Gemini.
+- `keo-custom-instructions-instructions-personnalisees.zip/platforms/gemini/` : instructions prêtes à reporter dans le champ de la compétence.
 
 ## Procédure manuelle
 

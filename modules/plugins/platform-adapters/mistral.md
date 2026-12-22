@@ -14,7 +14,7 @@ Consultation des sources officielles : **2026-12-09**.
 
 ## Ce que fournit KEO_PLUGINS pour Mistral
 
-- `KEO_CUSTOM_INSTRUCTIONS.zip/platforms/mistral/instructions-courtes.md` : variante courte conforme aux recommandations (rôle, format, langue, limites, non-secrets).
+- `keo-custom-instructions-instructions-personnalisees.zip/platforms/mistral/instructions-courtes.md` : variante courte conforme aux recommandations (rôle, format, langue, limites, non-secrets).
 - Le package Plugins ne déclare aucun connecteur Mistral réel ; tout branchement Connector se fait dans l'interface selon la configuration du compte.
 
 ## Procédure manuelle

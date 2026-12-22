@@ -2,7 +2,7 @@
 
 ## Présentation
 
-Agent méthodologique appliquant `keo-udvi-ebp.md` V15.9.0-FINALE (2026-12-14) dans les limites de l'hôte. Voir `AGENT.md` pour le comportement général, `agent.yaml` pour le manifeste et `SYSTEM_INSTRUCTIONS.md` pour l'instructions système assemblée.
+Agent méthodologique appliquant `keo-udvi-ebp.md` V15.9.1-FINALE (2026-12-22) dans les limites de l'hôte. Voir `AGENT.md` pour le comportement général, `agent.yaml` pour le manifeste et `SYSTEM_INSTRUCTIONS.md` pour l'instructions système assemblée.
 
 ## Arborescence
 
@@ -13,13 +13,13 @@ Agent méthodologique appliquant `keo-udvi-ebp.md` V15.9.0-FINALE (2026-12-14) d
 | `workflows/` | Moteur par tour §4, statuts §2, sortie §10, crise §8, territorialité §22, activation §13, routage |
 | `commands/` | Commandes §3 (copie textuelle) |
 | `frameworks/` | Frameworks §5 (copie textuelle) |
-| `knowledge/` | PSY/MS §9, routage §11, vérification §17, format §19/§20, langues §21, versionnage §15/§16 |
+| Connaissances | Fournies dans l'archive séparée `keo-memoire-knowledge-connaissances.zip` |
 | `security/` | Protocole §6, crypto §7, défense injection, protocole outils |
 | `orchestration/` | Contrat §12, rôles simulés, gabarit §12.5 |
 | `platform-adapters/` | Déploiement par plateforme avec sources officielles datées |
 | `tests/` | Scénarios SA1–SA12 + tests structurels exécutés (`resultats.json`) |
 | `manifests/` | `coverage-matrix.csv` (25 entrées), `compatibility.csv`, `limitations.csv` |
-| `source/` | Copie byte-identique de la source maîtresse |
+| `source/` | Pointeur anti-doublon ; le maître complet est livré séparément dans `KEO-UDVI-EBP_maitre-master.zip` |
 
 ## Règles de véracité
 
@@ -29,4 +29,4 @@ Agent méthodologique appliquant `keo-udvi-ebp.md` V15.9.0-FINALE (2026-12-14) d
 
 ## Tests structurels
 
-`python3 tests/run-structure-tests.py` → verdict `PASS GLOBAL` au build (10 contrôles, voir `tests/rapport-tests.md`).
+`python3 tests/run-structure-tests.py` exécute les contrôles structurels (10 contrôles). Le résultat archivé correspond à l'exécution datée indiquée dans `tests/rapport-tests.md`, pas à une validation comportementale ou à une installation sur une IA. Le test exige PyYAML et le maître séparé ; définir `KEO_MASTER` vers `keo-udvi-ebp.md` si l'extraction côte à côte ne permet pas sa découverte automatique.

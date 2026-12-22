@@ -1,8 +1,21 @@
-# Intégration — A2A (Agent2Agent) — gabarit uniquement
+# Intégration — A2A (Agent2Agent)
 
-## Statut : **NON DÉPLOYÉ — gabarit Agent Card et contrat d'orchestration seuls**
+## Agent KEO réel, hors de cette archive (pilote, vérifié le 2026-12-22)
 
-Aucun agent distinct n'est exécuté dans cette archive, aucune URL d'agent n'est réelle, aucun appel inter-agent n'a eu lieu (§12.1, §12.4). Les rôles décrits par §12.3 (planificateur, chercheur, spécialiste, critique, garde-fou, intégrateur) sont des postures rédactionnelles tant qu'un orchestrateur réel ne les exécute pas sur des modèles distincts observables.
+| Instance | Adresse | Agent Card |
+|---|---|---|
+| Render | `https://keo-udvi-ebp-a2a.onrender.com/` | `https://keo-udvi-ebp-a2a.onrender.com/.well-known/agent-card.json` |
+| Hugging Face | `https://kintsugiethosomni-keo-udvi-ebp-a2a.hf.space/` | `https://kintsugiethosomni-keo-udvi-ebp-a2a.hf.space/.well-known/agent-card.json` |
+
+- Appels : JSON-RPC A2A 1.0 (`SendMessage`), en-têtes `A2A-Version: 1.0` et `Authorization: Bearer <clé>`. La clé est remise par l'opérateur ; elle n'est jamais dans ce paquet.
+- Sans clé : `/health` et l'Agent Card restent lisibles ; les appels sont refusés.
+- Exemple : le message `/ms024` rend la fiche MS024 complète.
+- Agent déterministe, `MONO_IA`, sans modèle d'IA. Code et installation : <https://github.com/av974/KEO-UDVI-EBP-ARCHIVE>, dossier `deploiement_A2A/`.
+- **Pilote. Pas un service d'urgence. Aucune validation clinique** : le module de crise reste à relire par la référente clinique avant tout usage réel.
+
+## Statut de cette archive : **aucun agent inclus**
+
+Aucun agent distinct n'est exécuté dans cette archive, aucun appel inter-agent n'a eu lieu (§12.1, §12.4). Les rôles décrits par §12.3 (planificateur, chercheur, spécialiste, critique, garde-fou, intégrateur) sont des postures rédactionnelles tant qu'un orchestrateur réel ne les exécute pas sur des modèles distincts observables.
 
 ## Référence officielle consultée (2026-12-09)
 

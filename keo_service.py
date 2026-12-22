@@ -37,7 +37,7 @@ def lire(nom:str) -> str:
 @app.get("/.well-known/agent-card.json", include_in_schema=False)
 def card():
     return dict(name="KEO", description="Consultation documentaire locale", url=base+"/a2a",
-        version="15.9.0", protocolVersion="0.3.0", preferredTransport="JSONRPC",
+        version="15.9.1", protocolVersion="0.3.0", preferredTransport="JSONRPC",
         capabilities={"streaming":False}, defaultInputModes=["text/plain"],
         defaultOutputModes=["text/plain"], skills=[dict(id="lire",name="Lire",
         description="Envoyer catalogue ou un identifiant de document",tags=["KEO"])])
