@@ -21,7 +21,7 @@ DISTRIBUTIONS = {
     'corrige/KEO-UDVI-EBP_pack-corrige-2026-12-16.zip':
         '1adfa70a97039c0a7f28cb57461d23f477e63832706b6169c26cdf0fe5643333',
     'iZqojhNDhmHpdXZN.zip':
-        'f5d09afddabb7d4149ea75edb1e59d5acab5a41ccf25448660cd938bed9f2088',
+        'e6d65a23c8a301899d27e58868c25de7c221f814d7bab2d23892933cf839eb5b',
     'keo-agent-orchestration-workflows-agents.zip':
         'fbae56ea277bce40c9a4a19c5803a3e4a15e30b8a2d6ba03d14caeff55b1ba8f',
     'keo-custom-instructions-instructions-personnalisees.zip':
@@ -33,9 +33,9 @@ DISTRIBUTIONS = {
     'keo-skill-competence-skills.zip':
         '1dc659f7e5f12338b84ad8c27e2a3537dfb9306bdd65de5430858e6661d113c0',
     'mcp/KEO-Kit-MCP.zip':
-        '4d3b3631bda534955b5b8bdb8bb8361544a331dd8292b0f56b7502038334240e',
+        '380b408be8270e9f931e92424693a1a75472883c6ca47a7628a476c583c38866',
     'mcp/KEO-Local.mcpb':
-        '06f808e904e5460da9916355621adec37883e85b2cf6069affa1cdceb51e889f',
+        '1adb173fad43ae8ebcc458cfa793177b515b421d7b6f916464699006ea1f1bed',
     'mcp/KEO-Plugin-MCP.zip':
         '6c345a6fe1d41f3849b18edba01352f95a1dfc005158dc3973841295c4d7b3c0',
     'plugin/KEO-UDVI-EBP_plugin-claude-code-2026-12-22.zip':
