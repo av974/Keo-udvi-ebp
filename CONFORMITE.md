@@ -13,9 +13,9 @@ Vérification documentaire faite le 28 décembre 2026, en réponse à l'[issue n
 
 ## Résultat
 
-- **7 extraits sur 7** annoncés dans l'issue n° 1 sont présents. L'un d'eux cite un numéro périmé, que le maître corrige.
+- **7 extraits sur 7** annoncés dans l'issue n° 1 sont présents. L'un d'eux citait un numéro périmé, absent des contacts actuels du maître.
 - **5 limites sur 6** annoncées dans l'issue n° 1 sont présentes. La sixième, sur les poids du modèle, est introuvable (E8).
-- **8 écarts** sont relevés, dont **2 majeurs**. Aucun n'est corrigé par ce document : le maître ne change pas sans revue (§16.6 et issue n° 2).
+- **8 écarts** sont relevés, dont **2 majeurs**. E1 et E5 ont été corrigés dans les issues le 28 décembre 2026. Les autres restent ouverts : le maître ne change pas sans revue préalable (issue n° 2).
 
 ## Extraits vérifiables
 
@@ -67,6 +67,8 @@ Les autres invariants demandent une lecture humaine et n'ont pas été contrôl�
 
 ## Score et validations annoncés
 
+Texte des issues avant leur correction du 28 décembre 2026.
+
 | Annonce | État réel |
 |---|---|
 | « 40/40 » | Absent du maître. Le `CHANGELOG.md` cite un 40/40 du 14 décembre 2026 : des tests de structure des paquets, qui ne prouvent rien sur le plan clinique |
@@ -78,11 +80,11 @@ Les autres invariants demandent une lecture humaine et n'ont pas été contrôl�
 
 | N° | Gravité | Constat | Correction proposée |
 |---|---|---|---|
-| E1 | **Majeure** | Les issues n° 1 et n° 2 présentent la validation clinique comme acquise. Le maître (§9 et §13.2, lignes 626 et 1674) dit qu'aucune validation n'est revendiquée avant la signature des actes. | Corriger les deux issues. Retirer le nom de la personne citée, sauf accord écrit. |
+| E1 | **Majeure** | Les issues n° 1 et n° 2 présentaient la validation clinique comme acquise. Le maître (§9 et §13.2, lignes 626 et 1674) dit qu'aucune validation n'est revendiquée avant la signature des actes. | **Corrigé le 28 décembre 2026** : annonce et nom de la personne citée retirés. |
 | E2 | **Majeure** | Le maître écrit que les 21 tests sont attestés par un « acte officiel externe (PDF) » (lignes 140, 469, 1575, 1601, 1611, 1635 et 1756), parfois « joint » (lignes 1771 et 1783). Ce document a été retiré du partage public : le lecteur ne peut rien vérifier. | Écrire que cette exécution est rapportée et non vérifiable publiquement, ou publier une preuve. |
 | E3 | Moyenne | Ligne 1934, la table des numéros est « balisée France métropolitaine ». Or le 3919 y couvre « métropole et DOM » (ligne 1926) et le 3114 la « France entière » (ligne 1925). Un lecteur d'outre-mer peut croire que ces numéros ne le concernent pas. | Indiquer le territoire numéro par numéro. |
 | E4 | Moyenne | Le 114, numéro d'urgence, a une source sans date de consultation (ligne 1922). La règle de §22.8 (ligne 1960) demande une source primaire datée. | Revérifier la source et la dater. |
-| E5 | Moyenne | L'issue n° 1 cite le 3977. Il est remplacé par le 3133 depuis le 1er mars 2026 (lignes 1927 et 1928). | Corriger l'issue. Le maître est juste. |
+| E5 | Moyenne | Les issues n° 1 et n° 2 citaient le 3977. Il est remplacé par le 3133 depuis le 1er mars 2026 (lignes 1927 et 1928). | **Corrigé le 28 décembre 2026** dans les issues. Le maître était juste. |
 | E6 | Mineure | « §03 » (lignes 471, 927 et 1756) désigne une partie de l'acte externe et ressemble à un renvoi interne. | Écrire « partie 03 de l'acte externe ». |
 | E7 | Mineure | §16.7 (lignes 1756 et 1757) contient l'historique des tailles du fichier, alors que §16.1 (ligne 1716) exclut ce type de contenu. | Déplacer l'historique dans le `CHANGELOG.md`. |
 | E8 | Mineure | L'issue n° 1 annonce que KEO ne modifie pas les poids du modèle. C'est exact pour un fichier texte, mais le maître ne l'écrit pas. | Ajouter une phrase en §1 (« Portabilité et limites de l'hôte ») ou retirer l'annonce de l'issue. |

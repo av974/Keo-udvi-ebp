@@ -4,7 +4,8 @@ Format inspiré de Keep a Changelog ; versions gelées du maître `keo-udvi-ebp.
 
 ## Documentation — 2026-12-28
 
-- Ajout de `CONFORMITE.md` : vérification des extraits de l'issue n° 1 dans le maître V15.9.1-FINALE. Huit écarts relevés, non corrigés. Maître inchangé.
+- Ajout de `CONFORMITE.md` : vérification des extraits de l'issue n° 1 dans le maître V15.9.1-FINALE. Huit écarts relevés. Maître inchangé.
+- Issues n° 1 et n° 2 corrigées : annonce de validation clinique et nom d'une personne retirés, 3977 remplacé par 3133.
 
 ## [V15.9.1-FINALE] — 2026-12-22
 
