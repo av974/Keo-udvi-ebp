@@ -3,8 +3,9 @@ title: "KEO-UDVI-EBP — Système de prompts opérationnel pour assistants IA (�
 message: "If you use this system, please cite it as below."
 type: software
 authors:
-  - name: "Virin Andy"
-    notes: "Auteur selon le README du dépôt (mise à disposition bénévole, adhérent de l'association Balise Psy à titre personnel, sans mandat de l'association) — [RAPPORTÉ — dépôt source]"
+  # Auteur selon le README du dépôt (mise à disposition bénévole, adhérent de l'association Balise Psy à titre personnel, sans mandat de l'association) — [RAPPORTÉ — dépôt source]
+  - family-names: "Virin"
+    given-names: "Andy"
 version: "15.9.1-FINALE"
 date-released: "2026-12-22"
 license: "CC-BY-NC-SA-4.0"
@@ -24,6 +25,5 @@ keywords:
   - ethics-ai
   - safety-guardrails
   - french
-language: fra
 abstract: "Cadre méthodologique et système de prompts KEO-UDVI-EBP V15.9.1-FINALE : noyau, statuts, modes, moteur par tour, postures et frameworks, bibliothèque PSY/MS, contrats de sortie, routage P001–P960, garde-fous et ressources territoriales. Outil d'information et d'orientation, non substitutif d'un professionnel."
-notes: "Empreinte SHA-256 normalisée déclarée : 1d41a2ec61b8387e07d00392e8166fdfc80d077d2f02997796e84a85dcaaf98d (à recalculer avant diffusion). Usage à enjeu soumis aux cinq conditions §13.2 du maître."
+# Empreinte SHA-256 normalisée déclarée : 1d41a2ec61b8387e07d00392e8166fdfc80d077d2f02997796e84a85dcaaf98d (à recalculer avant diffusion). Usage à enjeu soumis aux cinq conditions §13.2 du maître.
