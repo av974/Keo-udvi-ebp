@@ -49,4 +49,4 @@ Toute reproduction, diffusion ou adaptation, même partielle, doit :
 - Texte de licence `LICENSE` : `[VÉRIFIÉ — SOURCE PRIMAIRE]`, legalcode CC BY-NC-SA 4.0.
 - Métadonnées d'auteur et de version : `[RAPPORTÉ — DÉPÔT SOURCE]`, à recouper avant diffusion institutionnelle.
 - Empreinte SHA-256 : à recalculer sur le fichier exact (`grep -v '^\*\*SHA-256:\*\*' keo-udvi-ebp.md | sha256sum`).
-- Affiliation formelle / validation clinique : `[EN COURS DE FORMALISATION — NON CERTIFIÉE PAR CE NOTICE]`.
+- Affiliation formelle / validation clinique : aucune à ce jour.
