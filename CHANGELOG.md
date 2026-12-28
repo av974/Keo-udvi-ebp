@@ -2,6 +2,10 @@
 
 Format inspiré de Keep a Changelog ; versions gelées du maître `keo-udvi-ebp.md`.
 
+## Documentation — 2026-12-29
+
+- `knowledge/commandes.md` : `/505`, `/stop`, `/pause` et `/urgence` réalignées sur §3.1 et §8.3 du maître. La fiche décrivait `/505` comme une « situation bloquée » au lieu de l'orientation de crise. Maître inchangé.
+
 ## Documentation — 2026-12-28
 
 - Ajout de `CONFORMITE.md` : vérification des extraits de l'issue n° 1 dans le maître V15.9.1-FINALE. Huit écarts relevés. Maître inchangé.

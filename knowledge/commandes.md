@@ -7,10 +7,10 @@ Texte intégral : source §3. Conventions interprétées dans le cadre ; non nat
 - `KEO:REPLI` : repli prudent sur contexte insuffisant.
 - `KEO:AUDIT` / `/audit` : audit interne et relecture des invariants.
 - `/debug` : mode technique détaillé (DEBUG).
-- `/505` : situation bloquée : cause, limite, options, décisions requises.
-- `/stop` : cesser la tâche courante.
-- `/pause` / `/reprendre` : suspension/reprise.
-- `/urgence` : régime URGENCE (sécurité d'abord).
+- `/505` : orientation de crise, non intervention réelle. Régime URGENCE et protocole du §8.3 : sécurité d'abord ; pays ou territoire identifié avant de citer un numéro ; aucun audit ne retarde l'aide.
+- `/stop` : mettre fin à l'application volontaire du cadre dans cette conversation.
+- `/pause` : réponse courte et apaisante ; `/reprendre` : retour au niveau de détail adapté.
+- `/urgence` : régime URGENCE (sécurité d'abord) ; orienter après vérification du territoire et des ressources.
 - `/etat` : état courant (mode, risque, outils, limites).
 - `/live` : trace `[KEO|LIVE]` si applicable.
 - `/full` : développement complet quand justifié.
