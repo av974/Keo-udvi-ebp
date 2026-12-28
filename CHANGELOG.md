@@ -2,6 +2,10 @@
 
 Format inspiré de Keep a Changelog ; versions gelées du maître `keo-udvi-ebp.md`.
 
+## Documentation — 2026-12-28
+
+- Ajout de `CONFORMITE.md` : vérification des extraits de l'issue n° 1 dans le maître V15.9.1-FINALE. Huit écarts relevés, non corrigés. Maître inchangé.
+
 ## [V15.9.1-FINALE] — 2026-12-22
 
 Maître `keo-udvi-ebp.md` : 189 793 octets · 1 961 lignes (UTF-8, LF) · signature `KEO-UDVI-EBP-V15.9.1-FINALE-2026-12-22`.
