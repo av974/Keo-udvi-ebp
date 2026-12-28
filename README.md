@@ -8,7 +8,7 @@ Serveur distant `https://keo-knowledge-bridge.lovable.app/mcp`. Choisir une seul
 
 Système de prompts opérationnel pour assistants IA : orientation méthodologique en santé mentale, action sociale et prévention des crises. Conçu pour être installé par l'utilisateur ou l'administrateur (instructions, fichier, skill, base de connaissances ou agent) dans un modèle compatible (ChatGPT, Claude, Gemini, DeepSeek, Qwen, Mistral, Grok, Perplexity, Copilot ou équivalent).
 
-> **Note d'affiliation** : Outil d'orientation méthodologique indépendant. L'affiliation formelle et la validation clinique avec Balise Psy sont en cours de formalisation. Aucune certification clinique ni approbation officielle n'est revendiquée tant qu'un écrit officiel dûment daté n'est pas joint.
+> **Note d'affiliation** : Outil indépendant. Aucune affiliation, aucun label, aucune validation clinique et aucune certification par Balise Psy.
 
 ## Spécifications techniques
 

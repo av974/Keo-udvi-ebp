@@ -4,7 +4,7 @@ message: "If you use this system, please cite it as below."
 type: software
 authors:
   - name: "Virin Andy"
-    notes: "Auteur selon le README du dépôt (mise à disposition bénévole, adhérent de l'association Balise Psy) — [RAPPORTÉ — dépôt source]"
+    notes: "Auteur selon le README du dépôt (mise à disposition bénévole, adhérent de l'association Balise Psy à titre personnel, sans mandat de l'association) — [RAPPORTÉ — dépôt source]"
 version: "15.9.1-FINALE"
 date-released: "2026-12-22"
 license: "CC-BY-NC-SA-4.0"

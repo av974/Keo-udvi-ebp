@@ -6,6 +6,7 @@ Format inspiré de Keep a Changelog ; versions gelées du maître `keo-udvi-ebp.
 
 - Ajout de `CONFORMITE.md` : vérification des extraits de l'issue n° 1 dans le maître V15.9.1-FINALE. Huit écarts relevés. Maître inchangé.
 - Issues n° 1 et n° 2 corrigées : annonce de validation clinique et nom d'une personne retirés, 3977 remplacé par 3133.
+- `README.md`, `NOTICE.md` et `CITATION.cff` : retrait de « en cours de formalisation ». Aucune affiliation, aucun label, aucune validation clinique et aucune certification par Balise Psy. L'auteur est adhérent à titre personnel, sans mandat de l'association.
 
 ## [V15.9.1-FINALE] — 2026-12-22
 
