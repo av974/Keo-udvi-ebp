@@ -44,9 +44,19 @@ def main():
               for p in market["plugins"]), "référencement marketplace")
     check(plugin["skills"] == "./.agents/skills/", "dossier des compétences")
     skill = read(f".agents/skills/{NAME}/SKILL.md")
-    check(f'source_sha256_normalized: "{NORMAL}"' in skill, "empreinte de la compétence")
-    check(plugin["mcpServers"] == {"keo-knowledge-bridge": {"type": "http", "url": MCP}},
+    check(f"\nname: {NAME}\n" in skill, "nom de la compétence")
+    copie = Path(f".agents/skills/{NAME}/source/{NAME}.md").read_bytes()
+    check(hashlib.sha256(copie).hexdigest() == RAW, "maître inclus dans la compétence")
+    check(plugin["mcpServers"]["keo-knowledge-bridge"] == {"type": "http", "url": MCP},
           "configuration MCP Claude")
+    passerelle = plugin["mcpServers"]["keo-a2a"]
+    check(passerelle["args"] == ["${CLAUDE_PLUGIN_ROOT}/connexions/keo_a2a_mcp.py"]
+          and passerelle["env"] == {"KEO_A2A_CLE": "${KEO_A2A_CLE:-}"}
+          and Path("connexions/keo_a2a_mcp.py").is_file(), "passerelle A2A")
+    check(len(list(Path("agents").glob("keo-*.md"))) == 6, "six rôles d'orchestration")
+    ref = json.loads(read("VERSION.json"))
+    check((ref["version"], ref["maitre"]["sha256_brut"], ref["maitre"]["sha256_normalise"], ref["version_plugin"])
+          == (f"V{VERSION}-FINALE", RAW, NORMAL, VERSION), "VERSION.json")
     check(json.loads(read(".vscode/mcp.json"))["servers"]["keo"] == {
         "type": "stdio", "command": "python",
         "args": ["${workspaceFolder}/keo_service.py", "--stdio"]

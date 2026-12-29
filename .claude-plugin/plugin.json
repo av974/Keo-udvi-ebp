@@ -1,17 +1,34 @@
 {
   "name": "keo-udvi-ebp",
   "version": "15.9.2",
-  "description": "Cadre méthodologique KEO-UDVI-EBP V15.9.2-FINALE : compétence KEO (noyau portable, statuts honnêtes, garde-fous, fiches PSY/MS non substitutives, territorialité) et connexion au serveur MCP public KEO Knowledge Bridge, en lecture seule. Aucune validation clinique.",
-  "author": { "name": "av974" },
+  "description": "Méthode KEO-UDVI-EBP V15.9.2 : compétence complète, six rôles d'orchestration et connexion au serveur MCP public KEO, en lecture seule. Ne remplace pas un professionnel.",
+  "author": {
+    "name": "av974"
+  },
   "homepage": "https://github.com/av974/Keo-udvi-ebp",
   "repository": "https://github.com/av974/Keo-udvi-ebp",
   "license": "CC-BY-NC-SA-4.0",
-  "keywords": ["keo", "sante-mentale", "orientation", "mcp", "francais"],
+  "keywords": [
+    "keo",
+    "sante-mentale",
+    "orientation",
+    "mcp",
+    "francais"
+  ],
   "skills": "./.agents/skills/",
   "mcpServers": {
     "keo-knowledge-bridge": {
       "type": "http",
       "url": "https://keo-knowledge-bridge.lovable.app/mcp"
+    },
+    "keo-a2a": {
+      "command": "python3",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/connexions/keo_a2a_mcp.py"
+      ],
+      "env": {
+        "KEO_A2A_CLE": "${KEO_A2A_CLE:-}"
+      }
     }
   }
 }

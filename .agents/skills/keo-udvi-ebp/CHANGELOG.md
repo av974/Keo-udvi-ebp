@@ -1,5 +1,14 @@
 # CHANGELOG — KEO_SKILL
 
+## Paquets, révision 2 — 2026-12-29
+
+Le maître V15.9.2-FINALE est inchangé. Seul le conditionnement est corrigé.
+
+- Dossier renommé `keo-udvi-ebp`, comme le champ `name` : le ZIP se charge sans modification.
+- Description ramenée à 186 caractères ; consignes de crise en tête de `SKILL.md`.
+- Maître complet inclus dans `source/` ; fichier unique de secours ajouté.
+- Trois lignes mal formées corrigées dans `manifests/limitations.csv`.
+
 ## V15.9.2-FINALE — 2026-12-29
 
 Source : `keo-udvi-ebp.md` V15.9.2-FINALE (2026-12-29), signature `KEO-UDVI-EBP-V15.9.2-FINALE-2026-12-29`, 191 917 octets, 1 997 lignes ; empreinte normalisée §7.2.1 `781d7e204effcbec62d11e503abd666915a54918d70b7200ce3913dcc6b16f90` ; brute `65e67e76a59fe92ed54729ffcf44d0b4c254bfe28fe0f14fc4a9f76e73fc7ee3`.
@@ -18,17 +27,6 @@ Correctif de patch (§16.2) : aucune règle, fiche ni garde-fou modifié.
 - Noyau portable (`references/00`) réaligné sur l'en-tête du maître.
 - §22.4 et §16.7 réextraits (`references/16`, `references/12`).
 - Noms d'archives et chemins d'installation corrigés (reprise du pack du 2026-12-16).
-
-## Patch métadonnées — 2026-12-16 (V15.9.0-FINALE inchangée)
-
-Correctif limité au paquet Skill, à la suite d'une revue de conformité externe ; le maître `keo-udvi-ebp.md` n'est pas modifié (signature et empreintes inchangées). Alignement de l'en-tête de `references/00-noyau-portable.md` sur le maître : réalisé dans la PR #18 (fusionnée).
-
-### Modifié
-- `SKILL.md` (§10, entrée 4) : précision que `source/keo-udvi-ebp.md` n'est pas distribué dans le paquet Skill et est conservé dans le paquet maître (renvoi vers `source/README.md`). Ferme le renvoi cosmétique relevé par la revue.
-- `documents.sha256` : empreinte de `SKILL.md` reconduite après le correctif (procédure du contrôle documentaire `controle.py`, exécuté localement avec succès).
-
-### Non modifié
-- Signature `KEO-UDVI-EBP-V15.9.0-FINALE-2026-12-14`, empreintes normalisée et brute, règles, routage, fiches et tests d'acceptation.
 
 ## V15.9.0-FINALE — 2026-12-14
 

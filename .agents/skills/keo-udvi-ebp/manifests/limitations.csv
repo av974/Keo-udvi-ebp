@@ -1,7 +1,7 @@
 identifiant,limitation_ou_element,section_source,plateforme_concernee,adoption_adaptation,statut,note
 L01,Fonctionnalité Skills Dola Work en bêta; disponibilité selon compte; candidature bêta non ouverte,§0|§1,Dola,Installation manuelle via Upload Skill si la bêta est accessible,VÉRIFIÉ,"Source officielle dola.com consultée 2026-12-09"
 L02,Aucun format officiel de Plugin ZIP universel documenté pour Dola,§1|§12.4,toutes,Package technique KEO_PLUGINS.zip + guide d'installation par mécanisme réel,VÉRIFIÉ,"Ne pas déclarer d'import ZIP direct"
-L03,Un prompt ne crée aucun serveur MCP réel,§12.4|MCP,Schémas et gabarits uniquement; aucun processus serveur démarré,VÉRIFIÉ,"Protocole officiel modelcontextprotocol.org consulté 2026-12-09"
+L03,Un prompt ne crée aucun serveur MCP réel,§12.4,MCP,Schémas et gabarits uniquement; aucun processus serveur démarré,VÉRIFIÉ,"Protocole officiel modelcontextprotocol.org consulté 2026-12-09"
 L04,Aucun agent A2A réel déployé dans ce build,§12.4,A2A,Gabarit Agent Card et contrat d'orchestration seuls,VÉRIFIÉ,"a2a-protocol.org consulté 2026-12-09"
 L05,Multi-IA réel exige plusieurs modèles distincts réellement appelés; absent ici,§12.1,toutes,Étiquette MONO_IA par défaut; rôles simulés marqués MULTI_IA_SIMULÉ,VÉRIFIÉ,"Aucun second modèle appelé dans cet environnement"
 L06,Tests T1-T4 attestés dans l'acte PDF externe; non rejoués dans ce build,§6.4,toutes,Spécifications conservées; exécution sur hôte cible requise,RAPPORTÉ_NON_REPRODUIT,"Conforme §6.2: un rapport tiers ne devient pas preuve locale"
@@ -17,5 +17,5 @@ L15,SHA-256 brut du fichier ≠ empreinte normalisée §7.2.1,§7.2.1,toutes,Deu
 L16,Numéros §22.4: joignabilité réelle non testée; statuts §17.1 conservés,§22.4,toutes,Ne pas déclarer un numéro vérifié sans appel/consultation primaire,VÉRIFIÉ,"Exigence de territorialité §22.2"
 L17,Acte officiel PDF externe et pièces complémentaires absents de ce package; seul le renvoi est conservé,§0|§16.7,toutes,Source MD autonome après validation; renvoi documenté,RAPPORTÉ,"L'autonomie après validation est une règle du fichier; elle ne crée pas de preuve externe"
 L18,Seuil de longueur de description Claude: 200 (extrait aide) vs 1024 caractères (guide PDF),format,Claude,Description fournie sous les deux seuils; écart à revalider,PARTIEL,"Documents officiels concordants sur le fond; écart de chiffre à vérifier"
-L19,Skills Gemini incompatibles avec Canvas, Deep Research, création vidéo/musique, apprentissage guidé,transversal,Gemini,Non revendiquer ces fonctionnalités,VÉRIFIÉ,"Liste officielle dans la page d'aide consultée"
-L20,Aucune mémoire persistante, surveillance continue ni certification présumée,§1|LIMITES,toutes,Chaque exécution est limitée au contexte accessible; étiquette STATUT à chaque tour,VÉRIFIÉ,"Garde-fou fondamental §1"
+L19,"Skills Gemini incompatibles avec Canvas, Deep Research, création vidéo/musique, apprentissage guidé",transversal,Gemini,Non revendiquer ces fonctionnalités,VÉRIFIÉ,"Liste officielle dans la page d'aide consultée"
+L20,"Aucune mémoire persistante, surveillance continue ni certification présumée",§1|LIMITES,toutes,Chaque exécution est limitée au contexte accessible; étiquette STATUT à chaque tour,VÉRIFIÉ,"Garde-fou fondamental §1"
