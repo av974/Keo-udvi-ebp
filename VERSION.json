@@ -1,7 +1,7 @@
 {
   "version": "V15.9.2-FINALE",
   "date": "2026-12-29",
-  "revision_paquets": 2,
+  "revision_paquets": 3,
   "date_paquets": "2026-12-29",
   "version_plugin": "15.9.2",
   "maitre": {
@@ -13,33 +13,33 @@
   },
   "archive": {
     "fichier": "iZqojhNDhmHpdXZN.zip",
-    "octets": 1912714,
-    "sha256": "ccd9d23771f7766581ca08a422e1c88ad1af38d1453e9e9012b8a2ac6b55195a"
+    "octets": 1913954,
+    "sha256": "6b83fcad8a82da5ddffc52fe7fb0a0737e85092ee015d32b6e67c589eea68003"
   },
   "paquets": {
     "KEO-UDVI-EBP_maitre-master.zip": {
-      "octets": 1033895,
-      "sha256": "0e5be71b70f2659511b95d0cd08378a674485a12b1d9ea20376bcd370bf08392"
+      "octets": 1034131,
+      "sha256": "0b242ac0048b4794fcf4f76069b03991a3a0dff0b9481f14a3e7909da34e9377"
     },
     "keo-agent-orchestration-workflows-agents.zip": {
       "octets": 150901,
-      "sha256": "7dca6db3d2577d9be19e3691d69d9944b74d150760c8b5cefabdda1d66099673"
+      "sha256": "ab77b8f4fa8c247315c3194ada57090ee7523f97f840597eca214b84eda8230a"
     },
     "keo-custom-instructions-instructions-personnalisees.zip": {
-      "octets": 183309,
-      "sha256": "3a94053af575565cebb10522d4d60b950eb5b0f5809977a218afb685ea5478c0"
+      "octets": 183310,
+      "sha256": "3d52ec06a4852176a1345fd7e9cb01ac90c28b13fed13ed0aad97e8fe1ed8a71"
     },
     "keo-memoire-knowledge-connaissances.zip": {
       "octets": 154436,
       "sha256": "23eceb4d6fe30588c81634f515205f0c1cf620c53469adcbb8cc2d751366e0fc"
     },
     "keo-plugins-briques-plugins.zip": {
-      "octets": 330002,
-      "sha256": "117d43ac8dc96cb7e4055e8f3c79fdeec28524063335dad83e548783b1e191c0"
+      "octets": 331189,
+      "sha256": "9bdc0036d88fbe4aaab0c2136e2943fd2ff9f4da196a8ebe6cd9ab026ca7422e"
     },
     "keo-skill-competence-skills.zip": {
       "octets": 174551,
-      "sha256": "716e1acab217661b4e036168232192873f605eb69d82f89daa79b4402a535ae1"
+      "sha256": "378f2c63eb64126147086669546fc10d3ce1b19d99ec0c180cf0914ce32f7b02"
     }
   }
 }

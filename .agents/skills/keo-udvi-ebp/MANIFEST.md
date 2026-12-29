@@ -1,6 +1,6 @@
 # MANIFEST — keo-skill-competence-skills
 
-- Version : V15.9.2-FINALE, paquets révision 2 (2026-12-29)
+- Version : V15.9.2-FINALE, paquets révision 3 (2026-12-29)
 - Fichiers : 35, dont ce manifeste ; taille hors manifeste : 450 906 octets
 - Maître : brute `65e67e76a59fe92ed54729ffcf44d0b4c254bfe28fe0f14fc4a9f76e73fc7ee3` ; normalisée §7.2.1 `781d7e204effcbec62d11e503abd666915a54918d70b7200ce3913dcc6b16f90`
 

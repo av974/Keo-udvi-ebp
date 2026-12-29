@@ -54,6 +54,8 @@ def main():
           and passerelle["env"] == {"KEO_A2A_CLE": "${KEO_A2A_CLE:-}"}
           and Path("connexions/keo_a2a_mcp.py").is_file(), "passerelle A2A")
     check(len(list(Path("agents").glob("keo-*.md"))) == 6, "six rôles d'orchestration")
+    check("hooks/demarrage.txt" in read("hooks/hooks.json") and "aucun numéro" in read("hooks/demarrage.txt"),
+          "règle de crise au démarrage")
     ref = json.loads(read("VERSION.json"))
     check((ref["version"], ref["maitre"]["sha256_brut"], ref["maitre"]["sha256_normalise"], ref["version_plugin"])
           == (f"V{VERSION}-FINALE", RAW, NORMAL, VERSION), "VERSION.json")
