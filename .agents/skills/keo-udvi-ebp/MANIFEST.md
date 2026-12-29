@@ -1,7 +1,7 @@
 # MANIFEST — keo-skill-competence-skills
 
 - Version : V15.9.2-FINALE, paquets révision 2 (2026-12-29)
-- Fichiers : 35, dont ce manifeste ; taille hors manifeste : 450 932 octets
+- Fichiers : 35, dont ce manifeste ; taille hors manifeste : 450 906 octets
 - Maître : brute `65e67e76a59fe92ed54729ffcf44d0b4c254bfe28fe0f14fc4a9f76e73fc7ee3` ; normalisée §7.2.1 `781d7e204effcbec62d11e503abd666915a54918d70b7200ce3913dcc6b16f90`
 
 | Fichier | Octets | SHA-256 (brut) |
@@ -12,7 +12,7 @@
 | `README.md` | 1 169 | `ba19b210f84bfe518014e4d94d94e88b8bb218174d743f895a71b41898a9dd5f` |
 | `SKILL.md` | 7 548 | `d8f2e8d94f6b9f919f135362a594f88bc269e258818446bf4b0a529780ff24d1` |
 | `manifests/correspondence-matrix.csv` | 3 588 | `ba8852906ab992ee7b8f2a2d46d90aebeaabdbc39e91dfbeca4bc73ac877159a` |
-| `manifests/coverage-matrix.csv` | 3 239 | `99349091f82a2b85e006675aebf2028d37882b8baf642b01a27b185d28eef587` |
+| `manifests/coverage-matrix.csv` | 3 213 | `da71a503dd1a8b7d43381b274d73271155798b464d4c603f363e257e2caa170d` |
 | `manifests/limitations.csv` | 4 638 | `7766e38a9e543f712e8bb0f800d62303e99bd4051ff5b83fae4dc7a370d24d74` |
 | `references/00-noyau-portable.md` | 15 364 | `38d96b5c184b81f15064f25cd380baa73c6de83e228cbe3cfaeb784101541c66` |
 | `references/01-registre-statuts.md` | 3 645 | `314b7db32dace47e844604a207d7d82d31060a0a5bcdb65db4ecc2c5371f0645` |
