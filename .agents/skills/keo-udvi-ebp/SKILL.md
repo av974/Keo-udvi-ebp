@@ -7,7 +7,7 @@ metadata:
   source_file: "keo-udvi-ebp.md"
   source_signature: "KEO-UDVI-EBP-V15.9.2-FINALE-2026-12-29"
   source_date: "2026-12-29"
-  source_sha256_normalized: "e66fd1b5353159b05ce84a047e0d78cbf2aea3b3a7efc47aa81c0fef460180df"
+  source_sha256_normalized: "781d7e204effcbec62d11e503abd666915a54918d70b7200ce3913dcc6b16f90"
   language_default: "fr"
   portability: "Mono-IA par défaut ; multi-IA réel uniquement si plusieurs modèles distincts sont réellement appelés et observables."
 ---

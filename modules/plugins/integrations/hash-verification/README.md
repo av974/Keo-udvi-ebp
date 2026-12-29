@@ -39,7 +39,7 @@ Calcule l'empreinte normalisée §7.2.1 (exclusion de la ligne `**SHA-256:**`) e
 Exemple :
 
 ```bash
-./sha256_check.sh ../../../KEO-UDVI-EBP_maitre-master/keo-udvi-ebp.md e66fd1b5353159b05ce84a047e0d78cbf2aea3b3a7efc47aa81c0fef460180df
+./sha256_check.sh ../../../KEO-UDVI-EBP_maitre-master/keo-udvi-ebp.md 781d7e204effcbec62d11e503abd666915a54918d70b7200ce3913dcc6b16f90
 ```
 
 ## Tests

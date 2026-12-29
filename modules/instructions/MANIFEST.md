@@ -1,25 +1,25 @@
 # MANIFEST — KEO_CUSTOM_INSTRUCTIONS
 
-- Généré le : 2026-12-29T03:35:17.135642+00:00 (UTC)
+- Généré le : 2026-12-29T03:39:24.578946+00:00 (UTC)
 - Fichiers : 113 (dont ce manifeste) — Taille totale hors manifeste : 296,636 425 octets
-- Source maîtresse : `keo-udvi-ebp.md` V15.9.2-FINALE (paquet `KEO-UDVI-EBP_maitre-master`), brute `96162e0e415c310c92af7062db05a1599b5a230e713c688c90352f6bea4f52b8`
-- Empreinte normalisée §7.2.1 (hors ligne `**SHA-256:**`) : `e66fd1b5353159b05ce84a047e0d78cbf2aea3b3a7efc47aa81c0fef460180df`.
+- Source maîtresse : `keo-udvi-ebp.md` V15.9.2-FINALE (paquet `KEO-UDVI-EBP_maitre-master`), brute `65e67e76a59fe92ed54729ffcf44d0b4c254bfe28fe0f14fc4a9f76e73fc7ee3`
+- Empreinte normalisée §7.2.1 (hors ligne `**SHA-256:**`) : `781d7e204effcbec62d11e503abd666915a54918d70b7200ce3913dcc6b16f90`.
 
 | Fichier | Octets | SHA-256 (brut) |
 |---|---:|---|
-| `CHANGELOG.md` | 4,791 | `b1e499734b4e5c1b9b0a0d899796c6ccc954bd352794b3405b1a239af84021ff` |
+| `CHANGELOG.md` | 4,791 | `802398962ccc7f009abfd1b4da3ae72973a6d49c6fe348aa158d4c5e13884765` |
 | `INSTALL-GUIDE.md` | 5,238 | `3db144e090d421712bdd40050d7c26b1e51e93f510bb1dbfaba49d7988862cf7` |
 | `INSTRUCTIONS_PAR_DEFAUT.txt` | 3,778 | `712f9a13b85e56fb5751c4fa3a9f570e187f8beb4a914c61bf8705d1a6feb840` |
-| `README.md` | 3,725 | `29e9536f9c0641ff87efcbeffa78527a1c9ee9751248b0853bb5f38ca74bb730` |
+| `README.md` | 3,725 | `7a8d10384f97b642511c00a32a380195402c10f8f1f12f4a33c76c7f50b337a7` |
 | `compact/KEO_INSTRUCTIONS_COMPACT.md` | 3,663 | `9c701ae3a3592936255e425672b4a70aec15629f817f0c944b50e58443b3998c` |
 | `manifests/character-limits.csv` | 4,453 | `73e7f63228c7e14c01eca1ecc12eb46ff7be061f6dde1ebe3e6e90e2c9c260df` |
 | `manifests/compatibility.csv` | 2,422 | `cbafd6f7e0d1269b30dbf62332bc6bcd180fd6413e854a9cf88d270b910a9d31` |
 | `manifests/coverage-matrix.csv` | 2,578 | `a40583fc23d03131d3158cecc93f33eba0069c428786eecb5d297fce39ebe006` |
 | `manifests/measured-lengths.csv` | 893 | `051d1cadbba5108c5318c98a73a1901ac731f3e31f2c21082492aafa765b4e69` |
-| `master/KEO_INSTRUCTIONS_COMPLETE.md` | 8,966 | `3dcf65ac3695fc80d65001f3c4e43d60af3f8c77aac6b0896e02baa53cc9a227` |
+| `master/KEO_INSTRUCTIONS_COMPLETE.md` | 8,966 | `10feaf8bb1f2ec07c6ec745768524fa06890ec00191a7263824dee9f8d21f69f` |
 | `minimal/KEO_INSTRUCTIONS_MINIMAL.md` | 2,234 | `521176b6d52fb815bef20649dbfb9015b721d7421c1849582594381dc3e32eb6` |
 | `multi-ia/README.md` | 3,227 | `72dd0f25447840dd574aa7361be466412a7edb265c545d9dab6b4241751d5b8e` |
-| `multi-ia/master-prompt-universel.md` | 5,452 | `4743a2f5c1d3d80397ea12be1f3b400d3c89cf385ca8f73c8b6fe5b316b4fed0` |
+| `multi-ia/master-prompt-universel.md` | 5,452 | `b77a56576a0ed15248d031c4f7e1a706b8fdd5648115d6027f226a228798d86d` |
 | `multi-ia/matrice-couverture-ia.csv` | 3,721 | `caefd2fe0e19adc9fad53607b252059ebc201746388d12be63d99e737cca9b78` |
 | `multi-ia/matrice-couverture-ia.md` | 6,928 | `543e6cf46ba8a87efb750ea565a8c665dfb92bd9c9424b3f70cd66793e92e73c` |
 | `multi-ia/orchestration-multi-ia-honnete.md` | 4,236 | `511e2f57775c32a706141f4dfa43a39e93718547800c4c4da0a82e78d5e6c040` |
@@ -116,6 +116,6 @@
 | `platforms/zapia/SOURCES.md` | 981 | `9552162eb0c2c5f0eacc3eaed80bce595906b97f51bafaf511f03b8385e201e0` |
 | `platforms/zapia/instructions.md` | 3,420 | `800ea8e6a86ac726567c1c896865e6c4b959b68f36309ef356ffb38dbc01f63f` |
 | `source/README.md` | 380 | `7eb32c7c3af06b8af3e52d0edb2c0890fe9305ebb71dc5c0f278cf76d338b349` |
-| `tests/length-check.py` | 7,948 | `482f90e7227e095a832817ebdbab4cffbcc0b523a20ec28e17d5889bee99e0d8` |
-| `tests/rapport-tests.md` | 1,735 | `e11679817703b5a476c12b8314d669afaf8ec0bea3968c2e44ec5cf58a571be8` |
-| `tests/resultats.json` | 3,317 | `042e0cefac8d1863d8e50e5daa1eaf381380baa2e419505aad521cdf945b7fd0` |
+| `tests/length-check.py` | 7,948 | `78fc394adbd09537bfa9b422d1a3f78764c538469b12d81b9e61c2906cbf317d` |
+| `tests/rapport-tests.md` | 1,735 | `cc8e8ada4a7694b1cf7eede4784c343fb7cbcd01f6ae8ecf6e1b668afcbcacc6` |
+| `tests/resultats.json` | 3,317 | `3fb37e0e126723f63cfb421c04ceb5263cc62ab0f80a129d0b2627e7d3594cf1` |

@@ -4,7 +4,7 @@ from hashlib import sha256
 
 root = Path(__file__).resolve().parent
 master = root / "keo-udvi-ebp.md"
-expected = "96162e0e415c310c92af7062db05a1599b5a230e713c688c90352f6bea4f52b8"
+expected = "65e67e76a59fe92ed54729ffcf44d0b4c254bfe28fe0f14fc4a9f76e73fc7ee3"
 if sha256(master.read_bytes()).hexdigest() != expected:
     raise SystemExit("Empreinte du maître incorrecte")
 for line in (root / "documents.sha256").read_text().splitlines():

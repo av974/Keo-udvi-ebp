@@ -44,7 +44,7 @@ def sha256_norm(path):
     return hashlib.sha256("".join(kept).encode("utf-8")).hexdigest()
 
 # --- C01 identité source [CORRECTION 2026-12-11] ---
-DECLARED_NORM = "e66fd1b5353159b05ce84a047e0d78cbf2aea3b3a7efc47aa81c0fef460180df"
+DECLARED_NORM = "781d7e204effcbec62d11e503abd666915a54918d70b7200ce3913dcc6b16f90"
 copy = os.path.join(PKG, "source", "keo-udvi-ebp.md")
 if not os.path.exists(copy) and MASTER and os.path.exists(MASTER):
     copy = MASTER

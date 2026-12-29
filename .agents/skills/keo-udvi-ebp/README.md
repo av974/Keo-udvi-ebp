@@ -19,9 +19,9 @@ Ce package est l'un des quatre livrables de la conversion intégrale KEO :
 - Le maître complet est livré séparément dans l'archive `KEO-UDVI-EBP_maitre-master.zip` du pack ; extraire cette archive à côté du dossier Skill pour disposer du fichier source.
 - Version : V15.9.2-FINALE — Date : 2026-12-29
 - Signature : `KEO-UDVI-EBP-V15.9.2-FINALE-2026-12-29`
-- SHA-256 normalisé (méthode §7.2.1, ligne `**SHA-256:**` exclue) : `e66fd1b5353159b05ce84a047e0d78cbf2aea3b3a7efc47aa81c0fef460180df`
-- SHA-256 brut du maître : `96162e0e415c310c92af7062db05a1599b5a230e713c688c90352f6bea4f52b8`
-- Taille : 191 916 octets, 1 997 lignes (UTF-8/LF), conforme à §16.7.
+- SHA-256 normalisé (méthode §7.2.1, ligne `**SHA-256:**` exclue) : `781d7e204effcbec62d11e503abd666915a54918d70b7200ce3913dcc6b16f90`
+- SHA-256 brut du maître : `65e67e76a59fe92ed54729ffcf44d0b4c254bfe28fe0f14fc4a9f76e73fc7ee3`
+- Taille : 191 917 octets, 1 997 lignes (UTF-8/LF), conforme à §16.7.
 
 ## Architecture
 

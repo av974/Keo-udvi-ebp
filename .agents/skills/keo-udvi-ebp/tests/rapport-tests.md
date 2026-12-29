@@ -1,12 +1,12 @@
 # Rapport des tests structurels — KEO_SKILL
 
-- Horodatage (UTC) : 2026-12-29T03:35:17.031981Z
+- Horodatage (UTC) : 2026-12-29T03:39:24.464645Z
 - Contrôles PASS : 14 · FAIL : 0 · Verdict structurel : **PASS GLOBAL**
 
 | ID | Controle | Statut | Preuve |
 |---|---|---|---|
-| C01 | Copie source conforme (byte externe si maître présent; sinon empreinte normalisee §7.2.1) | PASS | octets=191916 maitre_externe=False byte=None |
-| C02 | Empreinte normalisée §7.2.1 = empreinte déclarée | PASS | norm=e66fd1b5353159b05ce84a047e0d78cbf2aea3b3a7efc47aa81c0fef460180df |
+| C01 | Copie source conforme (byte externe si maître présent; sinon empreinte normalisee §7.2.1) | PASS | octets=191917 maitre_externe=False byte=None |
+| C02 | Empreinte normalisée §7.2.1 = empreinte déclarée | PASS | norm=781d7e204effcbec62d11e503abd666915a54918d70b7200ce3913dcc6b16f90 |
 | C03 | SKILL.md: frontmatter YAML avec name et description | PASS | name='keo-udvi-ebp' description_len=504 |
 | C04 | name en kebab-case, sans mots réservés claude/anthropic | PASS | name='keo-udvi-ebp' |
 | C05 | description sans chevrons XML et < 1024 caractères | PASS | len=504 |

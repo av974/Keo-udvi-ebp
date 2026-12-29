@@ -10,7 +10,7 @@ from urllib.request import Request, urlopen
 
 URL = "https://keo-knowledge-bridge.lovable.app/mcp"
 VERSION = "2025-03-26"
-SHA = "e66fd1b5353159b05ce84a047e0d78cbf2aea3b3a7efc47aa81c0fef460180df"
+SHA = "781d7e204effcbec62d11e503abd666915a54918d70b7200ce3913dcc6b16f90"
 EXPECTED = set("keo_status keo_list keo_read keo_search keo_psy_fiche keo_ms_fiche keo_crisis_protocol local_sha256".split())
 
 

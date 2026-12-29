@@ -1,11 +1,11 @@
 # Rapport des tests — KEO_CUSTOM_INSTRUCTIONS
 
-- Horodatage (UTC) : 2026-12-29T03:35:17.132239+00:00
+- Horodatage (UTC) : 2026-12-29T03:39:24.574055+00:00
 - PASS : 6 · FAIL : 0 · Verdict : **PASS GLOBAL**
 
 | ID | Contrôle | Statut | Preuve |
 |---|---|---|---|
-| B01 | Source copie conforme (byte externe si présent; sinon empreinte normalisée §7.2.1) | PASS | maitre_externe=False byte=None norm=e66fd1b5353159b0… |
+| B01 | Source copie conforme (byte externe si présent; sinon empreinte normalisée §7.2.1) | PASS | maitre_externe=False byte=None norm=781d7e204effcbec… |
 | B02 | Longueurs mesurées et seuils officiels respectés (1500 / 5000) | PASS | depassements=[] |
 | B03 | Chaque fichier plateforme porte identité KEO, mode honnête et limite professionnelle | PASS | manques={} |
 | B04 | Aucun secret/clé détecté | PASS | [] |

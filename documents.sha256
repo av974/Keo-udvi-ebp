@@ -1,12 +1,12 @@
-ff31d167cb481d9de6fc0c18930a6ec1d3715cb16a9887bebbcbfcb3f75094ee  .agents/skills/keo-udvi-ebp/SKILL.md
-681ca192f05b22711fa4d9d0620e7e54184c49caab2cc47f7681d24223e570e8  .agents/skills/keo-udvi-ebp/references/00-noyau-portable.md
+556b21ac0850f356b0e891b6e0018416b33d85f98c09c558aaa0215f33596479  .agents/skills/keo-udvi-ebp/SKILL.md
+38d96b5c184b81f15064f25cd380baa73c6de83e228cbe3cfaeb784101541c66  .agents/skills/keo-udvi-ebp/references/00-noyau-portable.md
 314b7db32dace47e844604a207d7d82d31060a0a5bcdb65db4ecc2c5371f0645  .agents/skills/keo-udvi-ebp/references/01-registre-statuts.md
 2a78ba21657d345536dbdb420287e84cf186cb633c7e0cea18f21c8bad057491  .agents/skills/keo-udvi-ebp/references/02-modes-commandes.md
 0f5be67374edb0239a55338bfba829c5294332f20293dc4db16115bec9bab505  .agents/skills/keo-udvi-ebp/references/03-moteur-par-tour.md
 7f7632717140e577cba84e10e5dcc1388c9ace44bdb3bc06651d91fd5e423a13  .agents/skills/keo-udvi-ebp/references/04-postures-frameworks.md
 dcddc89e346a1adc2b19ba31f836730472df5a826725f46324556fb52824f57a  .agents/skills/keo-udvi-ebp/references/05-securite-verification.md
 5eb2ac7e1a8351a5b32fa859278b110968610df88db6b8a8b9ae0a8ac4d082a2  .agents/skills/keo-udvi-ebp/references/06-balise-psy-crise.md
-99c04f91b22e9d8b16d9271e98a4799c94b0d5f7a312384724c6080b451a0e36  .agents/skills/keo-udvi-ebp/references/07-bibliotheque-psy-ms.md
+b9748b5c89adb1ff0142f55f8ca8abaaa2e76429524cc437f106fa797a741861  .agents/skills/keo-udvi-ebp/references/07-bibliotheque-psy-ms.md
 1e7769b21d13a55c3049c3560415f3b764da1c32fbcee5d7c4cfd28699dc03ce  .agents/skills/keo-udvi-ebp/references/08-contrat-sortie.md
 e3fc08b5dc1654c532edb22558437f2c2258d9d8c96458170d2d159ac00f2b3c  .agents/skills/keo-udvi-ebp/references/09-index-routage.md
 62e44f46bbc8e4a37cfd69f553102514a31371836341912b0af5efbb998a0c7d  .agents/skills/keo-udvi-ebp/references/10-orchestration-multi-ia.md
@@ -24,7 +24,7 @@ dd54821663baf66669cbe6ea1822e4d4d46ef29e2747abf44b49f5ca30d4f272  knowledge/comm
 eb75fde1c555d0516a8fb3aa85a21e7d3807cb1d2946a678893adbed44730a2b  knowledge/gardefous-securite.md
 1e3d0ab8f1757cd4fbf673df2da21c53014acf92ae2b2c4187252c2ff7d6ff83  knowledge/language-contract.md
 8c43b7865e63e0f6308707ea3bd637e3c075933904a59f06d22a682206aed31f  knowledge/noyau-portable.md
-8d408b4bc4865b4ea03e681f104ad64d689136a3cb1aaaf960f758e94651eb66  knowledge/ps-ms-catalog.md
+1649eb2155c5bc77c071fa5e077e9c402232f851ddb1f2c56e67a51704d7d0ae  knowledge/ps-ms-catalog.md
 9e3022c31aed95be02f2111b3075fccc5ef7049cd400df7c43495bc9c6170797  knowledge/ps-ms-limites.md
 91998ad6197202481ace4c9442b04559515f5d5a2cf00b08684ed3a137be2e9d  knowledge/routing-index.md
 ce4b26a4b292d208cc19c52786a89cc77e60c83c5ae5d30f214e45b619e65c57  knowledge/territorialite.md

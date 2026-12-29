@@ -19,8 +19,8 @@ Système de prompts opérationnel pour assistants IA : orientation méthodologiq
 | Date de gel | 2026-12-29 |
 | Signature | `KEO-UDVI-EBP-V15.9.2-FINALE-2026-12-29` |
 | Lignes | **1 997** |
-| Octets | **191 916** |
-| SHA-256 | `e66fd1b5353159b05ce84a047e0d78cbf2aea3b3a7efc47aa81c0fef460180df` |
+| Octets | **191 917** |
+| SHA-256 | `781d7e204effcbec62d11e503abd666915a54918d70b7200ce3913dcc6b16f90` |
 | Licence | Creative Commons Attribution - Pas d'Utilisation Commerciale - Partage dans les Mêmes Conditions 4.0 International (**CC BY-NC-SA 4.0**) |
 
 Contrôle d'intégrité recommandé :

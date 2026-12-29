@@ -38,7 +38,7 @@
 ```bash
 python3 tests/run-structure-tests.py
 bash integrations/hash-verification/sha256_check.sh ../KEO-UDVI-EBP_maitre-master/keo-udvi-ebp.md \
-  e66fd1b5353159b05ce84a047e0d78cbf2aea3b3a7efc47aa81c0fef460180df
+  781d7e204effcbec62d11e503abd666915a54918d70b7200ce3913dcc6b16f90
 ```
 
 Extraire les archives Plugins et Maître côte à côte avant ce contrôle ; l'archive Plugins seule ne contient pas la source normative. Les tests structurels doivent être au `PASS GLOBAL` ; les tests réseau restent à exécuter sur l'hôte cible (statut `NON TESTÉ` dans ce build, §6.2).

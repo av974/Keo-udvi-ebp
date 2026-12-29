@@ -1,18 +1,18 @@
 # MANIFEST — KEO_AGENT
 
-- Généré le : 2026-12-29T03:35:17.135642+00:00 (UTC)
+- Généré le : 2026-12-29T03:39:24.578946+00:00 (UTC)
 - Fichiers : 39 (dont ce manifeste) — Taille totale hors manifeste : 150,107 844 octets
-- Source maîtresse : `keo-udvi-ebp.md` V15.9.2-FINALE (paquet `KEO-UDVI-EBP_maitre-master`), brute `96162e0e415c310c92af7062db05a1599b5a230e713c688c90352f6bea4f52b8`
-- Empreinte normalisée §7.2.1 (hors ligne `**SHA-256:**`) : `e66fd1b5353159b05ce84a047e0d78cbf2aea3b3a7efc47aa81c0fef460180df`.
+- Source maîtresse : `keo-udvi-ebp.md` V15.9.2-FINALE (paquet `KEO-UDVI-EBP_maitre-master`), brute `65e67e76a59fe92ed54729ffcf44d0b4c254bfe28fe0f14fc4a9f76e73fc7ee3`
+- Empreinte normalisée §7.2.1 (hors ligne `**SHA-256:**`) : `781d7e204effcbec62d11e503abd666915a54918d70b7200ce3913dcc6b16f90`.
 
 | Fichier | Octets | SHA-256 (brut) |
 |---|---:|---|
 | `AGENT.md` | 3,562 | `4b425fdb8bed2dee511c312748be304f0437e8208b0366f1391f74ac0db0ed07` |
-| `CHANGELOG.md` | 4,572 | `0f04d707cd011d8b932970a2fc6b51de0c7e7a66cdbe9b353130b166ea876f1b` |
+| `CHANGELOG.md` | 4,572 | `ce87aef77b9fa05451f85580509f70e69892bc2e9811f464204ab0faa387fb23` |
 | `INSTALL.md` | 2,942 | `0324d431e2ac65299a2628dc22300e25591359c63faed37d38592d1248633b03` |
 | `README.md` | 2,202 | `50efe8d8d88c1e78b60bf17581577a78398fd5671406c1daad3e3c1c39737d5a` |
 | `SYSTEM_INSTRUCTIONS.md` | 7,509 | `7e6e75e964ee04d2354ffb92c84c3e3d40ce86106e4fc3e174627c8f33f998bf` |
-| `agent.yaml` | 4,557 | `aa49e698cda18b2e4cc7b53b8e5cb1696897a5d6bf03f7381be5e1bc5897c0f4` |
+| `agent.yaml` | 4,557 | `b975c48f464ae2f5ae322a9e459d97d246f382cbe3fdfae66a3ef27bd92e75ca` |
 | `commands/commands.md` | 3,982 | `09b62fa1de2064729e6f3d1985d7fd018175569f736853809c2357df4933ff74` |
 | `frameworks/frameworks-index.md` | 20,075 | `86e1b18a4c4088dff286dc2242164e8e54d1c3b07d4ad09f48fdfe11cf94e756` |
 | `identity/identity.md` | 6,484 | `aa5b4bea23c5dd3855880a19e651343e3526ed67403c09278d81cb653153ddc8` |
@@ -34,9 +34,9 @@
 | `security/security-protocol.md` | 9,715 | `1019d321240377280dc5bf639e6e2cae89cf7260df40bcefe9825069a983343a` |
 | `security/tool-protocol.md` | 1,949 | `2bbc2d235e893203717d86fbd3284ab5da5461be016de63a5031780134db5838` |
 | `source/README.md` | 380 | `7eb32c7c3af06b8af3e52d0edb2c0890fe9305ebb71dc5c0f278cf76d338b349` |
-| `tests/rapport-tests.md` | 1,370 | `811e523aee770178e65f364c0fdd05b7bc1b59d8c7456af7fdc6301edb67d348` |
-| `tests/resultats.json` | 2,001 | `cc7acbcc5df3dcef7d2f231428fd06e7452ff974a1d4245509da5ecbe5174f66` |
-| `tests/run-structure-tests.py` | 7,727 | `a9ff9a6bff3ff1b3021208918c2d6e95b1d3c70ded6b59c608202852683882c2` |
+| `tests/rapport-tests.md` | 1,370 | `fe6bb4bba8cb2da900e8fbf1f1232bab350fb492fc3df85938400a9da5da46f1` |
+| `tests/resultats.json` | 2,001 | `4690c8c32598c3ba82011b2bcc7ac0c34d1f82746199c4ae7a7c56e7ae834a5e` |
+| `tests/run-structure-tests.py` | 7,727 | `8f3edcaae569dd689ad6a7c38fcf8bcbe77ac52e82d7e391a4697beba84b4a84` |
 | `tests/scenarios.md` | 2,533 | `e5973df09211048918d787ceffea21c07724073d0adabb59f5313d1c2bf8530b` |
 | `workflows/activation-conditions.md` | 4,551 | `1ef00fe9d5e18c9d5840800b2bfec548d89e80aaebc9f94a9c97863e3e63203c` |
 | `workflows/crisis.md` | 3,541 | `cd7e554104f06b64e7ad45a35835b05f1e5809c342a9cf7b8294203b6258ebd3` |

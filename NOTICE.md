@@ -15,7 +15,7 @@
 | Dépôt | https://github.com/av974/Keo-udvi-ebp |
 | Site vitrine | https://keo-gentle-support-guide.lovable.app |
 | Licence | CC BY-NC-SA 4.0 — https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode |
-| Empreinte SHA-256 | `e66fd1b5353159b05ce84a047e0d78cbf2aea3b3a7efc47aa81c0fef460180df` |
+| Empreinte SHA-256 | `781d7e204effcbec62d11e503abd666915a54918d70b7200ce3913dcc6b16f90` |
 
 ## 2. Actes officiels externes de référence
 

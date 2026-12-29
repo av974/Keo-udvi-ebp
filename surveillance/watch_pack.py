@@ -5,7 +5,7 @@ from urllib.request import urlopen
 from zipfile import ZipFile
 
 URL = 'https://codeload.github.com/av974/KEO-UDVI-EBP-PACK/zip/refs/heads/main'
-MASTER = '96162e0e415c310c92af7062db05a1599b5a230e713c688c90352f6bea4f52b8'
+MASTER = '65e67e76a59fe92ed54729ffcf44d0b4c254bfe28fe0f14fc4a9f76e73fc7ee3'
 # Distributions historiques conservées telles quelles, avec leur maître d'origine.
 MASTER_V1590 = '859b4e1110a772dba8bbac5143b9f026b3bb18c0c3f782a3e56727a97227e162'
 MASTER_V1591 = '6ba1368f089900a0b29c188a6ed81290a316c1a5baf641646c2c7215fd822f46'
@@ -19,29 +19,29 @@ ROOT = 'KEO-UDVI-EBP_maitre-master/KEO-UDVI-EBP_maitre-master/keo-udvi-ebp.md'
 # Toute nouvelle distribution doit être examinée avant mise à jour de cette liste.
 DISTRIBUTIONS = {
     'KEO-UDVI-EBP_maitre-master.zip':
-        '0ec99986d3cfef7849e15743a449543c6529e971de466c6741b76dcb38032674',
+        '9b70d5fe893b8fd9926a80ed648b9ef991389adac4e5d93c2db83eda884b79cf',
     'corrige/KEO-UDVI-EBP_pack-corrige-2026-12-16.zip':
         '1adfa70a97039c0a7f28cb57461d23f477e63832706b6169c26cdf0fe5643333',
     'iZqojhNDhmHpdXZN.zip':
-        '1343bf18756ec4831eefb41460096f30fcf902adfbc5f41b26d1a7fe08a889ba',
+        'ef65cd45e6859f6d2e96f6932d3e6fc3f72b5b3c7fdb6342231f13d4e989788c',
     'keo-agent-orchestration-workflows-agents.zip':
-        '16ae0e6d089173699848a41e97c8a5795c12718d4b7928af91775775ab2c61f5',
+        '226648289052767837ca73030e0f9ac9a7addb2d0e5b6913492eb5b5f710cccc',
     'keo-custom-instructions-instructions-personnalisees.zip':
-        'e30167fab6e567b080ec7d3b3bf8e89b6a391be57649b9426259de74afabf356',
+        'acabb4a82dba53680ca12ef33fd17127f5853dd440c4acbfb059e992b483bbad',
     'keo-memoire-knowledge-connaissances.zip':
-        '87901af9fe4bbbccd75e802b9ef1aee93bb35a1b875a5a646a6f71963d824b25',
+        'ae7ade5f4790a109ded157970ceb61fed95e91be42d8f21093cf814117a77e56',
     'keo-plugins-briques-plugins.zip':
-        'b72791902004735f65d0b952ff4f8b1015856b2429b48fd944ca63ddf445d7bd',
+        '01bc609f7e8755dda29daf84eb45ecdf9105f858b26062e7934b5021c069bf46',
     'keo-skill-competence-skills.zip':
-        '65407b76d8688d9fe77dea0421f983d66af091b4cad37f6014777a83ba235ad7',
+        '79932ebc014f45d75191ef4dcb1b1ef1e3fe89aaaab936080fe4ced4644e732b',
     'mcp/KEO-Kit-MCP.zip':
-        'dfc6117a68ed5d8db6d40f315bbb6b5b10288e37c253a9e5a2147ca670d175a0',
+        'abdfa89b9c61779c18d712aff7d7349260d159fab67e225e5c90ab62bebfa2dd',
     'mcp/KEO-Local.mcpb':
-        'e8825d7ea8ef76d49d4e6aa7200d6f5ed41994b844f0ed8607e3029e9f34ad6a',
+        '33da42205d1d73dc5ba535a5fdf74bdfd75e896966b870c546e54ee7ce852a1b',
     'mcp/KEO-Plugin-MCP.zip':
-        'd12f00477feea46e4022229360cdee2daa70ff05740c3faa539a12b35ada8df5',
+        '39f686479d090d786f83c64ca57f1b3e3611561b8e9847418891690970e1845c',
     'plugin/KEO-UDVI-EBP_plugin-claude-code-2026-12-29.zip':
-        'a5dfe9e19ef159f78e9223e6a10e8aa6aed12b6db65c9209ae3753958847fedc',
+        'd25d4990d0f324201f914d31a58abc595299db5f021b27a225eb136e09268c42',
     'plugin/KEO-UDVI-EBP_plugin-claude-code-2026-12-22.zip':
         '84d133a73b05a53199a652a1f713a0153daef7f3aede57f3ce47b87bb5a970a9',
     'plugin/KEO-UDVI-EBP_plugin-claude-code-2026-12-19.zip':

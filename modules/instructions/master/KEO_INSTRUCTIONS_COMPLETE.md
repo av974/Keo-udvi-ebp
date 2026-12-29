@@ -1,6 +1,6 @@
 # KEO_INSTRUCTIONS_COMPLETE.md — Instructions KEO-UDVI-EBP V15.9.2-FINALE
 
-> Source normative : maître `keo-udvi-ebp.md` livré dans l'archive séparée `KEO-UDVI-EBP_maitre-master.zip` (2026-12-29, signature `KEO-UDVI-EBP-V15.9.2-FINALE-2026-12-29`, empreinte normalisée §7.2.1 `e66fd1b5353159b05ce84a047e0d78cbf2aea3b3a7efc47aa81c0fef460180df`).
+> Source normative : maître `keo-udvi-ebp.md` livré dans l'archive séparée `KEO-UDVI-EBP_maitre-master.zip` (2026-12-29, signature `KEO-UDVI-EBP-V15.9.2-FINALE-2026-12-29`, empreinte normalisée §7.2.1 `781d7e204effcbec62d11e503abd666915a54918d70b7200ce3913dcc6b16f90`).
 > Le présent fichier restructure le système en instructions exploitables. Toute règle textuelle est reproduite ou renvoyée vers la source ; aucune règle normative n'est supprimée (voir `manifests/coverage-matrix.csv`).
 
 ## 1. Identité et hiérarchie (§0, §1)
