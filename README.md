@@ -70,7 +70,7 @@ Le présent dépôt fournit un cadre méthodologique d'information et d'orientat
 
 ## Plugin KEO et serveur MCP public
 
-Le dépôt est aussi un plugin Claude Code : la compétence [keo-udvi-ebp](.agents/skills/keo-udvi-ebp/SKILL.md) et la connexion au serveur MCP public **KEO Knowledge Bridge**, `https://keo-knowledge-bridge.lovable.app/mcp`. Ce serveur fonctionne en lecture seule, sans authentification. Il expose huit outils : `keo_status`, `keo_list`, `keo_read`, `keo_search`, `keo_psy_fiche`, `keo_ms_fiche`, `keo_crisis_protocol` et `local_sha256`. Dans ce dépôt, le maître n'est pas dupliqué : le plugin utilise le dossier de compétence existant ([plugin.json](.claude-plugin/plugin.json), [marketplace.json](.claude-plugin/marketplace.json)).
+Le dépôt est aussi un plugin Claude Code : la compétence [keo-udvi-ebp](.agents/skills/keo-udvi-ebp/SKILL.md) et la connexion au serveur MCP public **KEO Knowledge Bridge**, `https://keo-knowledge-bridge.lovable.app/mcp`. Ce serveur fonctionne en lecture seule, sans authentification. Il expose huit outils : `keo_status`, `keo_list`, `keo_read`, `keo_search`, `keo_psy_fiche`, `keo_ms_fiche`, `keo_crisis_protocol` et `local_sha256`. Le plugin installe aussi les six rôles d'orchestration ([agents](agents/)) et une passerelle vers l'agent A2A KEO ([keo_a2a_mcp.py](connexions/keo_a2a_mcp.py)), qui demande Python 3 et une clé dans la variable `KEO_A2A_CLE`. La copie du maître placée dans la compétence est identique au fichier racine ; le contrôle automatique le vérifie ([plugin.json](.claude-plugin/plugin.json), [marketplace.json](.claude-plugin/marketplace.json)).
 
 **Claude Code** (testé avec la version 2.1.353) :
 
@@ -79,7 +79,7 @@ Le dépôt est aussi un plugin Claude Code : la compétence [keo-udvi-ebp](.agen
 /plugin install keo-udvi-ebp@keo-udvi-ebp
 ```
 
-Le ZIP autonome du dépôt `av974/KEO-UDVI-EBP-PACK` (dossier `plugin/`) contient, lui, une copie du maître dans `skills/keo-udvi-ebp/source/`, pour les plateformes qui n'ont pas accès au dépôt. 
+Dans l'application Claude (chat ou Cowork), déposer [`keo-plugins-briques-plugins.zip`](https://github.com/av974/KEO-UDVI-EBP-PACK/raw/refs/heads/main/keo-plugins-briques-plugins.zip) dans **Customize → Plugins → Add → Upload plugin**. 
 Pour le serveur seul : `claude mcp add --transport http keo-knowledge-bridge https://keo-knowledge-bridge.lovable.app/mcp`.
 
 **Autres clients MCP** (serveur seul, sans la compétence) :

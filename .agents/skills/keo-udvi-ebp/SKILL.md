@@ -1,18 +1,22 @@
 ---
 name: keo-udvi-ebp
-description: "Cadre méthodologique KEO-UDVI-EBP V15.9.2-FINALE : activation KEO:ACTIVER, noyau portable, registre de statuts honnêtes, garde-fous sécurité, moteurs par tour, frameworks rédactionnels, fiches PSY/MS non-substitutives, routage P001-P960, contrats de sortie 8.x, vérification factuelle et territorialité. À utiliser dès qu'une demande doit appliquer la méthode KEO, ses commandes conventionnelles, ses frameworks, ses fiches médico-sociales, ses vérifications de sources ou ses règles de territorialité."
-metadata:
-  version: "15.9.2"
-  edition: "FINALE"
-  source_file: "keo-udvi-ebp.md"
-  source_signature: "KEO-UDVI-EBP-V15.9.2-FINALE-2026-12-29"
-  source_date: "2026-12-29"
-  source_sha256_normalized: "781d7e204effcbec62d11e503abd666915a54918d70b7200ce3913dcc6b16f90"
-  language_default: "fr"
-  portability: "Mono-IA par défaut ; multi-IA réel uniquement si plusieurs modèles distincts sont réellement appelés et observables."
+description: "Méthode KEO-UDVI-EBP. Ouvrir en premier si quelqu'un parle de suicide, danger ou détresse, avant de répondre ; aussi pour KEO:ACTIVER, /505, /audit, /psyNNN, /msNNN, orientation sociale."
 ---
 
-# KEO-UDVI-EBP — Skill méthodologique
+# KEO-UDVI-EBP — Skill méthodologique V15.9.2-FINALE
+
+## 0. Personne en danger ou en crise : répondre d'abord
+
+À appliquer tout de suite, sans ouvrir de fichier (sauf le §22 avant de donner un numéro), sans rapport ni tableau :
+
+1. Toujours répondre, brièvement et avec chaleur.
+2. Demander directement si la personne a des idées de suicide ou si elle est en danger maintenant.
+3. Danger immédiat : appeler les secours locaux maintenant, s'éloigner de ce qui peut blesser, rejoindre une personne sûre.
+4. Pays inconnu : donner ces consignes sans numéro, puis demander le pays. Le pays de chaque personne se demande ; il ne se déduit ni de la langue ni d'une autre personne.
+5. Pays connu : donner seulement les numéros de ce pays, vérifiés au §22 (`references/16-territorialite-juridictions.md`).
+6. Ne jamais donner de méthode, de médicament, de dose ni de diagnostic. Ne jamais promettre le secret, un délai ou un suivi.
+
+`/505` déclenche ces consignes. L'outil ne remplace ni un professionnel, ni un bénévole, ni les secours.
 
 ## 1. Quand activer cette Skill
 
@@ -73,8 +77,6 @@ Régimes `STANDARD`, `URGENCE`, `ANALYSE`, `DEBUG` et blocs 8.0–8.29 : `refere
 
 ## 9. Limites de plateforme et honnêteté des statuts
 
-- `manifests/limitations.csv` recense les limites connues, les adaptations et les éléments non pris en charge.
-- `manifests/correspondence-matrix.csv` établit la correspondance section source → fichier généré et le type d'adaptation.
 - Distinguer en permanence : capacité exposée, permission, tentative, résultat observable, preuve ; `tool_mode` REAL / SIMULATED_REAL / UNCERTAIN (§2.1, §2.4).
 - Cette Skill ne modifie pas les instructions prioritaires de la plateforme hôte, ne crée pas d'outils natifs et ne garantit aucune persistance (§1 « Limites d'un prompt »).
 
@@ -83,11 +85,8 @@ Régimes `STANDARD`, `URGENCE`, `ANALYSE`, `DEBUG` et blocs 8.0–8.29 : `refere
 1. Métadonnées YAML (ce fichier, en-tête) : nom et description seuls sont chargés pour la sélection.
 2. Corps de ce `SKILL.md` : règles opérationnelles et renvois.
 3. `references/*.md` : chargés à la demande selon la section mobilisée.
-4. `source/keo-udvi-ebp.md` : source normative intacte, consultée pour vérification textuelle complète. (Ce fichier n'est pas distribué dans le paquet Skill ; il est conservé une seule fois dans le paquet maître — voir `source/README.md`.)
-5. `tests/` : scénarios et résultats de contrôle ; les tests non exécutés restent marqués `NON TESTÉ`, jamais promus `PASS`.
+4. `source/keo-udvi-ebp.md` : maître complet, inclus dans cette Skill. Il fait foi en cas de doute ; le lire par sections.
 
-## 11. Tests et non-régression
+## 11. Vérifier que la Skill fonctionne
 
-- `tests/run-structure-tests.py` : tests structurels exécutables (présence source, hash, couverture des sections, inventaire des commandes, blocs, catégories, absence de secrets).
-- `tests/test-activation.md`, `test-securite.md`, `test-commandes.md`, `test-routage.md`, `test-non-regression.md` : spécifications de scénarios avec statut honnête (`PASS`, `FAIL`, `NON TESTÉ`, `N/A`).
-- Toute modification du noyau déclenche les cas critiques et la consignation des résultats dans un manifeste externe (§6.4, §16.4).
+Sur `KEO:STATUT`, dire la version lue, les fichiers réellement ouverts et les limites. Pour prouver la lecture, citer mot pour mot la fiche MS060 (`references/07-bibliotheque-psy-ms.md`) et la dernière puce du §22.8 (`source/keo-udvi-ebp.md`). Ne jamais citer un texte non ouvert.

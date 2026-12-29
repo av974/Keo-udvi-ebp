@@ -1,6 +1,8 @@
 """Contrôle en lecture seule des distributions PACK V15.9.2-FINALE."""
+import json
 from hashlib import sha256
 from io import BytesIO
+from pathlib import Path
 from urllib.request import urlopen
 from zipfile import ZipFile
 
@@ -16,24 +18,14 @@ HISTORIQUES = {
 }
 ROOT = 'KEO-UDVI-EBP_maitre-master/KEO-UDVI-EBP_maitre-master/keo-udvi-ebp.md'
 # Référence : distribution V15.9.2-FINALE du 2026-12-29.
+# Les six paquets et l'archive viennent de VERSION.json, recopié depuis PACK et relu à la fusion.
 # Toute nouvelle distribution doit être examinée avant mise à jour de cette liste.
+REF = json.loads((Path(__file__).resolve().parents[1] / 'VERSION.json').read_text(encoding='utf-8'))
 DISTRIBUTIONS = {
-    'KEO-UDVI-EBP_maitre-master.zip':
-        '9b70d5fe893b8fd9926a80ed648b9ef991389adac4e5d93c2db83eda884b79cf',
+    REF['archive']['fichier']: REF['archive']['sha256'],
+    **{nom: d['sha256'] for nom, d in REF['paquets'].items()},
     'corrige/KEO-UDVI-EBP_pack-corrige-2026-12-16.zip':
         '1adfa70a97039c0a7f28cb57461d23f477e63832706b6169c26cdf0fe5643333',
-    'iZqojhNDhmHpdXZN.zip':
-        'ef65cd45e6859f6d2e96f6932d3e6fc3f72b5b3c7fdb6342231f13d4e989788c',
-    'keo-agent-orchestration-workflows-agents.zip':
-        '226648289052767837ca73030e0f9ac9a7addb2d0e5b6913492eb5b5f710cccc',
-    'keo-custom-instructions-instructions-personnalisees.zip':
-        'acabb4a82dba53680ca12ef33fd17127f5853dd440c4acbfb059e992b483bbad',
-    'keo-memoire-knowledge-connaissances.zip':
-        'ae7ade5f4790a109ded157970ceb61fed95e91be42d8f21093cf814117a77e56',
-    'keo-plugins-briques-plugins.zip':
-        '01bc609f7e8755dda29daf84eb45ecdf9105f858b26062e7934b5021c069bf46',
-    'keo-skill-competence-skills.zip':
-        '79932ebc014f45d75191ef4dcb1b1ef1e3fe89aaaab936080fe4ced4644e732b',
     'mcp/KEO-Kit-MCP.zip':
         'abdfa89b9c61779c18d712aff7d7349260d159fab67e225e5c90ab62bebfa2dd',
     'mcp/KEO-Local.mcpb':
@@ -73,7 +65,7 @@ def inspect_zip(data, depth=0, master=MASTER):
                     raise ValueError("Nouvelle archive ou empreinte modifiée, revue requise")
                 expected = master if depth else HISTORIQUES.get(path, master)
                 copies += inspect_zip(contents, depth + 1, expected)
-    if not depth and (not ({ROOT} | set(DISTRIBUTIONS)) <= checked or copies != 14):
+    if not depth and (not ({ROOT} | set(DISTRIBUTIONS)) <= checked or copies != 26):
         raise ValueError("Inventaire PACK incomplet ou changé")
     return copies
 

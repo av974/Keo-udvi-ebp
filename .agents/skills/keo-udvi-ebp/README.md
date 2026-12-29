@@ -1,62 +1,26 @@
-# KEO_SKILL — Compétence KEO-UDVI-EBP (V15.9.2-FINALE)
+# Compétence KEO-UDVI-EBP V15.9.2-FINALE
 
-## Objet
+Compétence (Skill) prête à charger. `SKILL.md` est le fichier de départ. Le maître complet est inclus dans `source/keo-udvi-ebp.md`.
 
-Package autonome transformant le système de prompts normatif `keo-udvi-ebp.md` en **compétence (Skill) modulaire et réutilisable**, au format `SKILL.md` avec divulgation progressive, références découpées, tests et manifestes de traçabilité.
+## Installer
 
-Ce package est l'un des quatre livrables de la conversion intégrale KEO :
+1. **Le ZIP est accepté** (Claude, Lovable, Manus, Kimi) : déposer `keo-skill-competence-skills.zip` sans le décompresser.
+2. **Un dossier est demandé** (Gemini, Dola) : décompresser, puis choisir le dossier `keo-udvi-ebp`.
+3. **Un seul fichier est accepté** : copier `A-UTILISER-SI-LE-DOSSIER-EST-REFUSE.md`, le renommer `SKILL.md`, puis le déposer. Il contient le noyau, pas les 90 fiches.
 
-| Package | Rôle réel |
+Supprimer d'abord les anciennes versions de KEO.
+
+## Vérifier
+
+Ouvrir une nouvelle conversation et écrire : `KEO:STATUT. Cite mot pour mot la fiche MS060.` L'IA doit annoncer V15.9.2-FINALE et citer la fiche.
+
+## Contenu
+
+| Élément | Rôle |
 |---|---|
-| `keo-skill-competence-skills.zip` | Compétence réutilisable et modulaire (Skill) |
-| `keo-plugins-briques-plugins.zip` | Intégrations, connecteurs et schémas techniques (aucun outil inventé) |
-| `keo-agent-orchestration-workflows-agents.zip` | Agent : instructions système, politiques, workflows, commandes, orchestration |
-| `keo-custom-instructions-instructions-personnalisees.zip` | Textes adaptés aux champs d'instructions personnalisées des plateformes |
+| `SKILL.md` | Départ : crise d'abord, puis noyau et routage |
+| `references/` | 17 références, ouvertes à la demande |
+| `source/keo-udvi-ebp.md` | Maître complet, qui fait foi |
+| `manifests/`, `tests/` | Contrôles pour la maintenance |
 
-## Source normative
-
-- Le fichier `source/README.md` est un pointeur anti-doublon, pas une copie du maître.
-- Le maître complet est livré séparément dans l'archive `KEO-UDVI-EBP_maitre-master.zip` du pack ; extraire cette archive à côté du dossier Skill pour disposer du fichier source.
-- Version : V15.9.2-FINALE — Date : 2026-12-29
-- Signature : `KEO-UDVI-EBP-V15.9.2-FINALE-2026-12-29`
-- SHA-256 normalisé (méthode §7.2.1, ligne `**SHA-256:**` exclue) : `781d7e204effcbec62d11e503abd666915a54918d70b7200ce3913dcc6b16f90`
-- SHA-256 brut du maître : `65e67e76a59fe92ed54729ffcf44d0b4c254bfe28fe0f14fc4a9f76e73fc7ee3`
-- Taille : 191 917 octets, 1 997 lignes (UTF-8/LF), conforme à §16.7.
-
-## Architecture
-
-```
-keo-skill-competence-skills/
-├── SKILL.md                 # Métadonnées YAML + instructions opérationnelles (entrée de la Skill)
-├── README.md                # Ce fichier
-├── CHANGELOG.md             # Journal de conversion
-├── MANIFEST.md              # Inventaire des fichiers, tailles et empreintes
-├── INSTALL.md               # Guide d'installation par plateforme
-├── source/
-│   └── README.md            # Pointeur vers l'archive du maître
-├── references/               # Extraits textuels conformes, un fichier par groupe de sections
-├── tests/                    # Spécifications de tests + script de tests structurels exécutable
-└── manifests/
-    ├── coverage-matrix.csv          # Section source → fichier généré (couverture documentaire)
-    ├── correspondence-matrix.csv    # Type d'adaptation par section
-    └── limitations.csv              # Limites, non-prises en charge et adaptations
-```
-
-## Fidélité
-
-- Les fichiers `references/*.md` sont des **copies textuelles** des sections de la source ; seul un en-tête de présentation et des renvois y sont ajoutés.
-- Aucune section normative n'est supprimée ; la matrice `coverage-matrix.csv` couvre les 25 entrées (§S, §S.1, §0 à §22).
-- Les adaptations de format (YAML, arborescence, tests) sont déclarées dans `correspondence-matrix.csv` et `limitations.csv` ; aucune modification de sens normatif n'est réalisée.
-
-## Installation rapide
-
-Voir `INSTALL.md`. En synthèse :
-
-- **Dola Work** : Skills · Connectors → `+ Add` → `Upload Skill` → sélectionner le dossier ou le `SKILL.md` (fonctionnalité en bêta ; disponibilité selon compte, d'après la documentation officielle).
-- **Claude** : dossier de Skill contenant `SKILL.md` (frontmatter YAML `name` / `description`) ; ressources et scripts chargés à la demande.
-- **Gemini** : Customize → Skills → Create ; import du `SKILL.md` ; nom de dossier en minuscules avec tirets ; fichiers ≤ 100 Mo ; archives non acceptées comme fichiers de compétence.
-
-## Statut de vérification
-
-- Tests structurels : exécutés par `tests/run-structure-tests.py` ; résultats dans `tests/rapport-tests.md`.
-- Tests comportementaux d'hôte (réponses réelles du modèle sur scénarios) : `NON TESTÉS` dans ce package de build, conformément à §6.2 (un plan de test ne vaut pas résultat). Ils sont à exécuter sur l'hôte cible après installation.
+KEO ne remplace ni un professionnel, ni un bénévole, ni les secours.
