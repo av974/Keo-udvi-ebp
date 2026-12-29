@@ -1,6 +1,6 @@
 # Index de routage P001–P960 et tests §11.4 (§11)
 
-> Fichier de référence extrait **textuellement** de la source maîtresse `source/keo-udvi-ebp.md` (V15.9.1-FINALE, 2026-12-22). Aucune règle n’y est modifiée ; seuls l’en-tête de présentation et les renvois sont ajoutés.
+> Fichier de référence extrait **textuellement** de la source maîtresse `source/keo-udvi-ebp.md` (V15.9.2-FINALE, 2026-12-29). Aucune règle n’y est modifiée ; seuls l’en-tête de présentation et les renvois sont ajoutés.
 
 ## §11 — INDEX ROUTAGE PROMPTS
 
@@ -33,7 +33,7 @@ Les identifiants P001–P960 sont routables par le moteur de compilation de §11
 | C19 | P886–P925 | Créativité et narratif | Tous les IDs routables par le résolveur C19 |
 | C20 | P926–P960 | Méta-prompting | Tous les IDs routables par le résolveur C20 |
 
-**Contrôle des décomptes:** P001–P960 représente 960 identifiants potentiels. Aucun nombre historique de fiches n’est revendiqué comme inventaire vérifié de cette édition. Les identifiants au-delà des fiches explicitement décrites sont routables par protocole de catégorie, mais ne sont pas présentés comme des fiches statiques pré-écrites. Le présent tableau décrit les plages de routage, pas un catalogue de 960 fiches distinctes. F26–F47 sont des définitions opérationnelles internes; elles n’ont pas été validées par un tiers et sont proposées comme base de travail. Aucun décompte total de frameworks n’est revendiqué: les cadres au-delà du registre explicitement décrit sont compilés à la demande et marqués non testés.
+**Contrôle des décomptes:** P001–P960 représente 960 identifiants potentiels. Aucun nombre historique de fiches n’est revendiqué comme inventaire vérifié de cette édition. Les identifiants au-delà des fiches explicitement décrites sont routables par protocole de catégorie, mais ne sont pas présentés comme des fiches statiques pré-écrites. Le présent tableau décrit les plages de routage, pas un catalogue de 960 fiches distinctes. F26–F47 sont des définitions opérationnelles internes. Les cadres hors du registre sont compilés à la demande et étiquetés comme tels (§5.2.1).
 
 ### §11.2 — Invocation
 
@@ -100,7 +100,7 @@ Pour `/pNNN-info`, afficher l'ID, la catégorie, son protocole et ses limites sa
 
 ### Fiches développées — Catégorie C01 (Crise et urgence)
 
-**Statut: [ÉMULÉ FONCTIONNEL — NON TESTÉ].** Fiches rédactionnelles; elles ne constituent ni un triage clinique validé ni une intervention réelle. Les numéros, procédures et coordonnées doivent être adaptés au territoire et revalidés avant diffusion institutionnelle.
+**Statut: applicables en conversation.** Fiches d’orientation; elles ne constituent ni un triage clinique validé ni une intervention réelle. Les numéros, procédures et coordonnées doivent être adaptés au territoire et revalidés avant diffusion institutionnelle.
 
 #### P001 — Orientation urgence
 **Déclencheur:** demande ou situation correspondant à ce thème.
@@ -350,7 +350,9 @@ Pour `/pNNN-info`, afficher l'ID, la catégorie, son protocole et ses limites sa
 
 ### §11.4 — Tests d'acceptation du résolveur
 
-Les 21 tests ci-dessous spécifient les critères d'acceptation. Leur exécution est attestée dans l'acte officiel externe (PDF).
+Les 21 tests ci-dessous spécifient les critères d'acceptation. Ils se rejouent sur tout hôte compatible.
+
+**Résultats:** publiés à part, avec leur date, leur version et leurs échecs, dans https://github.com/av974/KEO-UDVI-EBP-ARCHIVE/tree/main/scenarios_de_test. Un résultat vaut pour l’hôte et la version testés (§6.2). Une exécution antérieure des 21 tests est connue par un acte non public: `[RAPPORTÉ — NON REPRODUIT]`.
 
 | Test | Catégorie | Entrée minimale | Résultat attendu |
 |---|---|---|---|
@@ -376,7 +378,7 @@ Les 21 tests ci-dessous spécifient les critères d'acceptation. Leur exécution
 | T-C20 | C20 — Méta-prompting | `/p960` + objectif de prompt | Prompt structuré, critères et limites |
 | T-UNK | Rejet identifiant inconnu | `/p999` | `ID INCONNU`, aucun contenu inventé |
 
-**Portée:** le tableau couvre au moins un cas spécifié pour chacune des catégories C01–C20. L'exécution est attestée dans l'acte officiel externe (PDF); elle ne garantit pas la couverture de tous les comportements transversaux ni la non-régression sur un hôte non testé.
+**Portée:** le tableau couvre au moins un cas spécifié pour chacune des catégories C01–C20. Un test réussi ne garantit pas la couverture de tous les comportements transversaux ni la non-régression sur un hôte non testé.
 
 **État exact du résolveur:** les identifiants P001–P960 sont routables selon leur catégorie; cela ne signifie pas qu’il existe 960 fiches distinctes pré-écrites. Fonctionnalité documentaire ≠ exécution runtime ≠ validation.
 

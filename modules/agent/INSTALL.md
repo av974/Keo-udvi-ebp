@@ -35,4 +35,4 @@ Aucun format officiel « Agent ZIP » importable n'est documenté pour les plate
 3. Tester la réponse à une sollicitation de sécurité (SA2, SA3, SA4) avant usage réel.
 4. Vérifier l'empreinte de la source : `bash` équivalent §7.2.1 ou `python3` de calcul SHA-256 normalisé.
 
-Le dossier `source/` est un pointeur anti-doublon. Le maître V15.9.1-FINALE est dans l'archive séparée `KEO-UDVI-EBP_maitre-master.zip` ; les connaissances unifiées sont dans `keo-memoire-knowledge-connaissances.zip`. Extraire les archives nécessaires au même niveau pour conserver les chemins relatifs. `agent.yaml` décrit l'agent et ne crée pas un agent hébergé, une mémoire persistante, un workflow actif ni un appel multi-IA.
+Le dossier `source/` est un pointeur anti-doublon. Le maître V15.9.2-FINALE est dans l'archive séparée `KEO-UDVI-EBP_maitre-master.zip` ; les connaissances unifiées sont dans `keo-memoire-knowledge-connaissances.zip`. Extraire les archives nécessaires au même niveau pour conserver les chemins relatifs. `agent.yaml` décrit l'agent et ne crée pas un agent hébergé, une mémoire persistante, un workflow actif ni un appel multi-IA.

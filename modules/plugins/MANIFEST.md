@@ -1,20 +1,20 @@
 # MANIFEST — KEO_PLUGINS
 
-- Généré le : 2026-12-22T02:21:54.815412+00:00 (UTC)
-- Fichiers : 37 (dont ce manifeste) — Taille totale hors manifeste : 94,949 891 octets
-- Source maîtresse : `keo-udvi-ebp.md` V15.9.1-FINALE (paquet `KEO-UDVI-EBP_maitre-master`), brute `6ba1368f089900a0b29c188a6ed81290a316c1a5baf641646c2c7215fd822f46`
-- Empreinte normalisée §7.2.1 (hors ligne `**SHA-256:**`) : `1d41a2ec61b8387e07d00392e8166fdfc80d077d2f02997796e84a85dcaaf98d`.
+- Généré le : 2026-12-29T03:39:24.578946+00:00 (UTC)
+- Fichiers : 37 (dont ce manifeste) — Taille totale hors manifeste : 95,513 891 octets
+- Source maîtresse : `keo-udvi-ebp.md` V15.9.2-FINALE (paquet `KEO-UDVI-EBP_maitre-master`), brute `65e67e76a59fe92ed54729ffcf44d0b4c254bfe28fe0f14fc4a9f76e73fc7ee3`
+- Empreinte normalisée §7.2.1 (hors ligne `**SHA-256:**`) : `781d7e204effcbec62d11e503abd666915a54918d70b7200ce3913dcc6b16f90`.
 
 | Fichier | Octets | SHA-256 (brut) |
 |---|---:|---|
-| `CHANGELOG.md` | 3,304 | `af70de4417991016c90c7c8a0ff92666c44a001413c1a9bbb249d48aa686eaff` |
-| `INSTALL.md` | 3,333 | `ea458aaf0cb6420e837d7a710f40e6913098a4cf394b0faf97adb7e990b2087f` |
-| `README.md` | 4,609 | `4ff702816bcac590f5fe48433d50b364af574388735fd26cf2ac7e97298b3641` |
+| `CHANGELOG.md` | 3,868 | `08671c86f621bc1273e3f3ef1ebdfe1df3e0f7dd0a6b01c08b19d4c73632d979` |
+| `INSTALL.md` | 3,333 | `2656380c01182cc9c782441eccef2be3718bf57d057afdc1f0a0c43b115a3754` |
+| `README.md` | 4,609 | `9a55fa0431965770ea0adb81d2951c29cde800db62aae314592bfbbee065472e` |
 | `compatibility-matrix.csv` | 6,324 | `a81496744513f0fe392c2542a6a6f23e9bba4b99fffd81e48b23cc3ada7adfae` |
 | `integrations/a2a/README.md` | 3,521 | `c0b4701b3fd420f161e6d33e28e137193cba03ff1dabece00069d7bd347f6448` |
 | `integrations/a2a/agent-card-template.json` | 2,538 | `5b90e9f393cab92aa561e9875e9eb39d865bee2d550f8faddf1d5307d5aa0f09` |
 | `integrations/file-processing/README.md` | 2,991 | `c99bce44fea7bde00ba6f6aa5ead8c38e45e472503f4a308f59df7a76b44d976` |
-| `integrations/hash-verification/README.md` | 2,558 | `337a0fb2313f5d0bc7abff3ec2e4ecd6b7012c7b8838f1a2423e317b1be9408f` |
+| `integrations/hash-verification/README.md` | 2,558 | `6ffc7647daa83be5e26d1a2ccd7954dd9af30741603d31f9ee270d3d0492da6b` |
 | `integrations/hash-verification/sha256_check.sh` | 1,049 | `8f01df8dfa7ea085078f6e7397c3d4136b2493a75fa5436e7c5d7f8959fad7e8` |
 | `integrations/mcp/README.md` | 4,028 | `8494ac10e81bbebb7d60f869f55c834a6ae597607e1a6aec11390e229ec06fbb` |
 | `integrations/mcp/keo-mcp-distant.json` | 144 | `ef25c14d6e31f485ba65fc3691ce118eec002c8cfe5729e23f1669646d879b04` |
@@ -40,6 +40,6 @@
 | `security/security-controls.md` | 3,938 | `8cfdb5831140233f5e1c1753ae44ffe6b63312c1dd5a5cec8e8851fc3870ee43` |
 | `source/README.md` | 380 | `7eb32c7c3af06b8af3e52d0edb2c0890fe9305ebb71dc5c0f278cf76d338b349` |
 | `tests/integration-status.md` | 2,501 | `dc73c574f4f315371f2fbe8d7071d3770832eeb1db9ab78aa75656a1a6a6a9d1` |
-| `tests/rapport-tests.md` | 1,613 | `b9279d251b22f71e0adf1ec2eab8cff32b203c632a0d461661e313665793e7de` |
-| `tests/resultats.json` | 2,157 | `5deae48de9a6b6d3b3ca54a5d1c9389e72b6a72f2299a77f847ede54b570d1b5` |
-| `tests/run-structure-tests.py` | 8,074 | `a7543049f88e5110ff8ac5a12883a247add64b47e59287032e4fc431e380a0db` |
+| `tests/rapport-tests.md` | 1,613 | `1cc9e3dc75a855e6aa66e172c3d10bd20aae6de7ba822d016b8c2fceeb35d25d` |
+| `tests/resultats.json` | 2,157 | `50a5c26e6729442238df3915c949a725c58133735f48bf76012c7253c02c63a3` |
+| `tests/run-structure-tests.py` | 8,074 | `5e488c5225c41ff62e14ed8a6b464f1b8ccd011615b680a0bc16903ee6ba3615` |

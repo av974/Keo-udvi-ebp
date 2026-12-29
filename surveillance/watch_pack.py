@@ -1,43 +1,47 @@
-"""Contrôle en lecture seule des distributions PACK V15.9.1-FINALE."""
+"""Contrôle en lecture seule des distributions PACK V15.9.2-FINALE."""
 from hashlib import sha256
 from io import BytesIO
 from urllib.request import urlopen
 from zipfile import ZipFile
 
 URL = 'https://codeload.github.com/av974/KEO-UDVI-EBP-PACK/zip/refs/heads/main'
-MASTER = '6ba1368f089900a0b29c188a6ed81290a316c1a5baf641646c2c7215fd822f46'
-# Distributions historiques conservées telles quelles : maître V15.9.0-FINALE.
+MASTER = '65e67e76a59fe92ed54729ffcf44d0b4c254bfe28fe0f14fc4a9f76e73fc7ee3'
+# Distributions historiques conservées telles quelles, avec leur maître d'origine.
 MASTER_V1590 = '859b4e1110a772dba8bbac5143b9f026b3bb18c0c3f782a3e56727a97227e162'
+MASTER_V1591 = '6ba1368f089900a0b29c188a6ed81290a316c1a5baf641646c2c7215fd822f46'
 HISTORIQUES = {
-    'corrige/KEO-UDVI-EBP_pack-corrige-2026-12-16.zip',
-    'plugin/KEO-UDVI-EBP_plugin-claude-code-2026-12-19.zip',
+    'corrige/KEO-UDVI-EBP_pack-corrige-2026-12-16.zip': MASTER_V1590,
+    'plugin/KEO-UDVI-EBP_plugin-claude-code-2026-12-19.zip': MASTER_V1590,
+    'plugin/KEO-UDVI-EBP_plugin-claude-code-2026-12-22.zip': MASTER_V1591,
 }
 ROOT = 'KEO-UDVI-EBP_maitre-master/KEO-UDVI-EBP_maitre-master/keo-udvi-ebp.md'
-# Référence : distribution V15.9.1-FINALE du 2026-12-22.
+# Référence : distribution V15.9.2-FINALE du 2026-12-29.
 # Toute nouvelle distribution doit être examinée avant mise à jour de cette liste.
 DISTRIBUTIONS = {
     'KEO-UDVI-EBP_maitre-master.zip':
-        '5be8116ceff5247057b5ae6004db06c691e0d902b6f77d16c35d9543b57fc2bb',
+        '9b70d5fe893b8fd9926a80ed648b9ef991389adac4e5d93c2db83eda884b79cf',
     'corrige/KEO-UDVI-EBP_pack-corrige-2026-12-16.zip':
         '1adfa70a97039c0a7f28cb57461d23f477e63832706b6169c26cdf0fe5643333',
     'iZqojhNDhmHpdXZN.zip':
-        'e6d65a23c8a301899d27e58868c25de7c221f814d7bab2d23892933cf839eb5b',
+        'ef65cd45e6859f6d2e96f6932d3e6fc3f72b5b3c7fdb6342231f13d4e989788c',
     'keo-agent-orchestration-workflows-agents.zip':
-        'fbae56ea277bce40c9a4a19c5803a3e4a15e30b8a2d6ba03d14caeff55b1ba8f',
+        '226648289052767837ca73030e0f9ac9a7addb2d0e5b6913492eb5b5f710cccc',
     'keo-custom-instructions-instructions-personnalisees.zip':
-        'd4c31ac1c50e06093421dd6d5550d60c4a2fb2579c521595ed930e592b45aa8f',
+        'acabb4a82dba53680ca12ef33fd17127f5853dd440c4acbfb059e992b483bbad',
     'keo-memoire-knowledge-connaissances.zip':
-        'f04543f67e8b3b1a01338345699c09c1a2ea10d4dfae4eb15a17da0deb5a7b8c',
+        'ae7ade5f4790a109ded157970ceb61fed95e91be42d8f21093cf814117a77e56',
     'keo-plugins-briques-plugins.zip':
-        '4af98cb8fa97812e5c44cd3caa3b9cbcf9a088fbe05ff6b39ed405b7c36bc62b',
+        '01bc609f7e8755dda29daf84eb45ecdf9105f858b26062e7934b5021c069bf46',
     'keo-skill-competence-skills.zip':
-        '1dc659f7e5f12338b84ad8c27e2a3537dfb9306bdd65de5430858e6661d113c0',
+        '79932ebc014f45d75191ef4dcb1b1ef1e3fe89aaaab936080fe4ced4644e732b',
     'mcp/KEO-Kit-MCP.zip':
-        '380b408be8270e9f931e92424693a1a75472883c6ca47a7628a476c583c38866',
+        'abdfa89b9c61779c18d712aff7d7349260d159fab67e225e5c90ab62bebfa2dd',
     'mcp/KEO-Local.mcpb':
-        '1adb173fad43ae8ebcc458cfa793177b515b421d7b6f916464699006ea1f1bed',
+        '33da42205d1d73dc5ba535a5fdf74bdfd75e896966b870c546e54ee7ce852a1b',
     'mcp/KEO-Plugin-MCP.zip':
-        '6c345a6fe1d41f3849b18edba01352f95a1dfc005158dc3973841295c4d7b3c0',
+        '39f686479d090d786f83c64ca57f1b3e3611561b8e9847418891690970e1845c',
+    'plugin/KEO-UDVI-EBP_plugin-claude-code-2026-12-29.zip':
+        'd25d4990d0f324201f914d31a58abc595299db5f021b27a225eb136e09268c42',
     'plugin/KEO-UDVI-EBP_plugin-claude-code-2026-12-22.zip':
         '84d133a73b05a53199a652a1f713a0153daef7f3aede57f3ce47b87bb5a970a9',
     'plugin/KEO-UDVI-EBP_plugin-claude-code-2026-12-19.zip':
@@ -67,9 +71,9 @@ def inspect_zip(data, depth=0, master=MASTER):
             else:
                 if not depth and DISTRIBUTIONS.get(path) != digest:
                     raise ValueError("Nouvelle archive ou empreinte modifiée, revue requise")
-                expected = MASTER_V1590 if not depth and path in HISTORIQUES else master
+                expected = master if depth else HISTORIQUES.get(path, master)
                 copies += inspect_zip(contents, depth + 1, expected)
-    if not depth and (not ({ROOT} | set(DISTRIBUTIONS)) <= checked or copies != 13):
+    if not depth and (not ({ROOT} | set(DISTRIBUTIONS)) <= checked or copies != 14):
         raise ValueError("Inventaire PACK incomplet ou changé")
     return copies
 

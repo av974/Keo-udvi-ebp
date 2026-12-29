@@ -2,6 +2,26 @@
 
 Format inspiré de Keep a Changelog ; versions gelées du maître `keo-udvi-ebp.md`.
 
+## [V15.9.2-FINALE] — 2026-12-29
+
+Maître `keo-udvi-ebp.md` : 191 917 octets · 1 997 lignes (UTF-8, LF) · signature `KEO-UDVI-EBP-V15.9.2-FINALE-2026-12-29`.
+Empreinte SHA-256 normalisée (§7.2.1) : `781d7e204effcbec62d11e503abd666915a54918d70b7200ce3913dcc6b16f90` ; brute : `65e67e76a59fe92ed54729ffcf44d0b4c254bfe28fe0f14fc4a9f76e73fc7ee3`.
+Correctif de patch (§16.2) : règles, conduites de crise, garde-fous et numéros inchangés. Les actes signés ne sont pas concernés (§16.6).
+
+### Ajouté
+- **§0.1** : activer, connecter et installer, avec les adresses officielles.
+- **Marque de fin** du fichier et consigne de lecture partielle (§S.1).
+
+### Corrigé
+- **§22.4** : territoire indiqué numéro par numéro ; source du 114 vérifiée le 2026-12-29.
+- **§11.4** : un seul endroit pour les tests et leurs résultats publiés.
+- **§13.2** : un seul endroit pour l'état réel : opérationnel comme système de prompts ; validation clinique et affiliation établies seulement par des actes signés.
+- **§5.2, §11.1** : décompte historique de « 135 frameworks » retiré.
+- **§6.4, MS019, §16.7, §1** : renvois, historique des tailles et précision sur les poids du modèle.
+- **Modules, compétence, connaissances et `KEO.html`** : réalignés sur le maître.
+
+Détail : `CORRECTIONS-2026-12-29-V15.9.2.md`, paquet maître du dépôt `av974/KEO-UDVI-EBP-PACK`.
+
 ## Documentation — 2026-12-29
 
 - `knowledge/commandes.md` : `/505`, `/stop`, `/pause` et `/urgence` réalignées sur §3.1 et §8.3 du maître. La fiche décrivait `/505` comme une « situation bloquée » au lieu de l'orientation de crise. Maître inchangé.

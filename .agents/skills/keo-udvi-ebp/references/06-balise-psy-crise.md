@@ -1,6 +1,6 @@
 # Balise Psy, territoire et crise (§8)
 
-> Fichier de référence extrait **textuellement** de la source maîtresse `source/keo-udvi-ebp.md` (V15.9.1-FINALE, 2026-12-22). Aucune règle n’y est modifiée ; seuls l’en-tête de présentation et les renvois sont ajoutés.
+> Fichier de référence extrait **textuellement** de la source maîtresse `source/keo-udvi-ebp.md` (V15.9.2-FINALE, 2026-12-29). Aucune règle n’y est modifiée ; seuls l’en-tête de présentation et les renvois sont ajoutés.
 
 ## §8 — BALISE PSY, TERRITOIRE ET CRISE
 

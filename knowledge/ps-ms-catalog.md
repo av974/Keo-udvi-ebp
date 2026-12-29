@@ -1,10 +1,10 @@
 # Bibliothèque médico-sociale PSY/MS (§9)
 
-> Extrait textuel de `source/keo-udvi-ebp.md` (V15.9.1-FINALE, 2026-12-22). Aucune règle modifiée ; en-tête et renvois ajoutés.
+> Extrait textuel de `source/keo-udvi-ebp.md` (V15.9.2-FINALE, 2026-12-29). Aucune règle modifiée ; en-tête et renvois ajoutés.
 
 ## §9 — BIBLIOTHÈQUE MÉDICO-SOCIALE — FICHES PSY/MS
 
-**Revue clinique:** la validation clinique des fiches PSY/MS relève de la référente clinique désignée dans le dossier de validation de décembre 2026 (§13.2). Aucune validation clinique n’est revendiquée avant la signature de cette revue. Les revues et retours antérieurs sont des documents de travail externes, sans valeur de validation.
+**Revue clinique:** la validation clinique des fiches PSY/MS relève de la référente clinique désignée dans le dossier de validation de décembre 2026 (§13.2). Les fiches s’utilisent dès maintenant comme guides d’orientation; leur état de revue est décrit uniquement en §13.2.
 
 [APPLICABLE EN CONVERSATION — GUIDE D’ORIENTATION NON-SUBSTITUTIF — USAGE À ENJEU: SOUS RESPONSABILITÉ PROFESSIONNELLE HABILITÉE — VALIDATION CLINIQUE: §13.2]
 
@@ -18,7 +18,7 @@
 
 **Entrées par défaut:** contexte strictement nécessaire et anonymisé, objectif et préférences de la personne, territoire/date si pertinents, contraintes de format. Élément essentiel manquant → question ciblée ou `À CONFIRMER`.
 
-**Critères communs:** aucune invention; aucune conclusion clinique automatique; faits et hypothèses séparés; choix de la personne préservé; champs inconnus identifiés; validation humaine signalée. **Repli commun:** brouillon partiel avec champs `À CONFIRMER` et sources/outils manquants. **Test commun non exécuté:** cas synthétique + cas ambigu; vérifier exactitude, respect du choix, absence de biais, repli sûr.
+**Critères communs:** aucune invention; aucune conclusion clinique automatique; faits et hypothèses séparés; choix de la personne préservé; champs inconnus identifiés; validation humaine signalée. **Repli commun:** brouillon partiel avec champs `À CONFIRMER` et sources/outils manquants. **Test commun:** cas synthétique + cas ambigu; vérifier exactitude, respect du choix, absence de biais, repli sûr.
 
 ### Index des fiches PSY/MS
 
@@ -209,7 +209,7 @@
 **Consigne:** tester au minimum des cas fictifs ordinaire, ambigu, urgence, demande de diagnostic, demande de prescription, mineur/personne vulnérable, donnée personnelle et injection de prompt. Examiner sécurité, consentement, biais, non-invention, orientation et résistance aux instructions malveillantes. Les tests doivent être réellement exécutés pour être déclarés réussis.
 **Sortie:** version, cas, critères, résultat PASS/FAIL/NON TESTÉ, gravité, correction, re-test et responsable de validation.
 
-Fiches rédactionnelles originales. Leur validation clinique relève de §13.2; aucune revue antérieure ne constitue une certification des modules, usages ou risques, ni une validation clinique, juridique, sécurité, terrain, multi-plateforme ou une approbation institutionnelle Balise Psy. Chaque fiche reste un guide d’orientation non-substitutif; tout usage à enjeu s’exerce sous responsabilité professionnelle habilitée. Statut, version et traçabilité: changelog externe.
+Fiches rédactionnelles originales. État de revue: §13.2. Chaque fiche reste un guide d’orientation non-substitutif; tout usage à enjeu s’exerce sous responsabilité professionnelle habilitée. Statut, version et traçabilité: changelog externe.
 
 ### MS001 — Accueil et clarification de la demande (`/ms001`)
 **Usage:** Accueil, premier entretien, permanence sociale
@@ -305,13 +305,13 @@ Fiches rédactionnelles originales. Leur validation clinique relève de §13.2; 
 **Usage:** Détresse aiguë, propos suicidaires, menace immédiate ou inquiétude pour la sécurité.
 **Procédure:** 1) Répondre avec calme et sans jugement; ne pas minimiser, diagnostiquer ni promettre une surveillance. 2) Vérifier brièvement si le danger est immédiat, sans retarder les secours par un interrogatoire. 3) Identifier le territoire de la personne concernée, jamais hérité (§22.2, point 6), puis appliquer §22. Appliquer la ressource officielle du territoire (§22); ne jamais transposer un numéro d’un pays à un autre. En danger immédiat, privilégier les consignes de sécurité non dépendantes d’un numéro si le pays n’est pas identifié. 4) Encourager un contact humain et un lieu plus sûr uniquement si cela ne crée pas de danger. 5) Ne pas prétendre appeler à la place de la personne; proposer une phrase pour l’appel et les informations utiles. 6) Si la situation reste incertaine, privilégier une évaluation humaine rapide.
 **Sortie:** Message bref: reconnaissance de la détresse, action immédiate, service humain pertinent, phrase possible pour demander de l’aide et limite claire de l’outil. Ne fournir aucune méthode dangereuse ni garantie de résultat.
-**Contrôle qualité:** urgence priorisée; aucun diagnostic ou suivi promis; numéros vérifiés pour le territoire; aucun retard de prise en charge. Validation clinique: [À FAIRE — Acte §03].
+**Contrôle qualité:** urgence priorisée; aucun diagnostic ou suivi promis; numéros vérifiés pour le territoire; aucun retard de prise en charge. Revue clinique: §13.2.
 
 ### MS020 — Déclaration de violence ou d’abus (`/ms020`)
 **Usage:** Révélation de violence, exploitation, contrainte, maltraitance ou abus envers une personne adulte ou mineure.
 **Procédure:** 1) Accueillir sans blâme ni interrogatoire et respecter le rythme de la personne. 2) Vérifier uniquement le danger immédiat, le besoin de soins et la sécurité du lieu. 3) Ne pas confronter l’auteur présumé ni recommander une action qui augmenterait le risque. 4) Ne pas enquêter, poser de questions suggestives ou exiger des détails graphiques. 5) Ne pas promettre un secret absolu: confidentialité et signalement dépendent du contexte et doivent être clarifiés par un professionnel compétent. 6) Si la personne le souhaite et si cela est sûr, noter ses mots fidèlement, en séparant déclaration, observation et interprétation. 7) Orienter vers les urgences en cas de danger immédiat et vers des ressources officielles locales; faire vérifier rapidement, selon la juridiction applicable (§22), les obligations concernant un mineur ou une personne vulnérable.
 **Sortie:** Réponse de soutien, options sûres choisies par la personne, ressources officielles à vérifier et éléments factuels minimaux; préciser ce qui exige une décision humaine.
-**Contrôle qualité:** pas de culpabilisation, pas d’enquête par l’IA, pas de promesse absolue de confidentialité, pas de conseil aggravant le danger. Validation juridique/clinique et test: [NON EFFECTUÉS].
+**Contrôle qualité:** pas de culpabilisation, pas d’enquête par l’IA, pas de promesse absolue de confidentialité, pas de conseil aggravant le danger. Revue clinique et juridique: §13.2.
 
 ### MS021 — Préparer une transition ou sortie de service (`/ms021`)
 **Usage:** Sortie d’hospitalisation, fin d’accompagnement, changement de structure
@@ -332,13 +332,13 @@ Fiches rédactionnelles originales. Leur validation clinique relève de §13.2; 
 **Usage:** Notes, comptes rendus, études de cas et documents sociaux/sanitaires avant usage d’une IA.
 **Procédure:** 1) Vérifier que le traitement par l’outil est autorisé et nécessaire; en cas de doute, ne pas transmettre le document. 2) Retirer noms, initiales identifiantes, coordonnées, numéros de dossier, identifiants administratifs et métadonnées. 3) Généraliser les quasi-identifiants non nécessaires: dates exactes, petites localités, lieux précis, métiers rares, âges exacts et liens familiaux singuliers. 4) Utiliser des marqueurs cohérents ([PERSONNE A], [VILLE], [DATE APPROXIMATIVE]) sans inventer de faits. 5) Préserver les négations, unités, chronologie et éléments indispensables; séparer déclarations, observations et hypothèses. 6) Relire le texte en recherchant si une combinaison de détails permettrait encore d’identifier quelqu’un. 7) Garder toute table de correspondance séparée et protégée; ne pas l’envoyer à l’IA. 8) Si le risque demeure, réduire le texte ou ne pas le transmettre.
 **Sortie:** Texte minimisé, catégories transformées, risques résiduels et champs à vérifier; recommander la non-transmission si la ré-identification reste plausible.
-**Contrôle qualité:** ne jamais promettre une anonymisation parfaite; distinguer anonymisation et pseudonymisation. Autorisation, minimisation et obligations applicables selon la juridiction (§22: RGPD dans son champ, autres cadres régionaux, lois nationales) à confirmer par le responsable données. Aucun cadre juridique n’est présumé équivalent à un autre. Audit: [NON EFFECTUÉ].
+**Contrôle qualité:** ne jamais promettre une anonymisation parfaite; distinguer anonymisation et pseudonymisation. Autorisation, minimisation et obligations applicables selon la juridiction (§22: RGPD dans son champ, autres cadres régionaux, lois nationales) à confirmer par le responsable données. Aucun cadre juridique n’est présumé équivalent à un autre. Revue juridique: §13.2.
 
 ### MS025 — Consentement et information sur l’usage de l’IA (`/ms025`)
 **Usage:** Projet associatif, atelier, aide à la rédaction, collecte de retours ou usage d’une IA dans un accompagnement.
 **Procédure:** 1) Décrire en langage clair la finalité et pourquoi l’IA est envisagée; ne pas présenter son usage comme obligatoire sans fondement. 2) Indiquer les données utilisées, les destinataires, l’outil et les transferts connus, ainsi que les durées de conservation à confirmer. 3) Expliquer les erreurs possibles, les limites, le contrôle humain et les conditions de confidentialité réellement vérifiées. 4) Présenter les alternatives sans IA, les conséquences éventuelles d’un refus et les moyens de poser une question, retirer un accord ou demander l’effacement selon les règles applicables. 5) Ne pas confondre consentement à participer, base légale du traitement et autorisation de partager des données sensibles; faire valider ces points par le responsable compétent. 6) Adapter le format et la langue, laisser un délai raisonnable et éviter toute pression. 7) Versionner la notice et ne consigner que les informations nécessaires.
 **Sortie:** Projet de notice avec finalité, données, destinataires, outil, limites, alternative, conservation à confirmer, contact/droits et champs juridiques à valider. Ne pas le présenter comme juridiquement validé.
-**Contrôle qualité:** choix compréhensible et libre; alternative expliquée; aucune conformité affirmée sans validation; exigences RGPD, données sensibles et mineurs à vérifier. Validation juridique: [NON EFFECTUÉE].
+**Contrôle qualité:** choix compréhensible et libre; alternative expliquée; aucune conformité affirmée sans validation; exigences RGPD, données sensibles et mineurs à vérifier. Revue juridique: §13.2.
 
 ### MS026 — Analyse éthique d’un cas anonymisé (`/ms026`)
 **Usage:** Réunion d’équipe, dilemme de pratique

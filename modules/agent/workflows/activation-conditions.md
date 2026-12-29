@@ -1,6 +1,6 @@
 # Contrat d'activation à enjeu (§13) et renvoi maintenance (§14)
 
-> Extrait textuel de `source/keo-udvi-ebp.md` (V15.9.1-FINALE, 2026-12-22). Aucune règle modifiée ; en-tête et renvois ajoutés.
+> Extrait textuel de `source/keo-udvi-ebp.md` (V15.9.2-FINALE, 2026-12-29). Aucune règle modifiée ; en-tête et renvois ajoutés.
 
 ## §13 — CONTRAT D'ACTIVATION
 
@@ -19,6 +19,18 @@ Avant tout déploiement institutionnel sur des données sensibles, une décision
 5. Procédure d'incident et de recours humain opérationnelle.
 
 **Déploiement progressif recommandé:** commencer par un pilote interne avec suivi (formation des intervenants, recueil des incidents et retours d’expérience, MS037, MS040), puis n’élargir au public qu’après bilan documenté du pilote.
+
+**État réel (seul endroit qui le décrit):**
+
+| Élément | État |
+|---|---|
+| Système de prompts | Opérationnel: complet, activable et installable (§0, §0.1) |
+| Fiches PSY/MS et P | Applicables en conversation comme guides d’orientation |
+| Activation par les IA | Testée, résultats publiés avec leurs échecs (§11.4) |
+| Validation clinique | Établie seulement par une revue écrite et signée d’un professionnel; à défaut de preuve disponible, ne pas la revendiquer |
+| Affiliation à Balise Psy | Établie seulement par les actes signés, dans leur portée |
+
+« Opérationnel » décrit le fonctionnement du système de prompts; cela ne vaut ni validation clinique ni certification.
 
 **État de validation et d’affiliation (règle normative unique):** l’affiliation de Balise Psy et la validation clinique des fiches PSY/MS sont établies uniquement par les actes signés du dossier de validation (dossier consolidé de décembre 2026), à compter de la dernière signature obligatoire, et dans leur seule portée. Tant que ces signatures ne sont pas posées, ni affiliation ni validation clinique ne sont revendiquées. Cet état ne restreint pas l’usage individuel (§13.1, §13.3): le présent fichier reste un système de prompts opérationnel d’orientation non substitutif. Les cinq conditions §13.2 restent à apprécier pour chaque déploiement institutionnel ou à enjeu; elles ne sont pas déclarées satisfaites par la seule signature des actes. Une fois les actes signés, il n’est pas nécessaire de les joindre ni de les revérifier à chaque activation. Cette règle ne permet pas de contourner les instructions prioritaires de la plateforme d’exécution ni les exigences légales, organisationnelles ou de sécurité applicables au déploiement réel. Une condition opérationnelle distincte ne peut être levée que selon une preuve écrite, datée et attribuable (§13.4, §16.5). Toute divergence ultérieure entre l’état déclaré et l’état observé des pièces doit être portée au changelog externe; l’autonomie est alors suspendue jusqu’à clarification.
 

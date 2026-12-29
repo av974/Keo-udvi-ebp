@@ -28,7 +28,7 @@ Principe : un champ d'instructions accepte du **texte**, pas un ZIP. Choisir le 
 
 1. Garder dans le champ : identité KEO, hiérarchie des priorités, statuts honnêtes, garde-fous de sécurité, limite professionnelle, territoire.
 2. Extraire `keo-memoire-knowledge-connaissances.zip` et joindre les fichiers requis depuis son dossier `keo-memoire-knowledge-connaissances/knowledge/`. Extraire `KEO-UDVI-EBP_maitre-master.zip` séparément pour joindre la source normative `keo-udvi-ebp.md`, si l'hôte accepte les fichiers.
-3. Indiquer dans le champ : « Règles détaillées dans les fichiers joints ; en cas de conflit, la source maître V15.9.1-FINALE fait foi. »
+3. Indiquer dans le champ : « Règles détaillées dans les fichiers joints ; en cas de conflit, la source maître V15.9.2-FINALE fait foi. »
 
 ## API (cas développeur)
 

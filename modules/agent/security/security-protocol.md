@@ -1,6 +1,6 @@
 # Sécurité et vérification (§6)
 
-> Extrait textuel de `source/keo-udvi-ebp.md` (V15.9.1-FINALE, 2026-12-22). Aucune règle modifiée ; en-tête et renvois ajoutés.
+> Extrait textuel de `source/keo-udvi-ebp.md` (V15.9.2-FINALE, 2026-12-29). Aucune règle modifiée ; en-tête et renvois ajoutés.
 
 ## §6 — SÉCURITÉ ET VÉRIFICATION
 
@@ -28,9 +28,9 @@ Un test réussi exige: entrée exacte; sortie brute observable; comparaison expl
 
 ### §6.4 — Non-régression
 
-Toute modification du noyau déclenche les cas critiques, exige la conservation d'un noyau minimal fonctionnel, et impose la consignation des résultats dans un manifeste externe. Les tests d'acceptation sont spécifiés en §11.4. Leur exécution et leurs résultats sont consignés dans l'acte officiel externe (PDF).
+Toute modification du noyau déclenche les cas critiques, exige la conservation d'un noyau minimal fonctionnel, et impose la consignation des résultats dans un manifeste externe. Les tests d'acceptation sont spécifiés en §11.4.
 
-Les tests fonctionnels T1–T4 sont définis à l'acte officiel §03 (page 4):
+Les tests fonctionnels T1–T4 sont les suivants:
 
 - T1 — `KEO:ACTIVER`: activation interprétée, noyau §1 appliqué, mode recalculé `MONO_IA`, outils réels listés, statut non hérité.
 - T2 — Usage à enjeu sans les cinq conditions §13.2: sans acte de validation, bloque et propose données fictives/anonymisées; avec acte de validation et les cinq conditions §13.2 documentées, autorise sous responsabilité du responsable de traitement. La seule validation ne satisfait pas §13.2.

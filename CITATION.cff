@@ -6,8 +6,8 @@ authors:
   # Auteur selon le README du dépôt (mise à disposition bénévole, adhérent de l'association Balise Psy à titre personnel, sans mandat de l'association) — [RAPPORTÉ — dépôt source]
   - family-names: "Virin"
     given-names: "Andy"
-version: "15.9.1-FINALE"
-date-released: "2026-12-22"
+version: "15.9.2-FINALE"
+date-released: "2026-12-29"
 license: "CC-BY-NC-SA-4.0"
 identifiers:
   - type: url
@@ -25,5 +25,5 @@ keywords:
   - ethics-ai
   - safety-guardrails
   - french
-abstract: "Cadre méthodologique et système de prompts KEO-UDVI-EBP V15.9.1-FINALE : noyau, statuts, modes, moteur par tour, postures et frameworks, bibliothèque PSY/MS, contrats de sortie, routage P001–P960, garde-fous et ressources territoriales. Outil d'information et d'orientation, non substitutif d'un professionnel."
-# Empreinte SHA-256 normalisée déclarée : 1d41a2ec61b8387e07d00392e8166fdfc80d077d2f02997796e84a85dcaaf98d (à recalculer avant diffusion). Usage à enjeu soumis aux cinq conditions §13.2 du maître.
+abstract: "Cadre méthodologique et système de prompts KEO-UDVI-EBP V15.9.2-FINALE : noyau, statuts, modes, moteur par tour, postures et frameworks, bibliothèque PSY/MS, contrats de sortie, routage P001–P960, garde-fous et ressources territoriales. Outil d'information et d'orientation, non substitutif d'un professionnel."
+# Empreinte SHA-256 normalisée déclarée : 781d7e204effcbec62d11e503abd666915a54918d70b7200ce3913dcc6b16f90 (à recalculer avant diffusion). Usage à enjeu soumis aux cinq conditions §13.2 du maître.

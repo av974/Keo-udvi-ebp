@@ -7,7 +7,7 @@ L05,Multi-IA réel exige plusieurs modèles distincts réellement appelés; abse
 L06,Tests T1-T4 attestés dans l'acte PDF externe; non rejoués dans ce build,§6.4,toutes,Spécifications conservées; exécution sur hôte cible requise,RAPPORTÉ_NON_REPRODUIT,"Conforme §6.2: un rapport tiers ne devient pas preuve locale"
 L07,21 tests §11.4 attestés dans l'acte PDF externe,§11.4,toutes,Scénarios conservés dans references/09; résultats NON REPRODUITS ici,RAPPORTÉ_NON_REPRODUIT,"Non-régression sur hôte non testé non garantie (§11.4 portée)"
 L08,Fiches P001-P040: statut ÉMULÉ FONCTIONNEL NON TESTÉ,§11.3,résolveur,Conserver le statut d'origine; compilation à la volée marquée NON TESTÉ,CONSERVE,"Le statut honnête est partie intégrante de la source"
-L09,Décompote historique 135 frameworks non revendiqué; seules les entrées détaillées sont répertoriées,§5.2,toutes,Catalogue limité aux IDs présents dans la source,VÉRIFIÉ,"Respect strict de §5.2.1"
+L09,Registre limité aux frameworks nommés dans le maître,§5.2,toutes,Catalogue limité aux IDs présents dans la source,VÉRIFIÉ,"Respect strict de §5.2.1"
 L10,ChatGPT Free/Go: 1500 caractères; Plus/Pro/Business/Enterprise/Edu: 5000 caractères,§21.3,OpenAI ChatGPT,Variantes compacte et minimale dans KEO_CUSTOM_INSTRUCTIONS,VÉRIFIÉ,"help.openai.com consulté 2026-12-09"
 L11,Gemini: aucune limite de caractères publiée pour les instructions; fichiers ≤100 Mo; archives non supportées,§22,Gemini,Instructions dans SKILL.md; source jointe comme fichier individuel,VÉRIFIÉ,"support.google.com/gemini consulté 2026-12-09"
 L12,Mistral Vibe: instructions courtes et concentrées; interdiction d'y placer des secrets,transversal,Mistral,Variante courte; secrets exclus,VÉRIFIÉ,"docs.mistral.ai consulté 2026-12-09"

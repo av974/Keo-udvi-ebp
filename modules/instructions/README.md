@@ -30,8 +30,8 @@ Ce package fournit des **textes courts et prêts à coller** dans le champ réel
 
 ## Fidélité et contrôles
 
-- `source/README.md` est un pointeur anti-doublon. Le maître normatif V15.9.1-FINALE est dans `KEO-UDVI-EBP_maitre-master.zip`, archive distincte du pack.
-- Empreinte du maître (189 793 octets ; 1 961 lignes) : brut `6ba1368f089900a0b29c188a6ed81290a316c1a5baf641646c2c7215fd822f46` ; normalisée §7.2.1 `1d41a2ec61b8387e07d00392e8166fdfc80d077d2f02997796e84a85dcaaf98d`.
+- `source/README.md` est un pointeur anti-doublon. Le maître normatif V15.9.2-FINALE est dans `KEO-UDVI-EBP_maitre-master.zip`, archive distincte du pack.
+- Empreinte du maître (191 917 octets ; 1 997 lignes) : brut `65e67e76a59fe92ed54729ffcf44d0b4c254bfe28fe0f14fc4a9f76e73fc7ee3` ; normalisée §7.2.1 `781d7e204effcbec62d11e503abd666915a54918d70b7200ce3913dcc6b16f90`.
 - `manifests/coverage-matrix.csv` : les 25 entrées (§S, §S.1, §0–§22) sont couvertes ; aucune règle normative supprimée.
 - `tests/length-check.py` : mesures de longueur, seuils configurés, présence de garde-fous et recherche de motifs ressemblant à des secrets. Exécution structurelle vérifiable dans `tests/rapport-tests.md` et `tests/resultats.json` ; elle ne vérifie ni l'installation ni le comportement d'une IA.
 - Les tests comportementaux sur chaque hôte restent `NON TESTÉ` hors environnement hôte (§6.2) : à vérifier par `KEO:ACTIVER` après collage.

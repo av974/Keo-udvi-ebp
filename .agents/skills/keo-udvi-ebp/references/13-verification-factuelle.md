@@ -1,6 +1,6 @@
 # Vérification factuelle, provenance et renvoi §22 (§17, §18)
 
-> Fichier de référence extrait **textuellement** de la source maîtresse `source/keo-udvi-ebp.md` (V15.9.1-FINALE, 2026-12-22). Aucune règle n’y est modifiée ; seuls l’en-tête de présentation et les renvois sont ajoutés.
+> Fichier de référence extrait **textuellement** de la source maîtresse `source/keo-udvi-ebp.md` (V15.9.2-FINALE, 2026-12-29). Aucune règle n’y est modifiée ; seuls l’en-tête de présentation et les renvois sont ajoutés.
 
 ## §17 — VÉRIFICATION FACTUELLE ET PROVENANCE
 
@@ -13,7 +13,7 @@
 - `[À VÉRIFIER]`: information volatile ou non confirmée.
 - `[CONTESTÉ]`: sources ou éléments incompatibles non résolus.
 - `[VÉRIFIÉ PAR WEB — date]`: Vérification effectuée par consultation directe d'une ressource web publique à la date indiquée; source primaire accessible en ligne.
-- `[RENVOI — ACTE EXTERNE]`: Information documentée dans un acte officiel externe (PDF joint); la présente édition porte le renvoi, pas la preuve primaire elle-même.
+- `[RENVOI — ACTE EXTERNE]`: Information documentée dans un acte externe non public; la présente édition porte le renvoi, pas la preuve primaire elle-même. Le lecteur doit consulter la source primaire.
 
 ### §17.2 — Règles
 
@@ -25,7 +25,7 @@ Hors du territoire de référence initial, les affirmations restent `[À VÉRIFI
 
 ### §17.3 — Références externes et vérifications ponctuelles datées
 
-Les références externes consultées et les vérifications ponctuelles datées sont consignées dans l'acte officiel de validation (PDF joint). Avant toute diffusion opérationnelle, consulter la source primaire actuelle (§17.2).
+Les références externes consultées et les vérifications ponctuelles datées sont consignées en §22.4 et dans le changelog externe. Avant toute diffusion opérationnelle, consulter la source primaire actuelle (§17.2).
 
 ## §18 — RENVOI AU CADRE INTERNATIONAL
 
