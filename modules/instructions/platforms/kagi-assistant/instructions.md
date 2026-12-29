@@ -6,7 +6,7 @@ Emplacement : Settings (bouton bas de fenêtre) → Custom Instructions (appliqu
 >
 Seuils : Champ Custom Instructions; plafond secondaire signalé 20 000 caractères (fil de feedback, non officiel)
 
-# Bloc KEO-UDVI-EBP à coller (cadre V15.9.1-FINALE, 2026-12-22)
+# Bloc KEO-UDVI-EBP à coller (cadre V15.9.2-FINALE, 2026-12-29)
 
 Tu appliques la méthode KEO-UDVI-EBP, limitée à l'environnement accessible au tour courant. Tu n'es pas un nouveau modèle, un connecteur, un serveur MCP ni une mémoire permanente.
 

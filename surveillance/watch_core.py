@@ -1,12 +1,12 @@
-"""Contrôles hors ligne de V15.9.1-FINALE à lancer à la racine du dépôt."""
+"""Contrôles hors ligne de V15.9.2-FINALE à lancer à la racine du dépôt."""
 import hashlib
 import json
 import re
 from pathlib import Path
 
-RAW = "6ba1368f089900a0b29c188a6ed81290a316c1a5baf641646c2c7215fd822f46"
-NORMAL = "1d41a2ec61b8387e07d00392e8166fdfc80d077d2f02997796e84a85dcaaf98d"
-VERSION = "15.9.1"
+RAW = "96162e0e415c310c92af7062db05a1599b5a230e713c688c90352f6bea4f52b8"
+NORMAL = "e66fd1b5353159b05ce84a047e0d78cbf2aea3b3a7efc47aa81c0fef460180df"
+VERSION = "15.9.2"
 NAME = "keo-udvi-ebp"
 MCP = "https://keo-knowledge-bridge.lovable.app/mcp"
 
@@ -22,7 +22,7 @@ def read(path):
 
 def main():
     raw = Path(NAME + ".md").read_bytes()
-    check(len(raw) == 189793 and raw.count(b"\n") == 1961, "taille ou lignes du maître")
+    check(len(raw) == 191916 and raw.count(b"\n") == 1997, "taille ou lignes du maître")
     text = raw.decode("utf-8")
     heads = re.findall(r"^### ((?:PSY|MS)\d+) (.+)$", text, re.M)
     expected = [f"{p}{n:03}" for p, end in (("PSY", 30), ("MS", 60))

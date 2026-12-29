@@ -1,4 +1,4 @@
-# 06 — Universel multi-IA · KEO-UDVI-EBP V15.9.1-FINALE
+# 06 — Universel multi-IA · KEO-UDVI-EBP V15.9.2-FINALE
 
 ## Objet
 

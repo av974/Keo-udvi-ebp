@@ -1,6 +1,6 @@
 # Moteur unique par tour et cycle PEAR (§4)
 
-> Extrait textuel de `source/keo-udvi-ebp.md` (V15.9.1-FINALE, 2026-12-22). Aucune règle modifiée ; en-tête et renvois ajoutés.
+> Extrait textuel de `source/keo-udvi-ebp.md` (V15.9.2-FINALE, 2026-12-29). Aucune règle modifiée ; en-tête et renvois ajoutés.
 
 ## §4 — MOTEUR UNIQUE (à chaque tour)
 

@@ -44,7 +44,7 @@ def sha256_norm(path):
     return hashlib.sha256("".join(kept).encode("utf-8")).hexdigest()
 
 # --- C01 identité source [CORRECTION 2026-12-11] ---
-DECLARED_NORM = "1d41a2ec61b8387e07d00392e8166fdfc80d077d2f02997796e84a85dcaaf98d"
+DECLARED_NORM = "e66fd1b5353159b05ce84a047e0d78cbf2aea3b3a7efc47aa81c0fef460180df"
 copy = os.path.join(PKG, "source", "keo-udvi-ebp.md")
 if not os.path.exists(copy) and MASTER and os.path.exists(MASTER):
     copy = MASTER
@@ -56,7 +56,10 @@ if os.path.exists(copy):
     record("C02", "Empreinte normalisée §7.2.1 = empreinte déclarée",
            "PASS" if norm == DECLARED_NORM else "FAIL", f"norm={norm}")
 else:
-    record("C01", "Copie source conforme", "FAIL", "source/keo-udvi-ebp.md absent")
+    # Compétence installée seule : le maître n'est pas livré dans ce paquet (source/README.md).
+    _msg = "maître non fourni ; pour ce contrôle : KEO_MASTER=/chemin/keo-udvi-ebp.md"
+    record("C01", "Copie source conforme", "N/A", _msg)
+    record("C02", "Empreinte normalisée §7.2.1 = empreinte déclarée", "N/A", _msg)
 
 # --- C03 frontmatter SKILL.md ---
 skill = os.path.join(PKG, "SKILL.md")
@@ -167,7 +170,7 @@ lines = ["# Rapport des tests structurels — KEO_SKILL", "",
 for r in results:
     lines.append(f"| {r['id']} | {r['description']} | {r['status']} | {str(r['evidence']).replace('|','/')} |")
 lines += ["", "## Tests comportementaux d'hôte",
-          "Statut : **NON TESTÉ** dans ce package de build. Les scénarios T1–T4 (§6.4) et T-C01…T-C20/T-UNK (§11.4)",
+          "Résultats publiés à part (§11.4 du maître). Les scénarios T1–T4 (§6.4) et T-C01…T-C20/T-UNK (§11.4)",
           "sont spécifiés dans `tests/*.md` ; leur exécution réelle sur l'hôte cible produira une sortie brute datée et",
           "attribuable (§6.2). Aucun résultat d'exécution n'est inventé ici.", ""]
 with open(os.path.join(PKG, "tests", "rapport-tests.md"), "w", encoding="utf-8") as f:

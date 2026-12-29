@@ -2,7 +2,7 @@
 
 ## Présentation
 
-Agent méthodologique appliquant `keo-udvi-ebp.md` V15.9.1-FINALE (2026-12-22) dans les limites de l'hôte. Voir `AGENT.md` pour le comportement général, `agent.yaml` pour le manifeste et `SYSTEM_INSTRUCTIONS.md` pour l'instructions système assemblée.
+Agent méthodologique appliquant `keo-udvi-ebp.md` V15.9.2-FINALE (2026-12-29) dans les limites de l'hôte. Voir `AGENT.md` pour le comportement général, `agent.yaml` pour le manifeste et `SYSTEM_INSTRUCTIONS.md` pour l'instructions système assemblée.
 
 ## Arborescence
 

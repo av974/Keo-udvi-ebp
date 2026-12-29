@@ -1,11 +1,11 @@
 # Rapport des tests structurels — KEO_PLUGINS
 
-- Horodatage (UTC) : 2026-12-22T02:21:54.772542+00:00
+- Horodatage (UTC) : 2026-12-29T03:35:17.103638+00:00
 - PASS : 10 · FAIL : 0 · Verdict : **PASS GLOBAL**
 
 | ID | Contrôle | Statut | Preuve |
 |---|---|---|---|
-| P01 | Copie source conforme (byte externe si présent; sinon empreinte normalisée §7.2.1) | PASS | maitre_externe=False byte=None norm=1d41a2ec61b8387e07d00392e8166fdfc80d077d2f02997796e84a85dcaaf98d |
+| P01 | Copie source conforme (byte externe si présent; sinon empreinte normalisée §7.2.1) | PASS | maitre_externe=False byte=None norm=e66fd1b5353159b05ce84a047e0d78cbf2aea3b3a7efc47aa81c0fef460180df |
 | P02 | Tous les fichiers JSON (gabarits + schémas) sont syntaxiquement valides | PASS | defauts=[] |
 | P03 | Syntaxe du script sha256_check.sh valide (bash -n) | PASS | rc=0 stderr= |
 | P04 | Exécution réelle: empreinte normalisée calculée et comparée sur la source | PASS | rc=0 sortie_presente=True |

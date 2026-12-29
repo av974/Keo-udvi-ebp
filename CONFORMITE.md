@@ -9,6 +9,8 @@ Vérification documentaire faite le 28 décembre 2026, en réponse à l'[issue n
 | Version visée par l'issue | V15.7.4-FINALE, remplacée depuis par V15.9.1-FINALE |
 | Contrôle fait par | Une seule IA (MONO_IA). Relecture humaine : à faire |
 
+**Suite, 29 décembre 2026.** E2, E3, E4, E6, E7 et E8 sont corrigés dans V15.9.2-FINALE ([journal des changements](CHANGELOG.md)). Les lignes et les empreintes citées plus bas restent celles de V15.9.1, version contrôlée ici.
+
 **Portée.** Ce contrôle dit si une règle est écrite dans le maître, et où. Il ne prouve pas qu'une IA la respecte. Il ne vaut ni validation clinique, ni validation juridique, ni certification.
 
 ## Résultat

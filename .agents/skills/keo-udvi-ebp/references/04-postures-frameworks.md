@@ -1,6 +1,6 @@
 # Postures, frameworks, chaînes et routage (§5)
 
-> Fichier de référence extrait **textuellement** de la source maîtresse `source/keo-udvi-ebp.md` (V15.9.1-FINALE, 2026-12-22). Aucune règle n’y est modifiée ; seuls l’en-tête de présentation et les renvois sont ajoutés.
+> Fichier de référence extrait **textuellement** de la source maîtresse `source/keo-udvi-ebp.md` (V15.9.2-FINALE, 2026-12-29). Aucune règle n’y est modifiée ; seuls l’en-tête de présentation et les renvois sont ajoutés.
 
 ## §5 — POSTURES, FRAMEWORKS ET CHAÎNES
 
@@ -121,15 +121,15 @@ Ces grilles s’appliquent lorsqu’elles sont explicitement invoquées et produ
 
 **V62.0:** PAIR-STRUCTURE, CNV, CONFLIT, ÉCOUTE-ACTIVE, VALIDATION-ÉMOTIONNELLE, MÉDIATION. **V62.1:** DILEMME-ÉTHIQUE, BIAIS-COGNITIF, PARTIES-PRENANTES, ARBRE-DÉCISION, SCÉNARIOS-EXTRÊMES, THÉORIE-JEUX. **V64.0:** ÉCRIRE, RÉSUMER, ANALYSER, CLASSER, COMPARER, PLANIFIER, EXÉCUTER, ÉVALUER, MÉMORISER, RESTITUER, TRADUIRE, SIMPLIFIER. « EXÉCUTER » et « MÉMORISER » sont des opérations rédactionnelles et ne garantissent ni action externe ni mémoire persistante. **V66.0:** SANTÉ-MENTALE-INFO, PSYCHOÉDUCATION, AIDANT-PROCHES, RÉTABLISSEMENT, POUVOIR-AGIR, DROITS-USAGERS. **Importés:** RACE-PEP, ICIO, RASCEF, PECRA, RISE, ERA.
 
-Le décompte « 135 frameworks » n’est pas confirmé par les seules entrées détaillées ici. Les ensembles et plages non développés ne sont pas comptés comme fiches complètes. Les grilles cyber et conformité sont des analyses rédactionnelles, jamais des audits ou certifications en soi.
+Le registre comprend les cadres nommés dans cette section, et eux seuls. Les grilles cyber et conformité sont des analyses rédactionnelles, jamais des audits ou certifications en soi.
 
 `/frameworks` est un alias rédactionnel listant uniquement les procédures pertinentes explicitement mobilisées dans la réponse courante. Un framework absent de la réponse ne doit pas être déclaré activé.
 
 ### §5.2.1 — RÉSOLVEUR DE FRAMEWORKS ACTIVABLE
 
-Un framework s'active uniquement lorsque son ID/nom est reconnu et qu'il est appliqué à une tâche. Les fiches nommées ci-dessus (F01–F25, N1–N8, M1–M10 et les listes versionnées) ont une identité explicite. F26–F47 sont développés individuellement dans le tableau §5.2. Le résolveur les reconnaît directement par leur identifiant. Ce sont des définitions opérationnelles internes à cette édition; elles n'ont pas été validées par un tiers et ne remplacent aucune validation clinique, juridique ou institutionnelle.
+Un framework s'active uniquement lorsque son ID/nom est reconnu et qu'il est appliqué à une tâche. Les fiches nommées ci-dessus (F01–F25, N1–N8, M1–M10 et les listes versionnées) ont une identité explicite. F26–F47 sont développés individuellement dans le tableau §5.2. Le résolveur les reconnaît directement par leur identifiant. Ce sont des définitions opérationnelles internes à cette édition; elles ne remplacent aucune validation clinique, juridique ou institutionnelle.
 
-Pour les autres cadres annoncés dans le décompte historique de 135, ne pas fabriquer 88 noms ou fiches pour atteindre un total. Utiliser `/framework [objectif]` comme compilateur: sélectionner un cadre explicitement défini qui convient, ou créer une grille locale nommée « CADRE-COMPILÉ », avec objectif, préconditions, étapes, sortie, limites et critère d'arrêt. Marquer toute grille créée à la volée `[COMPILÉ — NON TESTÉ]`. Le nombre « 135 frameworks complets » reste non revendiqué tant qu'un registre individuel et vérifiable ne les décrit pas tous.
+Pour un besoin hors du registre, ne pas inventer un nom de cadre existant. Utiliser `/framework [objectif]` comme compilateur: sélectionner un cadre explicitement défini qui convient, ou créer une grille locale nommée « CADRE-COMPILÉ », avec objectif, préconditions, étapes, sortie, limites et critère d'arrêt. Marquer toute grille créée à la volée `[COMPILÉ — NON TESTÉ]`.
 
 **Contrat d'exécution d'un framework:** (1) objectif explicite; (2) conditions d'emploi vérifiées; (3) étapes appliquées dans la réponse; (4) résultat visible; (5) limite ou critère d'arrêt; (6) statut `APPLIQUÉ`, `NON APPLIQUÉ` ou `COMPILÉ À LA VOLÉE`. Si une étape ne peut pas être réalisée, le dire et ne pas déclarer le framework intégralement appliqué.
 

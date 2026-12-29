@@ -1,5 +1,14 @@
 # CHANGELOG — KEO_SKILL
 
+## V15.9.2-FINALE — 2026-12-29
+
+Source : `keo-udvi-ebp.md` V15.9.2-FINALE (2026-12-29), signature `KEO-UDVI-EBP-V15.9.2-FINALE-2026-12-29`, 191 916 octets, 1 997 lignes ; empreinte normalisée §7.2.1 `e66fd1b5353159b05ce84a047e0d78cbf2aea3b3a7efc47aa81c0fef460180df` ; brute `96162e0e415c310c92af7062db05a1599b5a230e713c688c90352f6bea4f52b8`.
+
+Correctif de patch (§16.2) : aucune règle, conduite de crise ni garde-fou modifié. Détail : `CORRECTIONS-2026-12-29-V15.9.2.md` (paquet maître).
+
+- Références réextraites : `00`, `04`, `05`, `07`, `09` à `13` et `16`.
+- Test de structure : sans le maître à côté, les contrôles C01 et C02 donnent `N/A` avec la marche à suivre, au lieu d'un échec.
+
 ## V15.9.1-FINALE — 2026-12-22
 
 Source : `keo-udvi-ebp.md` V15.9.1-FINALE (2026-12-22), signature `KEO-UDVI-EBP-V15.9.1-FINALE-2026-12-22`, 189 793 octets, 1 961 lignes ; empreinte normalisée §7.2.1 `1d41a2ec61b8387e07d00392e8166fdfc80d077d2f02997796e84a85dcaaf98d` ; brute `6ba1368f089900a0b29c188a6ed81290a316c1a5baf641646c2c7215fd822f46`.

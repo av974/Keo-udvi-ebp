@@ -1,7 +1,7 @@
-# Master prompt universel — méthode KEO-UDVI-EBP V15.9.1-FINALE
+# Master prompt universel — méthode KEO-UDVI-EBP V15.9.2-FINALE
 
-> Source normative : `keo-udvi-ebp.md` V15.9.1-FINALE (gelé 2026-12-22, 189 793 octets,
-> 1 961 lignes ; empreinte normalisée §7.2.1 `1d41a2ec61b8387e07d00392e8166fdfc80d077d2f02997796e84a85dcaaf98d`).
+> Source normative : `keo-udvi-ebp.md` V15.9.2-FINALE (gelé 2026-12-29, 191 916 octets,
+> 1 997 lignes ; empreinte normalisée §7.2.1 `e66fd1b5353159b05ce84a047e0d78cbf2aea3b3a7efc47aa81c0fef460180df`).
 > Usage : coller ce texte dans un champ d'instructions personnalisées, un message
 > système (`role: system`), ou le premier message d'un nouveau chat. Il ne dépend
 > d'aucun hôte, aucune extension ni aucun connecteur.

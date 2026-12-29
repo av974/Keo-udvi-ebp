@@ -1,4 +1,4 @@
-# KEO_SKILL — Compétence KEO-UDVI-EBP (V15.9.1-FINALE)
+# KEO_SKILL — Compétence KEO-UDVI-EBP (V15.9.2-FINALE)
 
 ## Objet
 
@@ -17,11 +17,11 @@ Ce package est l'un des quatre livrables de la conversion intégrale KEO :
 
 - Le fichier `source/README.md` est un pointeur anti-doublon, pas une copie du maître.
 - Le maître complet est livré séparément dans l'archive `KEO-UDVI-EBP_maitre-master.zip` du pack ; extraire cette archive à côté du dossier Skill pour disposer du fichier source.
-- Version : V15.9.1-FINALE — Date : 2026-12-22
-- Signature : `KEO-UDVI-EBP-V15.9.1-FINALE-2026-12-22`
-- SHA-256 normalisé (méthode §7.2.1, ligne `**SHA-256:**` exclue) : `1d41a2ec61b8387e07d00392e8166fdfc80d077d2f02997796e84a85dcaaf98d`
-- SHA-256 brut du maître : `6ba1368f089900a0b29c188a6ed81290a316c1a5baf641646c2c7215fd822f46`
-- Taille : 189 793 octets, 1 961 lignes (UTF-8/LF), conforme à §16.7.
+- Version : V15.9.2-FINALE — Date : 2026-12-29
+- Signature : `KEO-UDVI-EBP-V15.9.2-FINALE-2026-12-29`
+- SHA-256 normalisé (méthode §7.2.1, ligne `**SHA-256:**` exclue) : `e66fd1b5353159b05ce84a047e0d78cbf2aea3b3a7efc47aa81c0fef460180df`
+- SHA-256 brut du maître : `96162e0e415c310c92af7062db05a1599b5a230e713c688c90352f6bea4f52b8`
+- Taille : 191 916 octets, 1 997 lignes (UTF-8/LF), conforme à §16.7.
 
 ## Architecture
 

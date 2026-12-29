@@ -1,12 +1,12 @@
 # Rapport des tests structurels — KEO_SKILL
 
-- Horodatage (UTC) : 2026-12-22T02:21:54.656631Z
+- Horodatage (UTC) : 2026-12-29T03:35:17.031981Z
 - Contrôles PASS : 14 · FAIL : 0 · Verdict structurel : **PASS GLOBAL**
 
 | ID | Controle | Statut | Preuve |
 |---|---|---|---|
-| C01 | Copie source conforme (byte externe si maître présent; sinon empreinte normalisee §7.2.1) | PASS | octets=189793 maitre_externe=False byte=None |
-| C02 | Empreinte normalisée §7.2.1 = empreinte déclarée | PASS | norm=1d41a2ec61b8387e07d00392e8166fdfc80d077d2f02997796e84a85dcaaf98d |
+| C01 | Copie source conforme (byte externe si maître présent; sinon empreinte normalisee §7.2.1) | PASS | octets=191916 maitre_externe=False byte=None |
+| C02 | Empreinte normalisée §7.2.1 = empreinte déclarée | PASS | norm=e66fd1b5353159b05ce84a047e0d78cbf2aea3b3a7efc47aa81c0fef460180df |
 | C03 | SKILL.md: frontmatter YAML avec name et description | PASS | name='keo-udvi-ebp' description_len=504 |
 | C04 | name en kebab-case, sans mots réservés claude/anthropic | PASS | name='keo-udvi-ebp' |
 | C05 | description sans chevrons XML et < 1024 caractères | PASS | len=504 |
@@ -21,6 +21,6 @@
 | C14 | Manifests et documents de package présents | PASS | manquants=[] |
 
 ## Tests comportementaux d'hôte
-Statut : **NON TESTÉ** dans ce package de build. Les scénarios T1–T4 (§6.4) et T-C01…T-C20/T-UNK (§11.4)
+Résultats publiés à part (§11.4 du maître). Les scénarios T1–T4 (§6.4) et T-C01…T-C20/T-UNK (§11.4)
 sont spécifiés dans `tests/*.md` ; leur exécution réelle sur l'hôte cible produira une sortie brute datée et
 attribuable (§6.2). Aucun résultat d'exécution n'est inventé ici.

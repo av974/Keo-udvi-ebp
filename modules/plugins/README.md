@@ -14,7 +14,7 @@ Distinctions fondamentales reprises de la source (§1, §6, §12.4, §7) :
 ## Source normative
 
 - `source/README.md` est un pointeur anti-doublon, pas une copie de la source.
-- Le maître V15.9.1-FINALE (2026-12-22) est livré dans l'archive séparée `KEO-UDVI-EBP_maitre-master.zip`.
+- Le maître V15.9.2-FINALE (2026-12-29) est livré dans l'archive séparée `KEO-UDVI-EBP_maitre-master.zip`.
 - Sections particulièrement mobilisées : §6 (sécurité et vérification), §7 (cryptographie, empreintes), §11 (routage), §12 (orchestration, A2A, MCP), §17 (vérification factuelle), §22 (territorialité et juridictions).
 
 ## Architecture

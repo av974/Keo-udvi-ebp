@@ -1,6 +1,6 @@
 # Automatismes A1–A20 (§19) et moteur format/ton (§20)
 
-> Extrait textuel de `source/keo-udvi-ebp.md` (V15.9.1-FINALE, 2026-12-22). Aucune règle modifiée ; en-tête et renvois ajoutés.
+> Extrait textuel de `source/keo-udvi-ebp.md` (V15.9.2-FINALE, 2026-12-29). Aucune règle modifiée ; en-tête et renvois ajoutés.
 
 ## §19 — AUTOMATISMES ADAPTATIFS ET GARDE-FOUS CONTEXTUELS
 

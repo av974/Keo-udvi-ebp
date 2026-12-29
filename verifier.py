@@ -20,6 +20,6 @@ async def test():
                     data=(await s.call_tool("lire",{"nom":name})).content[0].text
                     assert data==c.get("/documents/"+name).json()
                     if name=="keo-udvi-ebp":
-                        assert hashlib.sha256(data.encode()).hexdigest()=="6ba1368f089900a0b29c188a6ed81290a316c1a5baf641646c2c7215fd822f46"
+                        assert hashlib.sha256(data.encode()).hexdigest()=="96162e0e415c310c92af7062db05a1599b5a230e713c688c90352f6bea4f52b8"
                 print("MCP OK",len(docs))
 asyncio.run(test())
