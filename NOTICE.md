@@ -22,6 +22,7 @@
 ## 2. Actes officiels externes de référence
 
 - Dépôts d'antériorité Copyright01 (preuves de date ; ni validation ni affiliation) :
+  - **CR-2026-63857** — archive V15.9.2, déposée le 2026-12-30 : https://copyright01.com/certificat/40BBEE5DA18763308D706A5449B16ECC
   - **CR-2026-99437** — archive V15.9.0 : https://copyright01.com/certificat/904BF2834AFBDAE39F625832C2F64603
   - **CR-2026-05908** — dépôt canonique : https://copyright01.com/certificat/B6AF5D00FBFFF273FA4017572E4A1A6E
   - **CR-2026-49538** — site : https://copyright01.com/certificat/E38254BD5EF5FFD60D9A6E51C0B5D4C0
