@@ -12,6 +12,8 @@
 | Date de gel du maître | 2026-12-29 |
 | Date de la présente mise à jour dépôt | **2026-12-29** |
 | Auteur | Virin Andy (conception, développement et mise à disposition à titre gracieux et bénévole) |
+| ORCID de l’auteur | https://orcid.org/0009-0003-3339-0500 |
+| Archive Zenodo de la V15.9.2-FINALE | https://doi.org/10.5281/zenodo.25738202 |
 | Dépôt | https://github.com/av974/Keo-udvi-ebp |
 | Site vitrine | https://keo-gentle-support-guide.lovable.app |
 | Licence | CC BY-NC-SA 4.0 — https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode |
