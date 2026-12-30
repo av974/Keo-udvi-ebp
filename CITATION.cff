@@ -6,10 +6,14 @@ authors:
   # Auteur selon le README du dépôt (mise à disposition bénévole, adhérent de l'association Balise Psy à titre personnel, sans mandat de l'association) — [RAPPORTÉ — dépôt source]
   - family-names: "Virin"
     given-names: "Andy"
+    orcid: "https://orcid.org/0009-0003-3339-0500"
 version: "15.9.2-FINALE"
 date-released: "2026-12-29"
 license: "CC-BY-NC-SA-4.0"
 identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25738202"
+    description: "Archive Zenodo de la V15.9.2-FINALE"
   - type: url
     value: "https://github.com/av974/Keo-udvi-ebp"
     description: "Dépôt public du maître keo-udvi-ebp.md"
