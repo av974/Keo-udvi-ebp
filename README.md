@@ -41,7 +41,7 @@ Le résultat doit correspondre à l'empreinte ci-dessus (fichier UTF-8, fins de 
 - Licence : https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
 - Archive datée Zenodo de la V15.9.2-FINALE : https://doi.org/10.5281/zenodo.25738202
 - ORCID de l’auteur, Andy Virin : https://orcid.org/0009-0003-3339-0500
-- Dépôts d’antériorité Copyright01 : [CR-2026-99437](https://copyright01.com/certificat/904BF2834AFBDAE39F625832C2F64603) (archive V15.9.0), [CR-2026-05908](https://copyright01.com/certificat/B6AF5D00FBFFF273FA4017572E4A1A6E) (dépôt canonique), [CR-2026-49538](https://copyright01.com/certificat/E38254BD5EF5FFD60D9A6E51C0B5D4C0) (site). Preuve de date, ni validation ni affiliation.
+- Dépôts d’antériorité Copyright01 : [CR-2026-63857](https://copyright01.com/certificat/40BBEE5DA18763308D706A5449B16ECC) (archive V15.9.2), [CR-2026-99437](https://copyright01.com/certificat/904BF2834AFBDAE39F625832C2F64603) (archive V15.9.0), [CR-2026-05908](https://copyright01.com/certificat/B6AF5D00FBFFF273FA4017572E4A1A6E) (dépôt canonique), [CR-2026-49538](https://copyright01.com/certificat/E38254BD5EF5FFD60D9A6E51C0B5D4C0) (site). Preuve de date, ni validation ni affiliation.
 
 ## Usage rapide
 
