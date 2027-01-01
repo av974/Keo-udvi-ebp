@@ -11,3 +11,13 @@ Commencez par le [guide principal](README.md) et le [code de conduite](CODE_OF_C
 5. Ouvrez une demande de fusion. Précisez les fichiers touchés, les contrôles effectués et les limites connues. Attendez une relecture humaine.
 
 Respectez les [règles d’attribution](NOTICE.md) et la [licence](LICENSE). Le contrôle documentaire ne valide aucun usage clinique.
+
+Toute personne peut proposer une correction en indiquant la version concernée et les tests reproductibles.
+
+## Revue
+
+Ne jamais modifier le maître sans revue préalable. Préserver la version publiée. Le mainteneur documente sa décision et les tests de non-régression avant intégration dans une nouvelle version. Pour les consignes sensibles, obtenir une revue professionnelle adaptée et documenter le §13.2. Actualiser les empreintes et le journal des changements.
+
+## Incidents
+
+Utiliser uniquement un canal privé confirmé du mainteneur pour la sécurité et la confidentialité. Suivre [SECURITY.md](SECURITY.md). Communiquer date, version, impact et reproduction fictive sans secret, donnée personnelle ni conversation réelle. Suspendre l’usage touché, saisir le responsable compétent et tracer la correction et sa vérification avant reprise. En cas de danger immédiat, contacter les secours locaux sans attendre une réponse au signalement.

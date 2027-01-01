@@ -1,6 +1,7 @@
 cff-version: 1.2.0
 title: "KEO-UDVI-EBP — Système de prompts opérationnel pour assistants IA (édition Balise Psy)"
-message: "If you use this system, please cite it as below."
+message: "Pour citer KEO, utilisez ces informations. If you use this system, please cite it as below."
+repository-code: "https://github.com/av974/Keo-udvi-ebp"
 type: software
 authors:
   # Auteur selon le README du dépôt (mise à disposition bénévole, adhérent de l'association Balise Psy à titre personnel, sans mandat de l'association) — [RAPPORTÉ — dépôt source]

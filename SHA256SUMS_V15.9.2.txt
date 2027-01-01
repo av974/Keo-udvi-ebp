@@ -1,0 +1,4 @@
+# 2027-01-01
+# Statut : Empreinte SHA-256 brute calculée localement
+
+65e67e76a59fe92ed54729ffcf44d0b4c254bfe28fe0f14fc4a9f76e73fc7ee3  keo-udvi-ebp.md
