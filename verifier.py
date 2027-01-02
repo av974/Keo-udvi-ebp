@@ -12,7 +12,7 @@ async def test():
         msg=dict(kind="message",messageId="test",role="user",parts=[dict(kind="text",text="catalogue")])
         assert c.post("/a2a",json=dict(jsonrpc="2.0",id=1,method="message/send",params=dict(message=msg))).json()["result"]["parts"][0]["text"].splitlines()==docs
         print("OpenAPI + A2A OK")
-        async with streamable_http_client(url+"/mcp/") as (r,w,_):
+        async with streamable_http_client(url+"/mcp/") as (r,w):
             async with ClientSession(r,w) as s:
                 await s.initialize()
                 assert len((await s.list_tools()).tools)==2

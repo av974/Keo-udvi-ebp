@@ -14,8 +14,8 @@ async def test_stdio():
         docs = [root / "keo-udvi-ebp.md", *sorted((root / "knowledge").glob("*.md"))]
         for doc in docs:
             reply = await client.call_tool("lire", {"nom": doc.stem})
-            assert not reply.isError and reply.content[0].text == doc.read_text(encoding="utf-8")
-        assert (await client.call_tool("lire", {"nom":"../LICENSE"})).isError
+            assert not reply.is_error and reply.content[0].text == doc.read_text(encoding="utf-8")
+        assert (await client.call_tool("lire", {"nom":"../LICENSE"})).is_error
         print(f"MCP stdio : {len(docs)} documents et refus hors catalogue vérifiés")
 
 if __name__ == "__main__":

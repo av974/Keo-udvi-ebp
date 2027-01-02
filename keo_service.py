@@ -3,14 +3,14 @@ from contextlib import asynccontextmanager
 from uuid import uuid4
 from fastapi import FastAPI, HTTPException
 from starlette.middleware.trustedhost import TrustedHostMiddleware
-from mcp.server.fastmcp import FastMCP
+from mcp.server.mcpserver import MCPServer
 import uvicorn
 
 root = Path(__file__).resolve().parent
 docs = {p.stem:p for p in root.glob("knowledge/*.md")}
 docs["keo-udvi-ebp"] = next(root.glob("keo-udvi-ebp.md"))
 base = "http://127.0.0.1:8765"
-mcp = FastMCP("KEO", stateless_http=True, json_response=True, streamable_http_path="/")
+mcp = MCPServer("KEO")
 
 @asynccontextmanager
 async def lifespan(app):
@@ -59,7 +59,7 @@ def send(body:dict):
     return reply | {"result":dict(kind="message",role="agent",messageId=str(uuid4()),
         parts=[dict(kind="text",text=answer)])}
 
-app.mount("/mcp", mcp.streamable_http_app())
+app.mount("/mcp", mcp.streamable_http_app(streamable_http_path="/", json_response=True, stateless_http=True))
 if __name__ == "__main__":
     import argparse
     parser = argparse.ArgumentParser()
