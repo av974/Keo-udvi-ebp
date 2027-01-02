@@ -35,6 +35,7 @@ Le résultat doit correspondre à l'empreinte ci-dessus (fichier UTF-8, fins de 
 
 - **Site vitrine de l'outil** : https://keo-gentle-support-guide.lovable.app
 - **Site de présentation (GitHub Pages)** : https://av974.github.io/Keo-udvi-ebp-site/
+- **Soutenir KEO** (don libre et sans contrepartie) : https://av974.github.io/Keo-udvi-ebp-site/soutenir/
 - Dépôt d'archive : https://github.com/av974/KEO-UDVI-EBP-ARCHIVE
 - Dépôt source : https://github.com/av974/Keo-udvi-ebp
 - Association de référence (indépendante, non certifiante pour cet outil) : https://balise-psy.re/
